@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-test-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210.5 80.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #c9bfa9;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke: #231f1c;
+        stroke-width: .5px;
+      }
+
+      .cls-2 {
+        fill: #231f1c;
+      }
+
+      .cls-3 {
+        fill: #ede4d0;
+      }
+
+      .cls-4 {
+        fill: #9a917f;
+      }
+
+      .cls-5 {
+        fill: #5e574b;
+      }
+    </style>
+  </defs>
+  <g id="darkroom-test-strip-2" data-name="darkroom-test-strip">
+    <rect id="strip-field-1" class="cls-3" x="20.25" y="20.25" width="34" height="40"/>
+    <rect id="strip-field-2" class="cls-1" x="54.25" y="20.25" width="34" height="40"/>
+    <rect id="strip-field-3" class="cls-4" x="88.25" y="20.25" width="34" height="40"/>
+    <rect id="strip-field-4" class="cls-5" x="122.25" y="20.25" width="34" height="40"/>
+    <rect id="strip-field-5" class="cls-2" x="156.25" y="20.25" width="34" height="40"/>
+  </g>
+</svg>

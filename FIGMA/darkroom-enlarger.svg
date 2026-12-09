@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-enlarger" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 634.25 290.75">
+  <defs>
+    <style>
+      .cls-1, .cls-2 {
+        fill: #e0a030;
+      }
+
+      .cls-3 {
+        fill: #c9bfa9;
+      }
+
+      .cls-3, .cls-4, .cls-2, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13, .cls-14, .cls-15, .cls-16, .cls-17, .cls-18, .cls-19, .cls-20, .cls-21 {
+        stroke: #231f1c;
+      }
+
+      .cls-3, .cls-4, .cls-2, .cls-5, .cls-6, .cls-7, .cls-9, .cls-10, .cls-11, .cls-22, .cls-12, .cls-14, .cls-15, .cls-16, .cls-19 {
+        stroke-width: .5px;
+      }
+
+      .cls-4, .cls-18 {
+        fill: #f7f1e3;
+      }
+
+      .cls-5 {
+        fill: #2f4a5f;
+      }
+
+      .cls-23 {
+        fill: #f2d48f;
+      }
+
+      .cls-6 {
+        fill: #2a2a2c;
+      }
+
+      .cls-24, .cls-7 {
+        fill: #4a443a;
+      }
+
+      .cls-8 {
+        fill: #5a5348;
+      }
+
+      .cls-9 {
+        fill: #8a5a3a;
+      }
+
+      .cls-10 {
+        fill: #a8a08e;
+      }
+
+      .cls-11, .cls-25 {
+        fill: #231f1c;
+      }
+
+      .cls-22 {
+        stroke: #5a5348;
+      }
+
+      .cls-22, .cls-13 {
+        fill: none;
+      }
+
+      .cls-12, .cls-26 {
+        fill: #ede4d0;
+      }
+
+      .cls-13 {
+        stroke-width: .75px;
+      }
+
+      .cls-14 {
+        fill: #5e3a5a;
+      }
+
+      .cls-27 {
+        fill: #f3e9cc;
+      }
+
+      .cls-15 {
+        fill: #9a917f;
+      }
+
+      .cls-28, .cls-21 {
+        fill: #bdd3de;
+      }
+
+      .cls-16 {
+        fill: #7a7261;
+      }
+
+      .cls-17 {
+        fill: #2f5f86;
+      }
+
+      .cls-19 {
+        fill: #5e574b;
+      }
+
+      .cls-20 {
+        fill: #cfc3a5;
+      }
+    </style>
+  </defs>
+  <g id="darkroom-enlarger-2" data-name="darkroom-enlarger">
+    <g id="darkroom-enlarger-3" data-name="darkroom-enlarger">
+      <g id="enlarger">
+        <rect id="column" class="cls-20" x="74" y="30.25" width="8" height="230"/>
+        <rect id="baseboard" class="cls-8" x="50" y="260.25" width="130" height="10"/>
+        <rect id="arm" class="cls-20" x="82" y="44.25" width="8" height="12"/>
+        <g id="enlarger-head">
+          <rect id="lamp-housing" class="cls-18" x="90" y="30.25" width="80" height="50"/>
+          <circle id="lamp" class="cls-2" cx="130" cy="55.25" r="8"/>
+          <rect id="condenser" class="cls-21" x="100" y="80.25" width="60" height="14"/>
+        </g>
+        <rect id="carriage" class="cls-20" x="82" y="110.25" width="20" height="10"/>
+        <rect id="negative-stage" class="cls-25" x="98" y="98.25" width="64" height="6"/>
+        <polygon id="bellows" class="cls-18" points="105 104.25 155 104.25 142 140.25 118 140.25 105 104.25"/>
+        <polygon id="light-path" class="cls-23" points="108 104.25 152 104.25 138 140.25 122 140.25 108 104.25"/>
+        <polygon id="light-cone" class="cls-23" points="122 156.25 138 156.25 165 246.25 95 246.25 122 156.25"/>
+        <rect id="lens" class="cls-17" x="118" y="140.25" width="24" height="16"/>
+        <rect id="easel" class="cls-8" x="90" y="246.25" width="80" height="14"/>
+        <rect id="paper-plane" class="cls-4" x="95" y="244.25" width="70" height="4"/>
+        <g id="callout-lines">
+          <line class="cls-22" x1="170" y1="55.25" x2="200" y2="55.25"/>
+          <line class="cls-22" x1="160" y1="87.25" x2="200" y2="87.25"/>
+          <line class="cls-22" x1="162" y1="101.25" x2="200" y2="101.25"/>
+          <line class="cls-22" x1="142" y1="148.25" x2="200" y2="148.25"/>
+          <line class="cls-22" x1="165" y1="246.25" x2="200" y2="246.25"/>
+          <line class="cls-22" x1="74" y1="190.25" x2="20" y2="190.25"/>
+        </g>
+      </g>
+      <g id="test-strip">
+        <rect id="strip-field-1" class="cls-12" x="230" y="20.25" width="34" height="40"/>
+        <rect id="strip-field-2" class="cls-3" x="264" y="20.25" width="34" height="40"/>
+        <rect id="strip-field-3" class="cls-15" x="298" y="20.25" width="34" height="40"/>
+        <rect id="strip-field-4" class="cls-19" x="332" y="20.25" width="34" height="40"/>
+        <rect id="strip-field-5" class="cls-11" x="366" y="20.25" width="34" height="40"/>
+      </g>
+      <g id="gradation-bars">
+        <g id="gradation-bar-1">
+          <rect class="cls-10" x="430" y="20.25" width="28" height="40"/>
+          <rect class="cls-16" x="458" y="20.25" width="28" height="40"/>
+        </g>
+        <g id="gradation-bar-2">
+          <rect class="cls-3" x="494" y="20.25" width="28" height="40"/>
+          <rect class="cls-7" x="522" y="20.25" width="28" height="40"/>
+        </g>
+        <g id="gradation-bar-3">
+          <rect class="cls-12" x="558" y="20.25" width="28" height="40"/>
+          <rect class="cls-11" x="586" y="20.25" width="28" height="40"/>
+        </g>
+      </g>
+      <g id="dodge-burn">
+        <rect id="print-paper" class="cls-15" x="230" y="110.25" width="170" height="60"/>
+        <ellipse id="dodged-area" class="cls-26" cx="270" cy="148.25" rx="26" ry="14"/>
+        <ellipse id="burned-area" class="cls-24" cx="360" cy="140.25" rx="26" ry="18"/>
+        <g id="dodging-card">
+          <line class="cls-13" x1="270" y1="96.25" x2="270" y2="124.25"/>
+          <ellipse class="cls-25" cx="270" cy="132.25" rx="16" ry="6"/>
+        </g>
+      </g>
+      <g id="developing-trays">
+        <g id="tray-1">
+          <rect class="cls-18" x="230" y="210.25" width="34" height="26"/>
+          <rect class="cls-1" x="231" y="220.25" width="32" height="15"/>
+        </g>
+        <g id="process-arrow-1">
+          <line class="cls-13" x1="267" y1="230.25" x2="274" y2="230.25"/>
+          <polygon class="cls-25" points="278 230.25 273 227.25 273 233.25 278 230.25"/>
+        </g>
+        <g id="tray-2">
+          <rect class="cls-18" x="278" y="210.25" width="34" height="26"/>
+          <rect class="cls-28" x="279" y="220.25" width="32" height="15"/>
+        </g>
+        <g id="process-arrow-2">
+          <line class="cls-13" x1="315" y1="230.25" x2="322" y2="230.25"/>
+          <polygon class="cls-25" points="326 230.25 321 227.25 321 233.25 326 230.25"/>
+        </g>
+        <g id="tray-3">
+          <rect class="cls-18" x="326" y="210.25" width="34" height="26"/>
+          <rect class="cls-27" x="327" y="220.25" width="32" height="15"/>
+        </g>
+        <g id="process-arrow-3">
+          <line class="cls-13" x1="363" y1="230.25" x2="370" y2="230.25"/>
+          <polygon class="cls-25" points="374 230.25 369 227.25 369 233.25 374 230.25"/>
+        </g>
+        <g id="tray-4">
+          <rect class="cls-18" x="374" y="210.25" width="34" height="26"/>
+          <rect class="cls-28" x="375" y="220.25" width="32" height="15"/>
+        </g>
+      </g>
+      <g id="toning-grid">
+        <rect id="toning-untreated" class="cls-6" x="430" y="120.25" width="40" height="60"/>
+        <rect id="toning-selenium" class="cls-14" x="478" y="120.25" width="40" height="60"/>
+        <rect id="toning-sepia" class="cls-9" x="526" y="120.25" width="40" height="60"/>
+        <rect id="toning-blue-toning" class="cls-5" x="574" y="120.25" width="40" height="60"/>
+      </g>
+    </g>
+  </g>
+</svg>

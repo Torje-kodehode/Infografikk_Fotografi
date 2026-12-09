@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="film-cross-section" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500.38 258.65">
+  <g id="film-cross-section-2" data-name="film-cross-section">
+    <g id="film-cross-section-3" data-name="film-cross-section">
+      <g id="film-layers">
+        <rect id="protective-layer" x="20.38" y="86.27" width="400" height="12" style="fill: #d9d2c3; stroke: #231f1c; stroke-width: .75px;"/>
+        <rect id="emulsion-layer" x="20.38" y="98.27" width="400" height="56" style="fill: #d9a93f; stroke: #231f1c; stroke-width: .75px;"/>
+        <rect id="film-base" x="20.38" y="154.27" width="400" height="72" style="fill: #b9c6cf; stroke: #231f1c; stroke-width: .75px;"/>
+        <rect id="anti-halation-layer" x="20.38" y="226.27" width="400" height="12" style="fill: #2e2e32; stroke: #231f1c; stroke-width: .75px;"/>
+      </g>
+      <g id="silver-halide-crystals">
+        <polygon id="crystal-1" points="273.64 132.16 266.52 140.86 262.55 130.35 273.64 132.16" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-2" points="308.02 142.3 313.89 136.96 315.58 144.7 308.02 142.3" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-3" points="395.73 135.34 384.24 133.16 391.89 124.3 395.73 135.34" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-4" points="203.26 113.01 213.4 112.42 208.85 121.49 203.26 113.01" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-5" points="37.9 111.9 33.42 119.7 28.9 111.92 37.9 111.9" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-6" points="326.6 117.31 316.02 113.47 324.62 106.23 326.6 117.31" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-7" points="268.58 107.83 266.74 115.41 261.11 110.02 268.58 107.83" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-8" points="113.65 109.46 110.71 121.15 102.06 112.77 113.65 109.46" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-9" points="136.9 137.55 145.3 143.22 136.2 147.65 136.9 137.55" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-10" points="113.1 140.73 105.1 147.95 102.85 137.4 113.1 140.73" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-11" points="374.3 122.29 366.17 117.65 374.26 112.93 374.3 122.29" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-12" points="80.14 105.57 89.17 106.7 83.68 113.96 80.14 105.57" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-13" points="27.71 137 26.35 127.84 34.97 131.25 27.71 137" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-14" points="337.43 125.16 344.77 119.68 345.86 128.78 337.43 125.16" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-15" points="305.83 109.43 294.67 113.89 296.39 101.99 305.83 109.43" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-16" points="317.36 133.96 319.58 141.51 311.93 139.66 317.36 133.96" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-17" points="173.32 129.56 165.7 131.35 167.96 123.85 173.32 129.56" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-18" points="98.03 137.58 102.07 145.22 93.43 144.91 98.03 137.58" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-19" points="382.08 146.31 383.33 137.11 390.67 142.79 382.08 146.31" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-20" points="229.82 130.97 234.01 138.09 225.76 138.17 229.82 130.97" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-21" points="338.83 137.4 333.67 143.45 331.02 135.96 338.83 137.4" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-22" points="68.64 116.25 63.33 125.24 58.19 116.16 68.64 116.25" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-23" points="156.68 146.81 155.35 136.74 164.74 140.62 156.68 146.81" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-24" points="152.82 116.79 145.37 113.54 151.9 108.71 152.82 116.79" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-25" points="297.7 145.62 289.4 147.46 291.95 139.36 297.7 145.62" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-26" points="407.7 132.04 402.29 124.18 411.8 123.42 407.7 132.04" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-27" points="251.48 140.33 256.64 132.03 261.24 140.64 251.48 140.33" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-28" points="45.18 141.27 51.89 137.02 52.21 144.95 45.18 141.27" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-29" points="356.35 109.27 349.02 117.42 345.62 107 356.35 109.27" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-30" points="266.08 138.12 270.98 131.48 274.29 139.05 266.08 138.12" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-31" points="80.68 139.89 86.88 133.27 89.5 141.95 80.68 139.89" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-32" points="405.45 140.65 413.7 131.9 417.15 143.41 405.45 140.65" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-33" points="214.38 139.5 211.79 129.98 221.32 132.49 214.38 139.5" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-34" points="188.85 111.44 181.05 116.74 180.38 107.33 188.85 111.44" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-35" points="393.92 134.98 394.23 125.03 402.68 130.28 393.92 134.98" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-36" points="66.94 111.84 64.57 122.77 56.29 115.25 66.94 111.84" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-37" points="164.93 130.09 173.46 137.26 162.99 141.07 164.93 130.09" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-38" points="281.83 129.95 288.61 136.41 279.62 139.05 281.83 129.95" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-39" points="133.9 118.74 142.57 125.7 132.21 129.74 133.9 118.74" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-40" points="135.85 139.23 146.46 139.05 141.32 148.32 135.85 139.23" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-41" points="30.4 122.54 37.94 127.22 30.12 131.41 30.4 122.54" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-42" points="207.95 131.46 210.3 141.79 200.18 138.67 207.95 131.46" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-43" points="164.96 125.15 165.32 136.13 155.62 130.95 164.96 125.15" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-44" points="160.27 132.12 169.4 139.21 158.71 143.57 160.27 132.12" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-45" points="397.51 141.56 406.98 138.21 405.14 148.08 397.51 141.56" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-46" points="85.42 139.04 94.72 131.71 96.42 143.44 85.42 139.04" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-47" points="296.86 139.2 287.55 133.41 297.23 128.25 296.86 139.2" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-48" points="322.62 131.28 328.2 122.18 333.3 131.56 322.62 131.28" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-49" points="266.77 129.72 273.64 137.73 263.27 139.68 266.77 129.72" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-50" points="35.69 107.82 44.56 111.77 36.69 117.47 35.69 107.82" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-51" points="118.35 133.92 108.18 136.63 110.91 126.46 118.35 133.92" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-52" points="212.57 118.32 204.93 115.83 210.9 110.46 212.57 118.32" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-53" points="155.1 114.28 146.85 116.82 148.76 108.41 155.1 114.28" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-54" points="201.98 117.49 212.4 117.93 206.8 126.75 201.98 117.49" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-55" points="115.98 143.11 119.38 136.1 123.76 142.56 115.98 143.11" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-56" points="137.68 117.68 137.77 125.97 130.54 121.91 137.68 117.68" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-57" points="176.93 111.03 166.51 110.27 172.38 101.62 176.93 111.03" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-58" points="243.48 117.62 236.21 124.92 233.54 114.96 243.48 117.62" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-59" points="338.6 117.1 349.14 121.2 340.33 128.29 338.6 117.1" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-60" points="164.73 109.33 175.02 108.06 170.98 117.62 164.73 109.33" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-61" points="392.38 147.9 393.54 137.54 401.92 143.73 392.38 147.9" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-62" points="367.1 104.39 375.32 103.48 371.99 111.05 367.1 104.39" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-63" points="269.32 107.78 265.57 117.61 258.92 109.45 269.32 107.78" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-64" points="171.4 127.57 169.12 119.1 177.6 121.36 171.4 127.57" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-65" points="407.71 117.14 401.92 127.6 395.76 117.36 407.71 117.14" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-66" points="250.21 116.3 260.51 110.04 260.79 122.08 250.21 116.3" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-67" points="180.98 118.76 191.09 112.2 191.71 124.24 180.98 118.76" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-68" points="134.88 121.07 142.96 123.05 137.21 129.06 134.88 121.07" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-69" points="201.66 111.69 202.12 122.86 192.21 117.67 201.66 111.69" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+        <polygon id="crystal-70" points="38.21 124.46 32.85 131.66 29.28 123.41 38.21 124.46" style="fill: #fff6dc; stroke: #231f1c; stroke-width: .4px;"/>
+      </g>
+      <g id="light-arrows">
+        <g id="light-arrow-1">
+          <line id="light-arrow-1-shaft" x1="56.38" y1="20.27" x2="77.12" y2="73.88" style="fill: none; stroke: #e0a030; stroke-width: 1.5px;"/>
+          <polygon id="light-arrow-1-arrowhead" points="80.38 82.27 73.86 75.14 80.39 72.61 80.38 82.27" style="fill: #e0a030;"/>
+        </g>
+        <g id="light-arrow-2">
+          <line id="light-arrow-2-shaft" x1="156.38" y1="20.27" x2="177.12" y2="73.88" style="fill: none; stroke: #e0a030; stroke-width: 1.5px;"/>
+          <polygon id="light-arrow-2-arrowhead" points="180.38 82.27 173.87 75.14 180.4 72.61 180.38 82.27" style="fill: #e0a030;"/>
+        </g>
+        <g id="light-arrow-3">
+          <line id="light-arrow-3-shaft" x1="256.38" y1="20.27" x2="277.12" y2="73.88" style="fill: none; stroke: #e0a030; stroke-width: 1.5px;"/>
+          <polygon id="light-arrow-3-arrowhead" points="280.38 82.27 273.86 75.14 280.39 72.61 280.38 82.27" style="fill: #e0a030;"/>
+        </g>
+        <g id="light-arrow-4">
+          <line id="light-arrow-4-shaft" x1="356.38" y1="20.27" x2="377.12" y2="73.88" style="fill: none; stroke: #e0a030; stroke-width: 1.5px;"/>
+          <polygon id="light-arrow-4-arrowhead" points="380.38 82.27 373.86 75.14 380.39 72.61 380.38 82.27" style="fill: #e0a030;"/>
+        </g>
+      </g>
+      <g id="leader-lines">
+        <line id="leader-protective-layer" x1="420.38" y1="92.27" x2="480.38" y2="92.27" style="fill: none; stroke: #231f1c; stroke-width: .5px;"/>
+        <line id="leader-emulsion-layer" x1="420.38" y1="126.27" x2="480.38" y2="126.27" style="fill: none; stroke: #231f1c; stroke-width: .5px;"/>
+        <line id="leader-film-base" x1="420.38" y1="190.27" x2="480.38" y2="190.27" style="fill: none; stroke: #231f1c; stroke-width: .5px;"/>
+        <line id="leader-anti-halation-layer" x1="420.38" y1="232.27" x2="480.38" y2="232.27" style="fill: none; stroke: #231f1c; stroke-width: .5px;"/>
+      </g>
+    </g>
+  </g>
+</svg>

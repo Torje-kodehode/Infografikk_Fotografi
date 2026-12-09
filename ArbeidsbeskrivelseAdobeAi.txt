@@ -1,0 +1,94 @@
+Analyze the attached PDF as an existing visual design system.
+
+My goal is to convert this document into reusable, editable design assets for a website that will subsequently be designed in Figma and implemented with HTML and CSS.
+
+IMPORTANT:
+Do not redesign the project from scratch.
+Preserve the visual identity and graphic language of the original PDF.
+
+Analyze the PDF and identify:
+
+1. Typography hierarchy
+   - display headings
+   - section headings
+   - body text
+   - captions
+   - labels
+   - numbering
+   - technical annotations
+
+2. Color system
+   - background colors
+   - text colors
+   - accent colors
+   - diagram colors
+   - approximate HEX values where appropriate
+
+3. Graphic elements
+   - diagrams
+   - line drawings
+   - optical illustrations
+   - arrows
+   - numbering systems
+   - rules and dividers
+   - symbols
+   - graphic patterns
+
+4. Repeating layout rules
+   - margins
+   - spacing
+   - columns
+   - alignment
+   - visual hierarchy
+   - recurring modules
+
+Then convert the visual system into a reusable UI asset set suitable for Figma.
+
+Separate the design into:
+
+A. VECTOR ASSETS
+Create clean editable vector versions of graphic elements that should remain illustrations.
+Prefer SVG-compatible vector geometry.
+
+B. UI COMPONENTS
+Identify elements that should instead be recreated as editable Figma components, such as:
+- navigation
+- buttons
+- cards
+- labels
+- section headings
+- information panels
+- image containers
+
+C. WEB CONTENT
+Identify text that should remain real HTML text rather than being embedded inside SVG graphics.
+
+D. DESIGN TOKENS
+Create a compact specification containing:
+- colors
+- typography
+- spacing
+- border weights
+- border radius if applicable
+- component spacing
+- maximum content width
+
+E. FIGMA STRUCTURE
+Recommend a Figma page/frame structure for translating this graphic identity into a responsive website.
+
+The final Figma design needs to be practical to reproduce using semantic HTML and CSS.
+
+Avoid converting complete pages into single flattened images.
+Avoid outlining body text unless absolutely necessary.
+Keep illustration assets separate from interface elements.
+
+The workflow should be:
+
+Original PDF
+→ editable Illustrator/vector assets
+→ Figma UI layout and components
+→ semantic HTML and CSS
+→ responsive website
+
+First analyze the document and propose the asset/component structure.
+Do not redesign or simplify the visual identity until that analysis is complete.

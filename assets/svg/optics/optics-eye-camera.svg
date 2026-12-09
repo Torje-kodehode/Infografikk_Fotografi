@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="optics-eye-camera" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 646 481">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        stroke: #231f1c;
+      }
+
+      .cls-2, .cls-7, .cls-8, .cls-4, .cls-5, .cls-9, .cls-10, .cls-11, .cls-12, .cls-13 {
+        fill: none;
+      }
+
+      .cls-3 {
+        fill: #d9a21b;
+      }
+
+      .cls-3, .cls-14, .cls-8, .cls-15, .cls-9, .cls-12 {
+        stroke-width: .75px;
+      }
+
+      .cls-14 {
+        fill: #b5cfdb;
+      }
+
+      .cls-14, .cls-15 {
+        stroke: #7a98a8;
+      }
+
+      .cls-7 {
+        stroke: #9e2a2b;
+      }
+
+      .cls-7, .cls-10 {
+        stroke-width: 3px;
+      }
+
+      .cls-8, .cls-11 {
+        stroke: #b03a2e;
+      }
+
+      .cls-8, .cls-12 {
+        stroke-linejoin: round;
+      }
+
+      .cls-15 {
+        fill: #b7d0dc;
+      }
+
+      .cls-16 {
+        fill: #231f1c;
+      }
+
+      .cls-5, .cls-9 {
+        stroke-dasharray: 3 3;
+      }
+
+      .cls-6 {
+        fill: #f7f1e3;
+      }
+
+      .cls-17 {
+        fill: #b03a2e;
+      }
+
+      .cls-9 {
+        stroke: #cfc3a5;
+      }
+
+      .cls-10 {
+        stroke: #2f5f86;
+      }
+
+      .cls-11 {
+        stroke-width: 2.5px;
+      }
+
+      .cls-12 {
+        stroke: #e0a030;
+      }
+
+      .cls-13 {
+        stroke: #c99a3e;
+        stroke-width: 7px;
+      }
+    </style>
+  </defs>
+  <g id="optics-eye-camera-2" data-name="optics-eye-camera">
+    <g id="eye">
+      <line id="optical-axis" class="cls-9" x1="24" y1="115.5" x2="559" y2="115.5"/>
+      <path id="optic-nerve" class="cls-13" d="M550,155.5l74,45"/>
+      <circle id="eyeball" class="cls-6" cx="464" cy="115.5" r="95"/>
+      <path class="cls-6" d="M372.3,90.5q-26.3,25,0,50"/>
+      <path id="lens" class="cls-14" d="M404,85.5q20,30,0,60Q384,115.5,404,85.5Z"/>
+      <path id="retina" class="cls-11" d="M525.07,42.7c40.21,33.71,45.47,93.63,11.77,133.83-3.57,4.26-7.51,8.2-11.77,11.77"/>
+      <circle id="macula" class="cls-3" cx="559" cy="115.5" r="4"/>
+      <line id="iris-upper" class="cls-10" x1="388" y1="55.5" x2="388" y2="88.5"/>
+      <line id="iris-lower" class="cls-10" x1="388" y1="142.5" x2="388" y2="175.5"/>
+      <path class="cls-4" d="M336,70.5q-17,45,0,90"/>
+      <line id="object-arrow-shaft" class="cls-2" x1="24" y1="170.5" x2="24" y2="64.5"/>
+      <polygon id="object-arrow-head" class="cls-16" points="24 58.5 28 68.5 20 68.5 24 58.5"/>
+      <polyline id="ray-1" class="cls-12" points="24 60.5 404 95.5 547.7 160.5"/>
+      <polygon id="ray-1-arrowhead" class="cls-1" points="217.49 78.32 210.28 80.27 210.75 75.09 217.49 78.32"/>
+      <polyline id="ray-4" class="cls-8" points="24 170.5 404 95.5 547.7 70.5"/>
+      <polygon id="ray-4-arrowhead" class="cls-17" points="217.43 132.32 211.07 136.23 210.06 131.13 217.43 132.32"/>
+      <polyline id="ray-2" class="cls-12" points="24 60.5 404 115.5 547.7 160.5"/>
+      <polygon id="ray-2-arrowhead" class="cls-1" points="217.46 88.5 210.16 90.07 210.91 84.93 217.46 88.5"/>
+      <polyline id="ray-5" class="cls-8" points="24 170.5 404 115.5 547.7 70.5"/>
+      <polygon id="ray-5-arrowhead" class="cls-17" points="217.46 142.5 210.91 146.07 210.16 140.93 217.46 142.5"/>
+      <polyline id="ray-3" class="cls-12" points="24 60.5 404 135.5 547.7 160.5"/>
+      <polygon id="ray-3-arrowhead" class="cls-1" points="217.43 98.68 210.06 99.87 211.07 94.77 217.43 98.68"/>
+      <polyline id="ray-6" class="cls-8" points="24 170.5 404 135.5 547.7 70.5"/>
+      <polygon id="ray-6-arrowhead" class="cls-17" points="217.49 152.68 210.75 155.91 210.28 150.73 217.49 152.68"/>
+    </g>
+    <g id="camera">
+      <rect id="camera-body" class="cls-6" x="384" y="270.5" width="180" height="190"/>
+      <rect id="lens-barrel" class="cls-6" x="314" y="310.5" width="70" height="110"/>
+      <rect id="viewfinder" class="cls-6" x="424" y="256.5" width="50" height="14"/>
+      <line id="optical-axis-2" data-name="optical-axis" class="cls-9" x1="24" y1="365.5" x2="556" y2="365.5"/>
+      <path id="lens-2" data-name="lens" class="cls-15" d="M344,315.5q18,50,0,100Q326,365.5,344,315.5Z"/>
+      <line id="aperture-blade-upper" class="cls-10" x1="372" y1="312.5" x2="372" y2="342.5"/>
+      <line id="aperture-blade-lower" class="cls-10" x1="372" y1="388.5" x2="372" y2="418.5"/>
+      <line id="shutter" class="cls-5" x1="544" y1="275.5" x2="544" y2="455.5"/>
+      <line id="film-plane" class="cls-7" x1="556" y1="290.5" x2="556" y2="440.5"/>
+      <line id="object-arrow-shaft-2" data-name="object-arrow-shaft" class="cls-2" x1="24" y1="420.5" x2="24" y2="314.5"/>
+      <polygon id="object-arrow-head-2" data-name="object-arrow-head" class="cls-16" points="24 308.5 28 318.5 20 318.5 24 308.5"/>
+      <polyline id="ray-1-2" data-name="ray-1" class="cls-12" points="24 310.5 344 345.5 556 405.5"/>
+      <polygon id="ray-1-arrowhead-2" data-name="ray-1-arrowhead" class="cls-1" points="187.48 319.63 180.24 321.45 180.8 316.28 187.48 319.63"/>
+      <polyline id="ray-4-2" data-name="ray-4" class="cls-8" points="24 420.5 344 345.5 556 325.5"/>
+      <polygon id="ray-4-arrowhead-2" data-name="ray-4-arrowhead" class="cls-17" points="187.41 400.95 181.19 405.08 180 400.02 187.41 400.95"/>
+      <polyline id="ray-2-2" data-name="ray-2" class="cls-12" points="24 310.5 344 365.5 556 405.5"/>
+      <polygon id="ray-2-arrowhead-2" data-name="ray-2-arrowhead" class="cls-1" points="187.45 324.84 180.11 326.22 180.99 321.09 187.45 324.84"/>
+      <polyline id="ray-5-2" data-name="ray-5" class="cls-8" points="24 420.5 344 365.5 556 325.5"/>
+      <polygon id="ray-5-arrowhead-2" data-name="ray-5-arrowhead" class="cls-17" points="187.45 406.16 180.99 409.91 180.11 404.78 187.45 406.16"/>
+      <polyline id="ray-3-2" data-name="ray-3" class="cls-12" points="24 310.5 344 385.5 556 405.5"/>
+      <polygon id="ray-3-arrowhead-2" data-name="ray-3-arrowhead" class="cls-1" points="187.41 330.05 180 330.98 181.19 325.92 187.41 330.05"/>
+      <polyline id="ray-6-2" data-name="ray-6" class="cls-8" points="24 420.5 344 385.5 556 325.5"/>
+      <polygon id="ray-6-arrowhead-2" data-name="ray-6-arrowhead" class="cls-17" points="187.48 411.37 180.8 414.72 180.24 409.55 187.48 411.37"/>
+    </g>
+  </g>
+</svg>

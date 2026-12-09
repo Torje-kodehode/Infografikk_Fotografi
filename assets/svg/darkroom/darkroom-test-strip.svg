@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-test-strip" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210.5 80.5">
+  <g id="darkroom-test-strip-2" data-name="darkroom-test-strip">
+    <rect id="strip-field-1" x="20.25" y="20.25" width="34" height="40" style="fill: #ede4d0; stroke: #231f1c; stroke-width: .5px;"/>
+    <rect id="strip-field-2" x="54.25" y="20.25" width="34" height="40" style="fill: #c9bfa9; stroke: #231f1c; stroke-width: .5px;"/>
+    <rect id="strip-field-3" x="88.25" y="20.25" width="34" height="40" style="fill: #9a917f; stroke: #231f1c; stroke-width: .5px;"/>
+    <rect id="strip-field-4" x="122.25" y="20.25" width="34" height="40" style="fill: #5e574b; stroke: #231f1c; stroke-width: .5px;"/>
+    <rect id="strip-field-5" x="156.25" y="20.25" width="34" height="40" style="fill: #231f1c; stroke: #231f1c; stroke-width: .5px;"/>
+  </g>
+</svg>

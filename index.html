@@ -1,0 +1,879 @@
+<!doctype html>
+<html lang="no" data-theme="auto">
+  <head>
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <meta
+      name="description"
+      content="En digital innføring i fotografiets optikk, eksponering, film og mørkeromsarbeid."
+    />
+
+    <title>Fotografiets lære</title>
+
+    <link rel="stylesheet" href="style.css" />
+
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ========================================
+         HOPPLENKE
+    ========================================= -->
+
+    <a class="skip-link" href="#hovedinnhold"> Hopp til hovedinnhold </a>
+
+    <!-- ========================================
+         SIDEHODE
+    ========================================= -->
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a
+          class="site-logo"
+          href="#toppen"
+          aria-label="Fotografiets lære, gå til toppen"
+        >
+          Fotografiets lære
+        </a>
+
+        <div class="header-actions">
+          <button
+            class="theme-button"
+            id="theme-button"
+            type="button"
+            aria-haspopup="true"
+            aria-expanded="false"
+            aria-controls="theme-menu"
+          >
+            <span class="theme-icon" aria-hidden="true"> ◐ </span>
+
+            <span class="theme-button-label"> Visning </span>
+          </button>
+
+          <button
+            class="menu-button"
+            id="menu-button"
+            type="button"
+            aria-expanded="false"
+            aria-controls="main-navigation"
+          >
+            <span class="menu-button-text"> Meny </span>
+
+            <span class="menu-icon" aria-hidden="true">
+              <span></span>
+              <span></span>
+              <span></span>
+            </span>
+          </button>
+        </div>
+
+        <!-- TEMAVALG -->
+
+        <div class="theme-menu" id="theme-menu" hidden>
+          <p class="theme-menu-title">Velg visning</p>
+
+          <button type="button" data-theme-choice="auto" aria-pressed="true">
+            Automatisk
+          </button>
+
+          <button type="button" data-theme-choice="light" aria-pressed="false">
+            Lys
+          </button>
+
+          <button type="button" data-theme-choice="dark" aria-pressed="false">
+            Mørk
+          </button>
+        </div>
+
+        <!-- HOVEDNAVIGASJON -->
+
+        <nav
+          class="main-navigation"
+          id="main-navigation"
+          aria-label="Hovednavigasjon"
+        >
+          <ul>
+            <li>
+              <a href="#optikk"> Optikk </a>
+            </li>
+
+            <li>
+              <a href="#eksponering"> Eksponering </a>
+            </li>
+
+            <li>
+              <a href="#film"> Film </a>
+            </li>
+
+            <li>
+              <a href="#morkerom"> Mørkerom </a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- ========================================
+         HOVEDINNHOLD
+    ========================================= -->
+
+    <main id="hovedinnhold">
+      <!-- ====================================
+             INTRO
+        ===================================== -->
+
+      <section class="hero page-shell" id="toppen" aria-labelledby="sidetittel">
+        <p class="eyebrow">Fotografiets lære</p>
+
+        <h1 id="sidetittel">Fotografiets lære</h1>
+
+        <p class="hero-subtitle">
+          Lys, optikk, eksponering og det fotografiske bildet
+        </p>
+
+        <p class="hero-introduction">
+          En visuell innføring i hvordan lys formes, registreres og bearbeides
+          fra motiv til ferdig bilde.
+        </p>
+      </section>
+
+      <!-- ====================================
+             OPTIKK
+        ===================================== -->
+
+      <section
+        class="chapter page-shell"
+        id="optikk"
+        aria-labelledby="optikk-tittel"
+      >
+        <header class="chapter-header">
+          <p class="chapter-number">Del 1</p>
+
+          <div>
+            <p class="eyebrow">Optikk</p>
+
+            <h2 id="optikk-tittel">Lyset, øyet og kameraet</h2>
+          </div>
+        </header>
+
+        <!-- ØYE OG KAMERA -->
+
+        <article class="content-module" aria-labelledby="oye-kamera-tittel">
+          <header class="module-header">
+            <p class="module-number" aria-hidden="true">01</p>
+
+            <h3 id="oye-kamera-tittel">Øyet og kameraet</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <img
+              src="./assets/svg/optics/optics-eye-camera.svg"
+              alt="Diagram som sammenligner lysgangen gjennom øyet og kameraet."
+            />
+
+            <figcaption>
+              Øyet og kameraet bruker linser og en lysfølsom flate til å danne
+              et bilde.
+            </figcaption>
+          </figure>
+
+          <div class="prose-columns">
+            <p>
+              <strong class="lead-term"> Tre stråler </strong>
+
+              Lys kan beskrives som stråler som beveger seg fra motivet og
+              brytes når de passerer gjennom optiske elementer.
+            </p>
+
+            <p>
+              Illustrasjonene er bygget som redigerbare vektorer i Illustrator
+              og brukes her som selvstendige SVG-ressurser.
+            </p>
+          </div>
+        </article>
+
+        <!-- LINSER -->
+
+        <article class="content-module" aria-labelledby="linser-tittel">
+          <header class="module-header">
+            <p class="module-number" aria-hidden="true">02</p>
+
+            <h3 id="linser-tittel">Linser og brennpunkt</h3>
+          </header>
+
+          <div class="diagram-grid diagram-grid-two">
+            <figure class="diagram-card">
+              <img
+                src="./assets/svg/optics/optics-convex-lens.svg"
+                alt="Parallelle lysstråler samles i et brennpunkt etter en konveks linse."
+              />
+
+              <figcaption>En konveks linse samler lysstrålene.</figcaption>
+            </figure>
+
+            <figure class="diagram-card">
+              <img
+                src="./assets/svg/optics/optics-concave-lens.svg"
+                alt="Lysstråler spres etter å ha passert gjennom en konkav linse."
+              />
+
+              <figcaption>En konkav linse sprer lysstrålene.</figcaption>
+            </figure>
+          </div>
+        </article>
+
+        <!-- BILDEDANNELSE -->
+
+        <article class="content-module" aria-labelledby="bildedannelse-tittel">
+          <header class="module-header">
+            <p class="module-number" aria-hidden="true">03</p>
+
+            <h3 id="bildedannelse-tittel">Bildedannelse</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <img
+              src="./assets/svg/optics/optics-image-formation.svg"
+              alt="Diagram som viser hvordan en linse danner et omvendt bilde på et bildeplan."
+            />
+
+            <figcaption>
+              Motiv, linse, brennpunkt og bildeplan danner ett sammenhengende
+              optisk system.
+            </figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <!-- ====================================
+             EKSPONERING
+        ===================================== -->
+
+      <section
+        class="chapter page-shell"
+        id="eksponering"
+        aria-labelledby="eksponering-tittel"
+      >
+        <header class="chapter-header">
+          <p class="chapter-number">Del 2</p>
+
+          <div>
+            <p class="eyebrow">Eksponering</p>
+
+            <h2 id="eksponering-tittel">Kontroll av lyset</h2>
+          </div>
+        </header>
+
+        <!-- SPEKTRUM -->
+
+        <article class="content-module" aria-labelledby="spektrum-tittel">
+          <header class="module-header">
+            <h3 id="spektrum-tittel">Det synlige spekteret</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <img
+              src="./assets/svg/exposure/exposure-visible-spectrum.svg"
+              alt="Fargespekter fra fiolett gjennom blått, grønt og gult til rødt."
+            />
+
+            <div class="spectrum-scale" aria-hidden="true">
+              <span>400 nm</span>
+              <span>500 nm</span>
+              <span>600 nm</span>
+              <span>700 nm</span>
+            </div>
+
+            <div class="range-labels" aria-hidden="true">
+              <span>Ultrafiolett</span>
+              <span>Synlig lys</span>
+              <span>Infrarødt</span>
+            </div>
+
+            <figcaption>
+              Det menneskelige øyet registrerer bare en avgrenset del av det
+              elektromagnetiske spekteret.
+            </figcaption>
+          </figure>
+        </article>
+
+        <!-- AVSTANDSLOV -->
+
+        <article class="content-module" aria-labelledby="avstand-tittel">
+          <header class="module-header">
+            <h3 id="avstand-tittel">Avstand og lys</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <img
+              src="./assets/svg/exposure/exposure-distance-law.svg"
+              alt="Diagram som viser hvordan lyset fordeles over et større område når avstanden øker."
+            />
+
+            <div class="distance-labels">
+              <div>
+                <strong>1 m</strong>
+                <span>Alt lyset</span>
+              </div>
+
+              <div>
+                <strong>2 m</strong>
+                <span>En firedel</span>
+              </div>
+
+              <div>
+                <strong>3 m</strong>
+                <span>En nidel</span>
+              </div>
+            </div>
+
+            <figcaption>
+              Når avstanden til lyskilden øker, fordeles lyset over et større
+              område.
+            </figcaption>
+          </figure>
+        </article>
+
+        <!-- BLENDER -->
+
+        <article class="content-module" aria-labelledby="blender-tittel">
+          <header class="module-header">
+            <h3 id="blender-tittel">Blender</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <p class="scroll-instruction" id="blender-scroll-hint">
+              Diagrammet kan rulles vannrett.
+            </p>
+
+            <div
+              class="horizontal-diagram"
+              tabindex="0"
+              role="region"
+              aria-labelledby="blender-tittel"
+              aria-describedby="blender-scroll-hint"
+            >
+              <div class="horizontal-diagram-inner">
+                <img
+                  src="./assets/svg/exposure/exposure-aperture.svg"
+                  alt="Blenderåpninger fra f/22 til f/2."
+                />
+
+                <div class="eight-step-scale" aria-hidden="true">
+                  <span>f/22</span>
+                  <span>f/16</span>
+                  <span>f/11</span>
+                  <span>f/8</span>
+                  <span>f/5,6</span>
+                  <span>f/4</span>
+                  <span>f/2,8</span>
+                  <span>f/2</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="opposing-labels">
+              <span>Større dybdeskarphet</span>
+              <span>Mindre dybdeskarphet</span>
+            </div>
+
+            <figcaption>
+              Blenderåpningen påvirker både lysmengde og hvor stor del av bildet
+              som oppleves skarpt.
+            </figcaption>
+          </figure>
+        </article>
+
+        <!-- LUKKERTID -->
+
+        <article class="content-module" aria-labelledby="lukkertid-tittel">
+          <header class="module-header">
+            <h3 id="lukkertid-tittel">Lukkertid</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <p class="scroll-instruction" id="lukkertid-scroll-hint">
+              Diagrammet kan rulles vannrett.
+            </p>
+
+            <div
+              class="horizontal-diagram"
+              tabindex="0"
+              role="region"
+              aria-labelledby="lukkertid-tittel"
+              aria-describedby="lukkertid-scroll-hint"
+            >
+              <div class="horizontal-diagram-inner">
+                <img
+                  src="./assets/svg/exposure/exposure-shutter-speed.svg"
+                  alt="Illustrasjon av bevegelse ved lukkertider fra 1/1000 sekund til 1/8 sekund."
+                />
+
+                <div class="eight-step-scale" aria-hidden="true">
+                  <span>1/1000</span>
+                  <span>1/500</span>
+                  <span>1/250</span>
+                  <span>1/125</span>
+                  <span>1/60</span>
+                  <span>1/30</span>
+                  <span>1/15</span>
+                  <span>1/8</span>
+                </div>
+              </div>
+            </div>
+
+            <figcaption>
+              Kort lukkertid fryser bevegelse, mens lengre lukkertid kan
+              registrere et bevegelsesspor.
+            </figcaption>
+          </figure>
+        </article>
+
+        <!-- ISO -->
+
+        <article class="content-module" aria-labelledby="iso-tittel">
+          <header class="module-header">
+            <h3 id="iso-tittel">ISO</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <p class="scroll-instruction" id="iso-scroll-hint">
+              Diagrammet kan rulles vannrett.
+            </p>
+
+            <div
+              class="horizontal-diagram"
+              tabindex="0"
+              role="region"
+              aria-labelledby="iso-tittel"
+              aria-describedby="iso-scroll-hint"
+            >
+              <div class="horizontal-diagram-inner">
+                <img
+                  src="./assets/svg/exposure/exposure-iso.svg"
+                  alt="Illustrasjon av kornstruktur ved ISO-verdier fra 25 til 3200."
+                />
+
+                <div class="eight-step-scale" aria-hidden="true">
+                  <span>25</span>
+                  <span>50</span>
+                  <span>100</span>
+                  <span>200</span>
+                  <span>400</span>
+                  <span>800</span>
+                  <span>1600</span>
+                  <span>3200</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="opposing-labels">
+              <span>Finere korn</span>
+              <span>Grovt korn</span>
+            </div>
+
+            <figcaption>
+              ISO beskriver det lysfølsomme materialets følsomhet og påvirker
+              den synlige kornstrukturen.
+            </figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <!-- ====================================
+             FILM
+        ===================================== -->
+
+      <section
+        class="chapter page-shell"
+        id="film"
+        aria-labelledby="film-tittel"
+      >
+        <header class="chapter-header">
+          <p class="chapter-number">Del 3</p>
+
+          <div>
+            <p class="eyebrow">Film</p>
+
+            <h2 id="film-tittel">Det latente bildet</h2>
+          </div>
+        </header>
+
+        <!-- FILM I SNITT -->
+
+        <article class="content-module" aria-labelledby="filmsnitt-tittel">
+          <header class="module-header">
+            <h3 id="filmsnitt-tittel">Filmen i snitt</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <div class="film-diagram-layout">
+              <img
+                src="./assets/svg/film/film-cross-section.svg"
+                alt="Tverrsnitt av fotografisk film med fire lag og lysstråler som treffer emulsjonen."
+              />
+
+              <dl class="film-layer-labels">
+                <div>
+                  <dt>Beskyttelseslag</dt>
+                  <dd>Beskytter emulsjonen.</dd>
+                </div>
+
+                <div>
+                  <dt>Emulsjon</dt>
+                  <dd>Sølvsaltkrystaller i gelatin.</dd>
+                </div>
+
+                <div>
+                  <dt>Bærer</dt>
+                  <dd>Acetat eller polyester.</dd>
+                </div>
+
+                <div>
+                  <dt>Lysstopplag</dt>
+                  <dd>Reduserer gjenskinn.</dd>
+                </div>
+              </dl>
+            </div>
+
+            <figcaption>
+              Alle lagene er til sammen omtrent en tidels millimeter tykke.
+            </figcaption>
+          </figure>
+        </article>
+
+        <!-- LATENT BILDE -->
+
+        <article class="content-module" aria-labelledby="latent-bilde-tittel">
+          <header class="module-header">
+            <h3 id="latent-bilde-tittel">Det skjulte bildet</h3>
+          </header>
+
+          <figure class="diagram-card">
+            <p class="scroll-instruction" id="film-scroll-hint">
+              Diagrammet kan rulles vannrett.
+            </p>
+
+            <div
+              class="horizontal-diagram"
+              tabindex="0"
+              role="region"
+              aria-labelledby="latent-bilde-tittel"
+              aria-describedby="film-scroll-hint"
+            >
+              <div class="film-sequence-inner">
+                <img
+                  src="./assets/svg/film/film-latent-image.svg"
+                  alt="Fire stadier som viser eksponering og fremkalling av et sølvhalidkrystall."
+                />
+
+                <ol class="film-stage-labels">
+                  <li>Sølvbromid, følsomt for lys</li>
+
+                  <li>Lyset setter igjen noen få sølvatomer</li>
+
+                  <li>Fremkalleren gjør krystallen til svart sølv</li>
+
+                  <li>Ubelyste krystaller fjernes i fikseren</li>
+                </ol>
+              </div>
+            </div>
+
+            <figcaption>
+              Eksponeringen danner først et usynlig, latent bilde i emulsjonen.
+            </figcaption>
+          </figure>
+        </article>
+      </section>
+
+      <!-- ====================================
+             MØRKEROM
+        ===================================== -->
+
+      <section
+        class="chapter darkroom-chapter"
+        id="morkerom"
+        aria-labelledby="morkerom-tittel"
+      >
+        <div class="page-shell darkroom-inner">
+          <header class="chapter-header">
+            <p class="chapter-number">Del 4</p>
+
+            <div>
+              <p class="eyebrow">Mørkerom</p>
+
+              <h2 id="morkerom-tittel">Fra negativ til bilde</h2>
+            </div>
+          </header>
+
+          <!-- FREMKALLING -->
+
+          <article class="content-module" aria-labelledby="fremkalling-tittel">
+            <header class="module-header">
+              <h3 id="fremkalling-tittel">Seks steg fra film til negativ</h3>
+            </header>
+
+            <figure class="diagram-card darkroom-card">
+              <p class="scroll-instruction" id="development-scroll-hint">
+                Diagrammet kan rulles vannrett.
+              </p>
+
+              <div
+                class="horizontal-diagram"
+                tabindex="0"
+                role="region"
+                aria-labelledby="fremkalling-tittel"
+                aria-describedby="development-scroll-hint"
+              >
+                <div class="development-sequence-inner">
+                  <img
+                    src="./assets/svg/darkroom/darkroom-development.svg"
+                    alt="Seks stadier i fremkallingen: mørke, fremkaller, stoppbad, fiks, skylling og tørking."
+                  />
+
+                  <ol class="development-labels">
+                    <li>
+                      <strong>I mørke</strong>
+                      <span>Filmen legges i lystett tank.</span>
+                    </li>
+
+                    <li>
+                      <strong>Fremkaller</strong>
+                      <span>6–10 min ved 20 °C</span>
+                    </li>
+
+                    <li>
+                      <strong>Stoppbad</strong>
+                      <span>30 sekunder</span>
+                    </li>
+
+                    <li>
+                      <strong>Fiks</strong>
+                      <span>3–5 minutter</span>
+                    </li>
+
+                    <li>
+                      <strong>Skyll</strong>
+                      <span>5–10 minutter</span>
+                    </li>
+
+                    <li>
+                      <strong>Tørk</strong>
+                      <span>1–2 timer</span>
+                    </li>
+                  </ol>
+                </div>
+              </div>
+
+              <figcaption>
+                Fremkalling, stoppbad, fiksering og skylling gjør det latente
+                bildet synlig og varig.
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- FORSTØRRELSESAPPARAT -->
+
+          <article class="content-module" aria-labelledby="forstorrer-tittel">
+            <header class="module-header">
+              <h3 id="forstorrer-tittel">Forstørrelsesapparatet</h3>
+            </header>
+
+            <figure class="diagram-card darkroom-card">
+              <img
+                src="./assets/svg/darkroom/darkroom-enlarger.svg"
+                alt="Forstørrelsesapparat med lampehus, negativ, objektiv, lyskjegle og fotopapir."
+              />
+
+              <dl class="equipment-labels">
+                <div>
+                  <dt>Lampehus</dt>
+                  <dd>Belyser negativet.</dd>
+                </div>
+
+                <div>
+                  <dt>Kondensor</dt>
+                  <dd>Samler og fordeler lyset.</dd>
+                </div>
+
+                <div>
+                  <dt>Negativ</dt>
+                  <dd>Bildet som skal kopieres.</dd>
+                </div>
+
+                <div>
+                  <dt>Objektiv</dt>
+                  <dd>Projiserer bildet.</dd>
+                </div>
+
+                <div>
+                  <dt>Papir</dt>
+                  <dd>Det lysfølsomme bildeplanet.</dd>
+                </div>
+              </dl>
+
+              <figcaption>
+                Forstørrelsesapparatet projiserer negativet over på lysfølsomt
+                papir.
+              </figcaption>
+            </figure>
+          </article>
+
+          <!-- MØRKEROMSMETODER -->
+
+          <section class="darkroom-methods" aria-labelledby="metoder-tittel">
+            <header class="module-header">
+              <h3 id="metoder-tittel">Metoder i mørkerommet</h3>
+            </header>
+
+            <div class="darkroom-module-grid">
+              <!-- PRØVESTRIPE -->
+
+              <article
+                class="method-module"
+                aria-labelledby="provestripe-tittel"
+              >
+                <h4 id="provestripe-tittel">Prøvestripe</h4>
+
+                <figure>
+                  <img
+                    src="./assets/svg/darkroom/darkroom-test-strip.svg"
+                    alt="Prøvestripe med fem felt fra lyst til mørkt."
+                  />
+
+                  <div class="five-step-scale" aria-hidden="true">
+                    <span>2 s</span>
+                    <span>4 s</span>
+                    <span>8 s</span>
+                    <span>16 s</span>
+                    <span>32 s</span>
+                  </div>
+
+                  <figcaption>
+                    Papiret belyses i felt med økende tid. Velg feltet der
+                    høylysene så vidt har tegning.
+                  </figcaption>
+                </figure>
+              </article>
+
+              <!-- GRADASJON -->
+
+              <article class="method-module" aria-labelledby="gradasjon-tittel">
+                <h4 id="gradasjon-tittel">Gradasjon</h4>
+
+                <figure>
+                  <img
+                    src="./assets/svg/darkroom/darkroom-gradation-bars.svg"
+                    alt="Tre gradasjoner fra myk til hard kontrast."
+                  />
+
+                  <div class="three-step-scale" aria-hidden="true">
+                    <span>Myk 0</span>
+                    <span>Normal 2</span>
+                    <span>Hard 5</span>
+                  </div>
+
+                  <figcaption>
+                    Et tynt negativ kan trenge hardere papir, mens et tett
+                    negativ kan trenge mykere papir.
+                  </figcaption>
+                </figure>
+              </article>
+
+              <!-- SKYGGING OG BRENNING -->
+
+              <article class="method-module" aria-labelledby="skygging-tittel">
+                <h4 id="skygging-tittel">Skygging og brenning</h4>
+
+                <figure>
+                  <img
+                    src="./assets/svg/darkroom/darkroom-dodge-burn.svg"
+                    alt="Fotopapir med et lysere, et mørkere område og et skyggekort."
+                  />
+
+                  <div class="opposing-labels">
+                    <span>Skygging</span>
+                    <span>Brenning</span>
+                  </div>
+
+                  <figcaption>
+                    Skygging holder lys tilbake. Brenning gir et valgt område
+                    mer lys.
+                  </figcaption>
+                </figure>
+              </article>
+
+              <!-- SKÅLENE -->
+
+              <article class="method-module" aria-labelledby="skalene-tittel">
+                <h4 id="skalene-tittel">Skålene</h4>
+
+                <figure>
+                  <img
+                    src="./assets/svg/darkroom/darkroom-developing-trays.svg"
+                    alt="Fire mørkeromsskåler med piler mellom hvert prosesstrinn."
+                  />
+
+                  <ol class="tray-labels">
+                    <li>Fremkaller<br />1–2 min</li>
+                    <li>Stopp<br />30 s</li>
+                    <li>Fiks<br />2–5 min</li>
+                    <li>Skyll<br />5 min</li>
+                  </ol>
+
+                  <figcaption>
+                    Papiret flyttes gjennom skålene i fast rekkefølge.
+                  </figcaption>
+                </figure>
+              </article>
+
+              <!-- TONING -->
+
+              <article
+                class="method-module method-module-wide"
+                aria-labelledby="toning-tittel"
+              >
+                <h4 id="toning-tittel">Toning</h4>
+
+                <figure>
+                  <img
+                    src="./assets/svg/darkroom/darkroom-toning-grid.svg"
+                    alt="Fire toneprøver: ubehandlet, selen, sepia og blåtoning."
+                  />
+
+                  <div class="four-step-scale">
+                    <span>Ubehandlet</span>
+                    <span>Selen</span>
+                    <span>Sepia</span>
+                    <span>Blåtoning</span>
+                  </div>
+
+                  <figcaption>
+                    Toning kan endre bildets fargekarakter og påvirke
+                    sølvbildets uttrykk.
+                  </figcaption>
+                </figure>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <!-- ========================================
+         BUNNTEKST
+    ========================================= -->
+
+    <footer class="site-footer">
+      <div class="page-shell footer-inner">
+        <p>Fotografiets lære</p>
+
+        <p>Digital studieside</p>
+
+        <a href="#toppen"> Til toppen </a>
+      </div>
+    </footer>
+  </body>
+</html>

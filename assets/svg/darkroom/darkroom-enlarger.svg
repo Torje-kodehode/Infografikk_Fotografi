@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-enlarger" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 634.25 290.75">
+  <g id="darkroom-enlarger-2" data-name="darkroom-enlarger">
+    <g id="darkroom-enlarger-3" data-name="darkroom-enlarger">
+      <g id="enlarger">
+        <rect id="column" x="74" y="30.25" width="8" height="230" style="fill: #cfc3a5; stroke: #231f1c;"/>
+        <rect id="baseboard" x="50" y="260.25" width="130" height="10" style="fill: #5a5348; stroke: #231f1c;"/>
+        <rect id="arm" x="82" y="44.25" width="8" height="12" style="fill: #cfc3a5; stroke: #231f1c;"/>
+        <g id="enlarger-head">
+          <rect id="lamp-housing" x="90" y="30.25" width="80" height="50" style="fill: #f7f1e3; stroke: #231f1c;"/>
+          <circle id="lamp" cx="130" cy="55.25" r="8" style="fill: #e0a030; stroke: #231f1c; stroke-width: .5px;"/>
+          <rect id="condenser" x="100" y="80.25" width="60" height="14" style="fill: #bdd3de; stroke: #231f1c;"/>
+        </g>
+        <rect id="carriage" x="82" y="110.25" width="20" height="10" style="fill: #cfc3a5; stroke: #231f1c;"/>
+        <rect id="negative-stage" x="98" y="98.25" width="64" height="6" style="fill: #231f1c;"/>
+        <polygon id="bellows" points="105 104.25 155 104.25 142 140.25 118 140.25 105 104.25" style="fill: #f7f1e3; stroke: #231f1c;"/>
+        <polygon id="light-path" points="108 104.25 152 104.25 138 140.25 122 140.25 108 104.25" style="fill: #f2d48f;"/>
+        <polygon id="light-cone" points="122 156.25 138 156.25 165 246.25 95 246.25 122 156.25" style="fill: #f2d48f;"/>
+        <rect id="lens" x="118" y="140.25" width="24" height="16" style="fill: #2f5f86; stroke: #231f1c;"/>
+        <rect id="easel" x="90" y="246.25" width="80" height="14" style="fill: #5a5348; stroke: #231f1c;"/>
+        <rect id="paper-plane" x="95" y="244.25" width="70" height="4" style="fill: #f7f1e3; stroke: #231f1c; stroke-width: .5px;"/>
+        <g id="callout-lines">
+          <line x1="170" y1="55.25" x2="200" y2="55.25" style="fill: none; stroke: #5a5348; stroke-width: .5px;"/>
+          <line x1="160" y1="87.25" x2="200" y2="87.25" style="fill: none; stroke: #5a5348; stroke-width: .5px;"/>
+          <line x1="162" y1="101.25" x2="200" y2="101.25" style="fill: none; stroke: #5a5348; stroke-width: .5px;"/>
+          <line x1="142" y1="148.25" x2="200" y2="148.25" style="fill: none; stroke: #5a5348; stroke-width: .5px;"/>
+          <line x1="165" y1="246.25" x2="200" y2="246.25" style="fill: none; stroke: #5a5348; stroke-width: .5px;"/>
+          <line x1="74" y1="190.25" x2="20" y2="190.25" style="fill: none; stroke: #5a5348; stroke-width: .5px;"/>
+        </g>
+      </g>
+      <g id="test-strip">
+        <rect id="strip-field-1" x="230" y="20.25" width="34" height="40" style="fill: #ede4d0; stroke: #231f1c; stroke-width: .5px;"/>
+        <rect id="strip-field-2" x="264" y="20.25" width="34" height="40" style="fill: #c9bfa9; stroke: #231f1c; stroke-width: .5px;"/>
+        <rect id="strip-field-3" x="298" y="20.25" width="34" height="40" style="fill: #9a917f; stroke: #231f1c; stroke-width: .5px;"/>
+        <rect id="strip-field-4" x="332" y="20.25" width="34" height="40" style="fill: #5e574b; stroke: #231f1c; stroke-width: .5px;"/>
+        <rect id="strip-field-5" x="366" y="20.25" width="34" height="40" style="fill: #231f1c; stroke: #231f1c; stroke-width: .5px;"/>
+      </g>
+      <g id="gradation-bars">
+        <g id="gradation-bar-1">
+          <rect x="430" y="20.25" width="28" height="40" style="fill: #a8a08e; stroke: #231f1c; stroke-width: .5px;"/>
+          <rect x="458" y="20.25" width="28" height="40" style="fill: #7a7261; stroke: #231f1c; stroke-width: .5px;"/>
+        </g>
+        <g id="gradation-bar-2">
+          <rect x="494" y="20.25" width="28" height="40" style="fill: #c9bfa9; stroke: #231f1c; stroke-width: .5px;"/>
+          <rect x="522" y="20.25" width="28" height="40" style="fill: #4a443a; stroke: #231f1c; stroke-width: .5px;"/>
+        </g>
+        <g id="gradation-bar-3">
+          <rect x="558" y="20.25" width="28" height="40" style="fill: #ede4d0; stroke: #231f1c; stroke-width: .5px;"/>
+          <rect x="586" y="20.25" width="28" height="40" style="fill: #231f1c; stroke: #231f1c; stroke-width: .5px;"/>
+        </g>
+      </g>
+      <g id="dodge-burn">
+        <rect id="print-paper" x="230" y="110.25" width="170" height="60" style="fill: #9a917f; stroke: #231f1c; stroke-width: .5px;"/>
+        <ellipse id="dodged-area" cx="270" cy="148.25" rx="26" ry="14" style="fill: #ede4d0;"/>
+        <ellipse id="burned-area" cx="360" cy="140.25" rx="26" ry="18" style="fill: #4a443a;"/>
+        <g id="dodging-card">
+          <line x1="270" y1="96.25" x2="270" y2="124.25" style="fill: none; stroke: #231f1c; stroke-width: .75px;"/>
+          <ellipse cx="270" cy="132.25" rx="16" ry="6" style="fill: #231f1c;"/>
+        </g>
+      </g>
+      <g id="developing-trays">
+        <g id="tray-1">
+          <rect x="230" y="210.25" width="34" height="26" style="fill: #f7f1e3; stroke: #231f1c;"/>
+          <rect x="231" y="220.25" width="32" height="15" style="fill: #e0a030;"/>
+        </g>
+        <g id="process-arrow-1">
+          <line x1="267" y1="230.25" x2="274" y2="230.25" style="fill: none; stroke: #231f1c; stroke-width: .75px;"/>
+          <polygon points="278 230.25 273 227.25 273 233.25 278 230.25" style="fill: #231f1c;"/>
+        </g>
+        <g id="tray-2">
+          <rect x="278" y="210.25" width="34" height="26" style="fill: #f7f1e3; stroke: #231f1c;"/>
+          <rect x="279" y="220.25" width="32" height="15" style="fill: #bdd3de;"/>
+        </g>
+        <g id="process-arrow-2">
+          <line x1="315" y1="230.25" x2="322" y2="230.25" style="fill: none; stroke: #231f1c; stroke-width: .75px;"/>
+          <polygon points="326 230.25 321 227.25 321 233.25 326 230.25" style="fill: #231f1c;"/>
+        </g>
+        <g id="tray-3">
+          <rect x="326" y="210.25" width="34" height="26" style="fill: #f7f1e3; stroke: #231f1c;"/>
+          <rect x="327" y="220.25" width="32" height="15" style="fill: #f3e9cc;"/>
+        </g>
+        <g id="process-arrow-3">
+          <line x1="363" y1="230.25" x2="370" y2="230.25" style="fill: none; stroke: #231f1c; stroke-width: .75px;"/>
+          <polygon points="374 230.25 369 227.25 369 233.25 374 230.25" style="fill: #231f1c;"/>
+        </g>
+        <g id="tray-4">
+          <rect x="374" y="210.25" width="34" height="26" style="fill: #f7f1e3; stroke: #231f1c;"/>
+          <rect x="375" y="220.25" width="32" height="15" style="fill: #bdd3de;"/>
+        </g>
+      </g>
+      <g id="toning-grid">
+        <rect id="toning-untreated" x="430" y="120.25" width="40" height="60" style="fill: #2a2a2c; stroke: #231f1c; stroke-width: .5px;"/>
+        <rect id="toning-selenium" x="478" y="120.25" width="40" height="60" style="fill: #5e3a5a; stroke: #231f1c; stroke-width: .5px;"/>
+        <rect id="toning-sepia" x="526" y="120.25" width="40" height="60" style="fill: #8a5a3a; stroke: #231f1c; stroke-width: .5px;"/>
+        <rect id="toning-blue-toning" x="574" y="120.25" width="40" height="60" style="fill: #2f4a5f; stroke: #231f1c; stroke-width: .5px;"/>
+      </g>
+    </g>
+  </g>
+</svg>

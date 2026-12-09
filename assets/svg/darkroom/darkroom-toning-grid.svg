@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-toning-grid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224.5 100.5">
+  <g id="darkroom-toning-grid-2" data-name="darkroom-toning-grid">
+    <rect id="toning-untreated" x="20.25" y="20.25" width="40" height="60" style="fill: #2a2a2c; stroke: #231f1c; stroke-width: .5px;"/>
+    <rect id="toning-selenium" x="68.25" y="20.25" width="40" height="60" style="fill: #5e3a5a; stroke: #231f1c; stroke-width: .5px;"/>
+    <rect id="toning-sepia" x="116.25" y="20.25" width="40" height="60" style="fill: #8a5a3a; stroke: #231f1c; stroke-width: .5px;"/>
+    <rect id="toning-blue-toning" x="164.25" y="20.25" width="40" height="60" style="fill: #2f4a5f; stroke: #231f1c; stroke-width: .5px;"/>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="exposure-aperture" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 557.5 88.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f7f1e3;
+      }
+
+      .cls-2 {
+        fill: #231f1c;
+        stroke: #231f1c;
+        stroke-width: .5px;
+      }
+    </style>
+  </defs>
+  <g id="exposure-aperture-2" data-name="exposure-aperture">
+    <g id="aperture-stop-f22">
+      <circle id="aperture-ring" class="cls-2" cx="44.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening" class="cls-1" cx="44.25" cy="44.25" r="2"/>
+    </g>
+    <g id="aperture-stop-f16">
+      <circle id="aperture-ring-2" data-name="aperture-ring" class="cls-2" cx="111.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening-2" data-name="aperture-opening" class="cls-1" cx="111.25" cy="44.25" r="3"/>
+    </g>
+    <g id="aperture-stop-f11">
+      <circle id="aperture-ring-3" data-name="aperture-ring" class="cls-2" cx="178.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening-3" data-name="aperture-opening" class="cls-1" cx="178.25" cy="44.25" r="5"/>
+    </g>
+    <g id="aperture-stop-f8">
+      <circle id="aperture-ring-4" data-name="aperture-ring" class="cls-2" cx="245.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening-4" data-name="aperture-opening" class="cls-1" cx="245.25" cy="44.25" r="7"/>
+    </g>
+    <g id="aperture-stop-f5-6">
+      <circle id="aperture-ring-5" data-name="aperture-ring" class="cls-2" cx="312.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening-5" data-name="aperture-opening" class="cls-1" cx="312.25" cy="44.25" r="9.5"/>
+    </g>
+    <g id="aperture-stop-f4">
+      <circle id="aperture-ring-6" data-name="aperture-ring" class="cls-2" cx="379.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening-6" data-name="aperture-opening" class="cls-1" cx="379.25" cy="44.25" r="13"/>
+    </g>
+    <g id="aperture-stop-f2-8">
+      <circle id="aperture-ring-7" data-name="aperture-ring" class="cls-2" cx="446.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening-7" data-name="aperture-opening" class="cls-1" cx="446.25" cy="44.25" r="17"/>
+    </g>
+    <g id="aperture-stop-f2">
+      <circle id="aperture-ring-8" data-name="aperture-ring" class="cls-2" cx="513.25" cy="44.25" r="24"/>
+      <circle id="aperture-opening-8" data-name="aperture-opening" class="cls-1" cx="513.25" cy="44.25" r="21"/>
+    </g>
+  </g>
+</svg>

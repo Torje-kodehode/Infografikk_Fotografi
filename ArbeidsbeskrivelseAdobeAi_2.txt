@@ -1,0 +1,34 @@
+Now prepare the reusable vector assets for the Figma workflow.
+
+Create each reusable graphic element as a separate editable asset rather than reproducing complete PDF pages.
+
+Requirements:
+
+- preserve the original visual identity
+- preserve line weights and geometric character
+- preserve the technical/educational illustration style
+- use editable vector paths where appropriate
+- use transparent backgrounds for standalone assets
+- use logical layer and object names
+- group related artwork logically
+
+Use a naming convention suitable for web development:
+
+optics-eye-camera
+optics-convex-lens
+optics-concave-lens
+optics-image-formation
+exposure-visible-spectrum
+exposure-distance-law
+exposure-aperture
+exposure-shutter-speed
+exposure-iso
+film-cross-section
+film-latent-image
+darkroom-development
+darkroom-enlarger
+
+Do not embed long paragraphs or body copy inside the illustration assets.
+That text will be implemented separately in Figma and HTML.
+
+Prepare the assets so they can be exported as individual SVG files and placed into Figma.

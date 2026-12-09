@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="film-latent-image" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 581.3 158.38">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2 {
+        stroke: #e0a030;
+        stroke-width: 1.5px;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-4, .cls-5 {
+        fill: #231f1c;
+      }
+
+      .cls-4, .cls-3, .cls-6, .cls-7 {
+        stroke-width: .75px;
+      }
+
+      .cls-4, .cls-7 {
+        stroke: #231f1c;
+      }
+
+      .cls-8 {
+        fill: #5a5348;
+      }
+
+      .cls-3 {
+        stroke: #5a5348;
+      }
+
+      .cls-6 {
+        fill: #f7f1e3;
+        stroke: #b8ae98;
+      }
+
+      .cls-7 {
+        fill: #f3e9cc;
+      }
+    </style>
+  </defs>
+  <g id="film-latent-image-2" data-name="film-latent-image">
+    <g id="film-latent-image-3" data-name="film-latent-image">
+      <g id="stage-1-silver-halide-crystal">
+        <polygon id="crystal" class="cls-7" points="65.65 60 20.65 138 110.65 138 65.65 60"/>
+      </g>
+      <g id="stage-2-exposed-crystal">
+        <polygon id="crystal-2" data-name="crystal" class="cls-7" points="215.65 60 170.65 138 260.65 138 215.65 60"/>
+        <g id="silver-atoms">
+          <circle id="silver-atom-1" class="cls-5" cx="205.65" cy="115" r="2"/>
+          <circle id="silver-atom-2" class="cls-5" cx="221.65" cy="104" r="2"/>
+          <circle id="silver-atom-3" class="cls-5" cx="231.65" cy="120" r="2"/>
+          <circle id="silver-atom-4" class="cls-5" cx="201.65" cy="128" r="2"/>
+          <circle id="silver-atom-5" class="cls-5" cx="217.65" cy="126" r="2"/>
+        </g>
+        <g id="light-arrow">
+          <line id="light-arrow-shaft" class="cls-2" x1="215.65" y1="20" x2="215.65" y2="45"/>
+          <polygon id="light-arrow-arrowhead" class="cls-1" points="215.65 54 212.15 45 219.15 45 215.65 54"/>
+        </g>
+      </g>
+      <g id="stage-3-developed-crystal">
+        <polygon id="crystal-3" data-name="crystal" class="cls-4" points="365.65 60 320.65 138 410.65 138 365.65 60"/>
+      </g>
+      <g id="stage-4-unexposed-crystal">
+        <polygon id="crystal-4" data-name="crystal" class="cls-6" points="515.65 60 470.65 138 560.65 138 515.65 60"/>
+      </g>
+      <g id="stage-transitions">
+        <g id="transition-arrow-1-2">
+          <line id="transition-arrow-1-2-shaft" class="cls-3" x1="121.65" y1="110" x2="152.65" y2="110"/>
+          <polygon id="transition-arrow-1-2-arrowhead" class="cls-8" points="159.65 110 152.65 113 152.65 107 159.65 110"/>
+        </g>
+        <g id="transition-arrow-2-3">
+          <line id="transition-arrow-2-3-shaft" class="cls-3" x1="271.65" y1="110" x2="302.65" y2="110"/>
+          <polygon id="transition-arrow-2-3-arrowhead" class="cls-8" points="309.65 110 302.65 113 302.65 107 309.65 110"/>
+        </g>
+        <g id="transition-arrow-3-4">
+          <line id="transition-arrow-3-4-shaft" class="cls-3" x1="421.65" y1="110" x2="452.65" y2="110"/>
+          <polygon id="transition-arrow-3-4-arrowhead" class="cls-8" points="459.65 110 452.65 113 452.65 107 459.65 110"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

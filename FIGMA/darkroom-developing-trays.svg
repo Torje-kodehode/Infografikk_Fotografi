@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-developing-trays" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 219 67">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke-width: .75px;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #231f1c;
+      }
+
+      .cls-4 {
+        fill: #231f1c;
+      }
+
+      .cls-5 {
+        fill: #f3e9cc;
+      }
+
+      .cls-6 {
+        fill: #bdd3de;
+      }
+
+      .cls-3 {
+        fill: #f7f1e3;
+      }
+    </style>
+  </defs>
+  <g id="darkroom-developing-trays-2" data-name="darkroom-developing-trays">
+    <g id="tray-1">
+      <rect class="cls-3" x="20.5" y="20.5" width="34" height="26"/>
+      <rect class="cls-1" x="21.5" y="30.5" width="32" height="15"/>
+    </g>
+    <g id="process-arrow-1">
+      <line class="cls-2" x1="57.5" y1="40.5" x2="64.5" y2="40.5"/>
+      <polygon class="cls-4" points="68.5 40.5 63.5 37.5 63.5 43.5 68.5 40.5"/>
+    </g>
+    <g id="tray-2">
+      <rect class="cls-3" x="68.5" y="20.5" width="34" height="26"/>
+      <rect class="cls-6" x="69.5" y="30.5" width="32" height="15"/>
+    </g>
+    <g id="process-arrow-2">
+      <line class="cls-2" x1="105.5" y1="40.5" x2="112.5" y2="40.5"/>
+      <polygon class="cls-4" points="116.5 40.5 111.5 37.5 111.5 43.5 116.5 40.5"/>
+    </g>
+    <g id="tray-3">
+      <rect class="cls-3" x="116.5" y="20.5" width="34" height="26"/>
+      <rect class="cls-5" x="117.5" y="30.5" width="32" height="15"/>
+    </g>
+    <g id="process-arrow-3">
+      <line class="cls-2" x1="153.5" y1="40.5" x2="160.5" y2="40.5"/>
+      <polygon class="cls-4" points="164.5 40.5 159.5 37.5 159.5 43.5 164.5 40.5"/>
+    </g>
+    <g id="tray-4">
+      <rect class="cls-3" x="164.5" y="20.5" width="34" height="26"/>
+      <rect class="cls-6" x="165.5" y="30.5" width="32" height="15"/>
+    </g>
+  </g>
+</svg>

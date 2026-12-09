@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="film-latent-image" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 581.3 158.38">
+  <g id="film-latent-image-2" data-name="film-latent-image">
+    <g id="film-latent-image-3" data-name="film-latent-image">
+      <g id="stage-1-silver-halide-crystal">
+        <polygon id="crystal" points="65.65 60 20.65 138 110.65 138 65.65 60" style="fill: #f3e9cc; stroke: #231f1c; stroke-width: .75px;"/>
+      </g>
+      <g id="stage-2-exposed-crystal">
+        <polygon id="crystal-2" data-name="crystal" points="215.65 60 170.65 138 260.65 138 215.65 60" style="fill: #f3e9cc; stroke: #231f1c; stroke-width: .75px;"/>
+        <g id="silver-atoms">
+          <circle id="silver-atom-1" cx="205.65" cy="115" r="2" style="fill: #231f1c;"/>
+          <circle id="silver-atom-2" cx="221.65" cy="104" r="2" style="fill: #231f1c;"/>
+          <circle id="silver-atom-3" cx="231.65" cy="120" r="2" style="fill: #231f1c;"/>
+          <circle id="silver-atom-4" cx="201.65" cy="128" r="2" style="fill: #231f1c;"/>
+          <circle id="silver-atom-5" cx="217.65" cy="126" r="2" style="fill: #231f1c;"/>
+        </g>
+        <g id="light-arrow">
+          <line id="light-arrow-shaft" x1="215.65" y1="20" x2="215.65" y2="45" style="fill: none; stroke: #e0a030; stroke-width: 1.5px;"/>
+          <polygon id="light-arrow-arrowhead" points="215.65 54 212.15 45 219.15 45 215.65 54" style="fill: #e0a030;"/>
+        </g>
+      </g>
+      <g id="stage-3-developed-crystal">
+        <polygon id="crystal-3" data-name="crystal" points="365.65 60 320.65 138 410.65 138 365.65 60" style="fill: #231f1c; stroke: #231f1c; stroke-width: .75px;"/>
+      </g>
+      <g id="stage-4-unexposed-crystal">
+        <polygon id="crystal-4" data-name="crystal" points="515.65 60 470.65 138 560.65 138 515.65 60" style="fill: #f7f1e3; stroke: #b8ae98; stroke-width: .75px;"/>
+      </g>
+      <g id="stage-transitions">
+        <g id="transition-arrow-1-2">
+          <line id="transition-arrow-1-2-shaft" x1="121.65" y1="110" x2="152.65" y2="110" style="fill: none; stroke: #5a5348; stroke-width: .75px;"/>
+          <polygon id="transition-arrow-1-2-arrowhead" points="159.65 110 152.65 113 152.65 107 159.65 110" style="fill: #5a5348;"/>
+        </g>
+        <g id="transition-arrow-2-3">
+          <line id="transition-arrow-2-3-shaft" x1="271.65" y1="110" x2="302.65" y2="110" style="fill: none; stroke: #5a5348; stroke-width: .75px;"/>
+          <polygon id="transition-arrow-2-3-arrowhead" points="309.65 110 302.65 113 302.65 107 309.65 110" style="fill: #5a5348;"/>
+        </g>
+        <g id="transition-arrow-3-4">
+          <line id="transition-arrow-3-4-shaft" x1="421.65" y1="110" x2="452.65" y2="110" style="fill: none; stroke: #5a5348; stroke-width: .75px;"/>
+          <polygon id="transition-arrow-3-4-arrowhead" points="459.65 110 452.65 113 452.65 107 459.65 110" style="fill: #5a5348;"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

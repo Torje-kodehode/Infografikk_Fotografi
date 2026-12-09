@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-toning-grid" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224.5 100.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2f4a5f;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke: #231f1c;
+        stroke-width: .5px;
+      }
+
+      .cls-2 {
+        fill: #2a2a2c;
+      }
+
+      .cls-3 {
+        fill: #8a5a3a;
+      }
+
+      .cls-4 {
+        fill: #5e3a5a;
+      }
+    </style>
+  </defs>
+  <g id="darkroom-toning-grid-2" data-name="darkroom-toning-grid">
+    <rect id="toning-untreated" class="cls-2" x="20.25" y="20.25" width="40" height="60"/>
+    <rect id="toning-selenium" class="cls-4" x="68.25" y="20.25" width="40" height="60"/>
+    <rect id="toning-sepia" class="cls-3" x="116.25" y="20.25" width="40" height="60"/>
+    <rect id="toning-blue-toning" class="cls-1" x="164.25" y="20.25" width="40" height="60"/>
+  </g>
+</svg>

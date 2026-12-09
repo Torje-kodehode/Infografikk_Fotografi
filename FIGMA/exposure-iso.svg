@@ -1,0 +1,363 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="exposure-iso" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 557.5 66.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #f6f0e2;
+        stroke: #6b5f55;
+        stroke-width: .5px;
+      }
+
+      .cls-2 {
+        fill: #2a2523;
+      }
+    </style>
+  </defs>
+  <g id="exposure-iso-2" data-name="exposure-iso">
+    <g id="iso-25">
+      <rect id="iso-tile" class="cls-1" x="20.25" y="20.25" width="48" height="26"/>
+      <g id="grain">
+        <circle class="cls-2" cx="36.36" cy="25.29" r=".6"/>
+        <circle class="cls-2" cx="51.01" cy="23.5" r=".6"/>
+        <circle class="cls-2" cx="45.86" cy="30.19" r=".6"/>
+        <circle class="cls-2" cx="24.45" cy="33.42" r=".6"/>
+        <circle class="cls-2" cx="23.53" cy="31.74" r=".6"/>
+        <circle class="cls-2" cx="24.98" cy="23.92" r=".6"/>
+        <circle class="cls-2" cx="40.87" cy="40.7" r=".6"/>
+        <circle class="cls-2" cx="27.4" cy="26.94" r=".6"/>
+        <circle class="cls-2" cx="49.96" cy="43.46" r=".6"/>
+        <circle class="cls-2" cx="47.7" cy="30.89" r=".6"/>
+        <circle class="cls-2" cx="65.59" cy="22.91" r=".6"/>
+        <circle class="cls-2" cx="60.31" cy="28.45" r=".6"/>
+        <circle class="cls-2" cx="28.31" cy="24.54" r=".6"/>
+        <circle class="cls-2" cx="35.67" cy="40.46" r=".6"/>
+        <circle class="cls-2" cx="29.95" cy="35.11" r=".6"/>
+        <circle class="cls-2" cx="50.47" cy="30.34" r=".6"/>
+        <circle class="cls-2" cx="46.39" cy="23.28" r=".6"/>
+        <circle class="cls-2" cx="24.52" cy="26.55" r=".6"/>
+        <circle class="cls-2" cx="52.33" cy="31.6" r=".6"/>
+        <circle class="cls-2" cx="35.92" cy="35.2" r=".6"/>
+        <circle class="cls-2" cx="42.15" cy="28.68" r=".6"/>
+        <circle class="cls-2" cx="57.44" cy="37.79" r=".6"/>
+        <circle class="cls-2" cx="32.79" cy="34.95" r=".6"/>
+        <circle class="cls-2" cx="45.38" cy="41.8" r=".6"/>
+        <circle class="cls-2" cx="54.53" cy="28.41" r=".6"/>
+        <circle class="cls-2" cx="65.76" cy="24.54" r=".6"/>
+        <circle class="cls-2" cx="40.58" cy="39.11" r=".6"/>
+        <circle class="cls-2" cx="28.66" cy="33" r=".6"/>
+        <circle class="cls-2" cx="23.61" cy="37.09" r=".6"/>
+        <circle class="cls-2" cx="56.1" cy="34.91" r=".6"/>
+        <circle class="cls-2" cx="61.07" cy="29" r=".6"/>
+        <circle class="cls-2" cx="53" cy="35.4" r=".6"/>
+        <circle class="cls-2" cx="47.83" cy="32.25" r=".6"/>
+        <circle class="cls-2" cx="59.48" cy="43.39" r=".6"/>
+        <circle class="cls-2" cx="43.09" cy="36.99" r=".6"/>
+        <circle class="cls-2" cx="24.57" cy="37.84" r=".6"/>
+        <circle class="cls-2" cx="50.84" cy="44.49" r=".6"/>
+        <circle class="cls-2" cx="58.67" cy="28.34" r=".6"/>
+        <circle class="cls-2" cx="39.13" cy="37.1" r=".6"/>
+        <circle class="cls-2" cx="22.86" cy="32.38" r=".6"/>
+        <circle class="cls-2" cx="29.38" cy="24.52" r=".6"/>
+        <circle class="cls-2" cx="24.49" cy="39.37" r=".6"/>
+        <circle class="cls-2" cx="27.64" cy="27.5" r=".6"/>
+        <circle class="cls-2" cx="39.36" cy="41.72" r=".6"/>
+        <circle class="cls-2" cx="25.46" cy="32.09" r=".6"/>
+        <circle class="cls-2" cx="46.46" cy="41.99" r=".6"/>
+        <circle class="cls-2" cx="58.55" cy="41.55" r=".6"/>
+        <circle class="cls-2" cx="34.32" cy="31.32" r=".6"/>
+        <circle class="cls-2" cx="37.92" cy="42.01" r=".6"/>
+        <circle class="cls-2" cx="64.76" cy="25.29" r=".6"/>
+        <circle class="cls-2" cx="29.74" cy="27.14" r=".6"/>
+        <circle class="cls-2" cx="32.3" cy="32.91" r=".6"/>
+        <circle class="cls-2" cx="48.24" cy="27.84" r=".6"/>
+        <circle class="cls-2" cx="22.03" cy="31.4" r=".6"/>
+        <circle class="cls-2" cx="38.39" cy="34.76" r=".6"/>
+        <circle class="cls-2" cx="64.55" cy="37.59" r=".6"/>
+        <circle class="cls-2" cx="44.94" cy="35.93" r=".6"/>
+        <circle class="cls-2" cx="52.14" cy="23.08" r=".6"/>
+        <circle class="cls-2" cx="62.15" cy="39.63" r=".6"/>
+        <circle class="cls-2" cx="61.03" cy="40.04" r=".6"/>
+        <circle class="cls-2" cx="39.43" cy="30.95" r=".6"/>
+        <circle class="cls-2" cx="26.49" cy="36.31" r=".6"/>
+        <circle class="cls-2" cx="24.64" cy="23.39" r=".6"/>
+        <circle class="cls-2" cx="31.2" cy="25.55" r=".6"/>
+        <circle class="cls-2" cx="37.08" cy="23.05" r=".6"/>
+        <circle class="cls-2" cx="21.86" cy="25.3" r=".6"/>
+        <circle class="cls-2" cx="26.4" cy="30.14" r=".6"/>
+        <circle class="cls-2" cx="22.99" cy="41.78" r=".6"/>
+        <circle class="cls-2" cx="49.36" cy="25.24" r=".6"/>
+        <circle class="cls-2" cx="33.15" cy="29.77" r=".6"/>
+        <circle class="cls-2" cx="38.16" cy="24.65" r=".6"/>
+        <circle class="cls-2" cx="59.88" cy="44.49" r=".6"/>
+        <circle class="cls-2" cx="42.73" cy="32.88" r=".6"/>
+        <circle class="cls-2" cx="25.7" cy="24.18" r=".6"/>
+        <circle class="cls-2" cx="37.2" cy="27.89" r=".6"/>
+        <circle class="cls-2" cx="58.98" cy="25.53" r=".6"/>
+        <circle class="cls-2" cx="22.88" cy="43.53" r=".6"/>
+        <circle class="cls-2" cx="45.52" cy="25.19" r=".6"/>
+        <circle class="cls-2" cx="46.18" cy="22.47" r=".6"/>
+        <circle class="cls-2" cx="45.51" cy="44.16" r=".6"/>
+        <circle class="cls-2" cx="60.53" cy="37.72" r=".6"/>
+        <circle class="cls-2" cx="33.55" cy="30.21" r=".6"/>
+        <circle class="cls-2" cx="29.33" cy="39.45" r=".6"/>
+        <circle class="cls-2" cx="45.71" cy="39.61" r=".6"/>
+        <circle class="cls-2" cx="36.62" cy="26.94" r=".6"/>
+        <circle class="cls-2" cx="58.21" cy="44.31" r=".6"/>
+        <circle class="cls-2" cx="60.05" cy="40.23" r=".6"/>
+        <circle class="cls-2" cx="58.51" cy="38.72" r=".6"/>
+        <circle class="cls-2" cx="32.01" cy="33.65" r=".6"/>
+        <circle class="cls-2" cx="37.78" cy="22.51" r=".6"/>
+      </g>
+    </g>
+    <g id="iso-50">
+      <rect id="iso-tile-2" data-name="iso-tile" class="cls-1" x="87.25" y="20.25" width="48" height="26"/>
+      <g id="grain-2" data-name="grain">
+        <circle class="cls-2" cx="90.38" cy="28.35" r=".9"/>
+        <circle class="cls-2" cx="100.61" cy="37.52" r=".9"/>
+        <circle class="cls-2" cx="131.43" cy="32.08" r=".9"/>
+        <circle class="cls-2" cx="130.57" cy="44.08" r=".9"/>
+        <circle class="cls-2" cx="131.36" cy="30.24" r=".9"/>
+        <circle class="cls-2" cx="98.89" cy="27.19" r=".9"/>
+        <circle class="cls-2" cx="97.84" cy="26.69" r=".9"/>
+        <circle class="cls-2" cx="116.73" cy="42.14" r=".9"/>
+        <circle class="cls-2" cx="126.3" cy="32.79" r=".9"/>
+        <circle class="cls-2" cx="118.01" cy="39.9" r=".9"/>
+        <circle class="cls-2" cx="92.9" cy="36.82" r=".9"/>
+        <circle class="cls-2" cx="129.36" cy="39.52" r=".9"/>
+        <circle class="cls-2" cx="122.31" cy="32.76" r=".9"/>
+        <circle class="cls-2" cx="97.04" cy="39.67" r=".9"/>
+        <circle class="cls-2" cx="103.85" cy="39.93" r=".9"/>
+        <circle class="cls-2" cx="132.1" cy="30.94" r=".9"/>
+        <circle class="cls-2" cx="106.89" cy="43.17" r=".9"/>
+        <circle class="cls-2" cx="121.19" cy="25.92" r=".9"/>
+        <circle class="cls-2" cx="94.77" cy="25.51" r=".9"/>
+        <circle class="cls-2" cx="129.14" cy="40.05" r=".9"/>
+        <circle class="cls-2" cx="95.61" cy="40.5" r=".9"/>
+        <circle class="cls-2" cx="132.48" cy="36.74" r=".9"/>
+        <circle class="cls-2" cx="104.64" cy="34.33" r=".9"/>
+        <circle class="cls-2" cx="94.94" cy="22.47" r=".9"/>
+        <circle class="cls-2" cx="132.06" cy="36.57" r=".9"/>
+        <circle class="cls-2" cx="112.42" cy="42.88" r=".9"/>
+        <circle class="cls-2" cx="108.32" cy="41.5" r=".9"/>
+        <circle class="cls-2" cx="125.67" cy="26.84" r=".9"/>
+        <circle class="cls-2" cx="100.28" cy="28.65" r=".9"/>
+        <circle class="cls-2" cx="99.78" cy="35.17" r=".9"/>
+        <circle class="cls-2" cx="100.61" cy="31.45" r=".9"/>
+        <circle class="cls-2" cx="94.94" cy="42.35" r=".9"/>
+        <circle class="cls-2" cx="104.79" cy="32.32" r=".9"/>
+        <circle class="cls-2" cx="114.93" cy="42.23" r=".9"/>
+        <circle class="cls-2" cx="107.74" cy="42.52" r=".9"/>
+        <circle class="cls-2" cx="111.32" cy="33.96" r=".9"/>
+        <circle class="cls-2" cx="112.29" cy="22.57" r=".9"/>
+        <circle class="cls-2" cx="108.6" cy="26.21" r=".9"/>
+        <circle class="cls-2" cx="89.32" cy="39.89" r=".9"/>
+        <circle class="cls-2" cx="96.77" cy="32.66" r=".9"/>
+        <circle class="cls-2" cx="121.2" cy="34.5" r=".9"/>
+        <circle class="cls-2" cx="103.56" cy="33.66" r=".9"/>
+        <circle class="cls-2" cx="113.7" cy="39.56" r=".9"/>
+        <circle class="cls-2" cx="93.84" cy="34.59" r=".9"/>
+        <circle class="cls-2" cx="100.13" cy="28.3" r=".9"/>
+        <circle class="cls-2" cx="123.28" cy="33.42" r=".9"/>
+        <circle class="cls-2" cx="113.98" cy="39.02" r=".9"/>
+        <circle class="cls-2" cx="129.48" cy="31.99" r=".9"/>
+        <circle class="cls-2" cx="116.22" cy="33.37" r=".9"/>
+        <circle class="cls-2" cx="111.79" cy="37.53" r=".9"/>
+        <circle class="cls-2" cx="109.14" cy="33.99" r=".9"/>
+        <circle class="cls-2" cx="110.28" cy="43.05" r=".9"/>
+        <circle class="cls-2" cx="120.06" cy="41.61" r=".9"/>
+        <circle class="cls-2" cx="130.79" cy="27.91" r=".9"/>
+        <circle class="cls-2" cx="113.88" cy="43.09" r=".9"/>
+        <circle class="cls-2" cx="126.28" cy="25.19" r=".9"/>
+        <circle class="cls-2" cx="94.53" cy="31.97" r=".9"/>
+        <circle class="cls-2" cx="92.36" cy="27.49" r=".9"/>
+        <circle class="cls-2" cx="92.38" cy="37.01" r=".9"/>
+        <circle class="cls-2" cx="123.8" cy="42.06" r=".9"/>
+        <circle class="cls-2" cx="95.98" cy="38.05" r=".9"/>
+        <circle class="cls-2" cx="118.33" cy="25.32" r=".9"/>
+        <circle class="cls-2" cx="128.17" cy="43.63" r=".9"/>
+        <circle class="cls-2" cx="98.86" cy="43.3" r=".9"/>
+        <circle class="cls-2" cx="106.75" cy="32.97" r=".9"/>
+        <circle class="cls-2" cx="132.9" cy="40.63" r=".9"/>
+        <circle class="cls-2" cx="96.29" cy="31.73" r=".9"/>
+        <circle class="cls-2" cx="111.94" cy="29.68" r=".9"/>
+        <circle class="cls-2" cx="97.8" cy="29.22" r=".9"/>
+        <circle class="cls-2" cx="121.07" cy="22.58" r=".9"/>
+      </g>
+    </g>
+    <g id="iso-100">
+      <rect id="iso-tile-3" data-name="iso-tile" class="cls-1" x="154.25" y="20.25" width="48" height="26"/>
+      <g id="grain-3" data-name="grain">
+        <circle class="cls-2" cx="180.6" cy="31.98" r="1.3"/>
+        <circle class="cls-2" cx="157.33" cy="29.64" r="1.3"/>
+        <circle class="cls-2" cx="183.63" cy="33.51" r="1.3"/>
+        <circle class="cls-2" cx="159.34" cy="43.63" r="1.3"/>
+        <circle class="cls-2" cx="190.76" cy="43.34" r="1.3"/>
+        <circle class="cls-2" cx="161.1" cy="28.23" r="1.3"/>
+        <circle class="cls-2" cx="158.27" cy="39.22" r="1.3"/>
+        <circle class="cls-2" cx="168.29" cy="25.32" r="1.3"/>
+        <circle class="cls-2" cx="174.88" cy="42.05" r="1.3"/>
+        <circle class="cls-2" cx="192.09" cy="28.08" r="1.3"/>
+        <circle class="cls-2" cx="163.03" cy="42.22" r="1.3"/>
+        <circle class="cls-2" cx="181.31" cy="37.54" r="1.3"/>
+        <circle class="cls-2" cx="160.43" cy="23.78" r="1.3"/>
+        <circle class="cls-2" cx="186.42" cy="31.65" r="1.3"/>
+        <circle class="cls-2" cx="159.69" cy="42.63" r="1.3"/>
+        <circle class="cls-2" cx="184.08" cy="39.7" r="1.3"/>
+        <circle class="cls-2" cx="160.18" cy="40.87" r="1.3"/>
+        <circle class="cls-2" cx="159.44" cy="41.01" r="1.3"/>
+        <circle class="cls-2" cx="176.24" cy="29.81" r="1.3"/>
+        <circle class="cls-2" cx="180.55" cy="42.38" r="1.3"/>
+        <circle class="cls-2" cx="168.18" cy="25.32" r="1.3"/>
+        <circle class="cls-2" cx="179.42" cy="27.65" r="1.3"/>
+        <circle class="cls-2" cx="161.3" cy="26.01" r="1.3"/>
+        <circle class="cls-2" cx="158.74" cy="26.87" r="1.3"/>
+        <circle class="cls-2" cx="170.09" cy="29.08" r="1.3"/>
+        <circle class="cls-2" cx="189.51" cy="28.76" r="1.3"/>
+        <circle class="cls-2" cx="178.25" cy="26.36" r="1.3"/>
+        <circle class="cls-2" cx="171.61" cy="22.94" r="1.3"/>
+        <circle class="cls-2" cx="167.42" cy="22.88" r="1.3"/>
+        <circle class="cls-2" cx="188.37" cy="34.34" r="1.3"/>
+        <circle class="cls-2" cx="164.77" cy="32.71" r="1.3"/>
+        <circle class="cls-2" cx="197.11" cy="24.82" r="1.3"/>
+        <circle class="cls-2" cx="192.09" cy="31.8" r="1.3"/>
+        <circle class="cls-2" cx="178.03" cy="40.41" r="1.3"/>
+        <circle class="cls-2" cx="173.61" cy="33.39" r="1.3"/>
+        <circle class="cls-2" cx="186.4" cy="43.57" r="1.3"/>
+        <circle class="cls-2" cx="171.42" cy="40.36" r="1.3"/>
+        <circle class="cls-2" cx="187.22" cy="36.16" r="1.3"/>
+        <circle class="cls-2" cx="174.11" cy="29.99" r="1.3"/>
+        <circle class="cls-2" cx="158.91" cy="25.33" r="1.3"/>
+        <circle class="cls-2" cx="159.62" cy="38.41" r="1.3"/>
+        <circle class="cls-2" cx="167.64" cy="26.04" r="1.3"/>
+        <circle class="cls-2" cx="160.22" cy="40.55" r="1.3"/>
+        <circle class="cls-2" cx="194.33" cy="36.9" r="1.3"/>
+        <circle class="cls-2" cx="168.79" cy="27.73" r="1.3"/>
+        <circle class="cls-2" cx="169.27" cy="32.38" r="1.3"/>
+        <circle class="cls-2" cx="163.39" cy="32.09" r="1.3"/>
+        <circle class="cls-2" cx="167.97" cy="43.13" r="1.3"/>
+        <circle class="cls-2" cx="198.76" cy="34.26" r="1.3"/>
+        <circle class="cls-2" cx="167.16" cy="43.22" r="1.3"/>
+      </g>
+    </g>
+    <g id="iso-200">
+      <rect id="iso-tile-4" data-name="iso-tile" class="cls-1" x="221.25" y="20.25" width="48" height="26"/>
+      <g id="grain-4" data-name="grain">
+        <circle class="cls-2" cx="237.17" cy="30.32" r="1.8"/>
+        <circle class="cls-2" cx="224.1" cy="30.84" r="1.8"/>
+        <circle class="cls-2" cx="244.17" cy="33.31" r="1.8"/>
+        <circle class="cls-2" cx="232.57" cy="33.35" r="1.8"/>
+        <circle class="cls-2" cx="224.26" cy="28.44" r="1.8"/>
+        <circle class="cls-2" cx="227.86" cy="31.2" r="1.8"/>
+        <circle class="cls-2" cx="225.82" cy="23.51" r="1.8"/>
+        <circle class="cls-2" cx="236.95" cy="27.8" r="1.8"/>
+        <circle class="cls-2" cx="248.88" cy="33.85" r="1.8"/>
+        <circle class="cls-2" cx="255.87" cy="36.46" r="1.8"/>
+        <circle class="cls-2" cx="254.41" cy="40.98" r="1.8"/>
+        <circle class="cls-2" cx="240.57" cy="29.7" r="1.8"/>
+        <circle class="cls-2" cx="265.8" cy="26.1" r="1.8"/>
+        <circle class="cls-2" cx="254.75" cy="36.17" r="1.8"/>
+        <circle class="cls-2" cx="225.91" cy="40.09" r="1.8"/>
+        <circle class="cls-2" cx="261.87" cy="35.85" r="1.8"/>
+        <circle class="cls-2" cx="255.17" cy="39.62" r="1.8"/>
+        <circle class="cls-2" cx="229.96" cy="33.73" r="1.8"/>
+        <circle class="cls-2" cx="245.44" cy="40.08" r="1.8"/>
+        <circle class="cls-2" cx="258.17" cy="39.91" r="1.8"/>
+        <circle class="cls-2" cx="248.81" cy="41.26" r="1.8"/>
+        <circle class="cls-2" cx="253" cy="37.19" r="1.8"/>
+        <circle class="cls-2" cx="233.8" cy="23.69" r="1.8"/>
+        <circle class="cls-2" cx="229.69" cy="30.41" r="1.8"/>
+        <circle class="cls-2" cx="228.5" cy="40.1" r="1.8"/>
+        <circle class="cls-2" cx="247.73" cy="35.86" r="1.8"/>
+        <circle class="cls-2" cx="250.6" cy="36.94" r="1.8"/>
+        <circle class="cls-2" cx="244.8" cy="23.12" r="1.8"/>
+        <circle class="cls-2" cx="257.87" cy="38.31" r="1.8"/>
+        <circle class="cls-2" cx="245.38" cy="33.97" r="1.8"/>
+        <circle class="cls-2" cx="252" cy="24.4" r="1.8"/>
+        <circle class="cls-2" cx="255.29" cy="28.19" r="1.8"/>
+        <circle class="cls-2" cx="227.21" cy="28.47" r="1.8"/>
+        <circle class="cls-2" cx="254.97" cy="27.24" r="1.8"/>
+        <circle class="cls-2" cx="255.42" cy="42.95" r="1.8"/>
+        <circle class="cls-2" cx="244.99" cy="30.85" r="1.8"/>
+      </g>
+    </g>
+    <g id="iso-400">
+      <rect id="iso-tile-5" data-name="iso-tile" class="cls-1" x="288.25" y="20.25" width="48" height="26"/>
+      <g id="grain-5" data-name="grain">
+        <circle class="cls-2" cx="311.39" cy="36.78" r="2.4"/>
+        <circle class="cls-2" cx="323.25" cy="35.5" r="2.4"/>
+        <circle class="cls-2" cx="318.13" cy="25.14" r="2.4"/>
+        <circle class="cls-2" cx="297.72" cy="28.53" r="2.4"/>
+        <circle class="cls-2" cx="322.27" cy="29.49" r="2.4"/>
+        <circle class="cls-2" cx="315.04" cy="23.89" r="2.4"/>
+        <circle class="cls-2" cx="294.15" cy="28.81" r="2.4"/>
+        <circle class="cls-2" cx="319.34" cy="36.94" r="2.4"/>
+        <circle class="cls-2" cx="319.49" cy="29.23" r="2.4"/>
+        <circle class="cls-2" cx="312.93" cy="32.57" r="2.4"/>
+        <circle class="cls-2" cx="310.86" cy="25.93" r="2.4"/>
+        <circle class="cls-2" cx="328.47" cy="27.48" r="2.4"/>
+        <circle class="cls-2" cx="331.95" cy="41.63" r="2.4"/>
+        <circle class="cls-2" cx="292.37" cy="32.46" r="2.4"/>
+        <circle class="cls-2" cx="325.43" cy="42.24" r="2.4"/>
+        <circle class="cls-2" cx="310.17" cy="28.81" r="2.4"/>
+        <circle class="cls-2" cx="300.3" cy="41.81" r="2.4"/>
+        <circle class="cls-2" cx="300.33" cy="34.81" r="2.4"/>
+        <circle class="cls-2" cx="297.49" cy="33.71" r="2.4"/>
+        <circle class="cls-2" cx="330.9" cy="26.2" r="2.4"/>
+        <circle class="cls-2" cx="325.44" cy="33.42" r="2.4"/>
+        <circle class="cls-2" cx="328.19" cy="37.15" r="2.4"/>
+        <circle class="cls-2" cx="301.18" cy="40.89" r="2.4"/>
+        <circle class="cls-2" cx="311.68" cy="24.13" r="2.4"/>
+      </g>
+    </g>
+    <g id="iso-800">
+      <rect id="iso-tile-6" data-name="iso-tile" class="cls-1" x="355.25" y="20.25" width="48" height="26"/>
+      <g id="grain-6" data-name="grain">
+        <circle class="cls-2" cx="359.39" cy="33.1" r="3"/>
+        <circle class="cls-2" cx="377.28" cy="29.69" r="3"/>
+        <circle class="cls-2" cx="364.88" cy="30.44" r="3"/>
+        <circle class="cls-2" cx="371.89" cy="39.37" r="3"/>
+        <circle class="cls-2" cx="359.32" cy="37.76" r="3"/>
+        <circle class="cls-2" cx="392.81" cy="26.41" r="3"/>
+        <circle class="cls-2" cx="396.31" cy="37.08" r="3"/>
+        <circle class="cls-2" cx="395.31" cy="29.47" r="3"/>
+        <circle class="cls-2" cx="374.14" cy="31.32" r="3"/>
+        <circle class="cls-2" cx="399.2" cy="34.86" r="3"/>
+        <circle class="cls-2" cx="373.68" cy="31.95" r="3"/>
+        <circle class="cls-2" cx="370.26" cy="25.12" r="3"/>
+        <circle class="cls-2" cx="363.32" cy="39.27" r="3"/>
+        <circle class="cls-2" cx="370.67" cy="41.09" r="3"/>
+        <circle class="cls-2" cx="369.22" cy="29.03" r="3"/>
+        <circle class="cls-2" cx="379.69" cy="27.67" r="3"/>
+      </g>
+    </g>
+    <g id="iso-1600">
+      <rect id="iso-tile-7" data-name="iso-tile" class="cls-1" x="422.25" y="20.25" width="48" height="26"/>
+      <g id="grain-7" data-name="grain">
+        <circle class="cls-2" cx="441.39" cy="40.73" r="3.8"/>
+        <circle class="cls-2" cx="461.01" cy="38.37" r="3.8"/>
+        <circle class="cls-2" cx="451.28" cy="40.03" r="3.8"/>
+        <circle class="cls-2" cx="463.17" cy="34.06" r="3.8"/>
+        <circle class="cls-2" cx="454.68" cy="25.86" r="3.8"/>
+        <circle class="cls-2" cx="455.17" cy="32.44" r="3.8"/>
+        <circle class="cls-2" cx="455.95" cy="35.62" r="3.8"/>
+        <circle class="cls-2" cx="438.04" cy="25.85" r="3.8"/>
+        <circle class="cls-2" cx="462.64" cy="27.14" r="3.8"/>
+        <circle class="cls-2" cx="445.18" cy="30.69" r="3.8"/>
+        <circle class="cls-2" cx="438.48" cy="37.17" r="3.8"/>
+      </g>
+    </g>
+    <g id="iso-3200">
+      <rect id="iso-tile-8" data-name="iso-tile" class="cls-1" x="489.25" y="20.25" width="48" height="26"/>
+      <g id="grain-8" data-name="grain">
+        <circle class="cls-2" cx="530.78" cy="29.7" r="4.6"/>
+        <circle class="cls-2" cx="518.99" cy="30.3" r="4.6"/>
+        <circle class="cls-2" cx="515.36" cy="31.69" r="4.6"/>
+        <circle class="cls-2" cx="501.01" cy="28.24" r="4.6"/>
+        <circle class="cls-2" cx="502.5" cy="39.26" r="4.6"/>
+        <circle class="cls-2" cx="513.14" cy="29.11" r="4.6"/>
+        <circle class="cls-2" cx="528.2" cy="40.6" r="4.6" transform="translate(378.83 548.87) rotate(-78.02)"/>
+        <circle class="cls-2" cx="511.41" cy="27.92" r="4.6"/>
+      </g>
+    </g>
+  </g>
+</svg>

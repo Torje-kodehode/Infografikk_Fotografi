@@ -1,0 +1,1632 @@
+/* ============================================
+   FOTOGRAFIETS LÆRE
+   WEBDESIGN V1.2
+   MOBILE FIRST
+============================================ */
+
+/* ============================================
+   1. DESIGNTOKENS
+============================================ */
+
+:root {
+  color-scheme: light;
+
+  --paper: #ede4d0;
+  --paper-light: #f7f1e3;
+  --paper-strong: #ddd1b9;
+
+  --ink: #231f1c;
+  --muted: #6e6a58;
+  --rule: #5a5348;
+
+  --accent: #b03a2e;
+  --amber: #e0a030;
+  --blue: #2f5f86;
+  --oxblood: #3a1210;
+
+  --page-background: #d7d1c5;
+
+  --darkroom-background: #3a1210;
+  --darkroom-surface: #f7f1e3;
+  --darkroom-text: #231f1c;
+
+  --header-background: rgba(237, 228, 208, 0.96);
+
+  --focus-color: #2f5f86;
+
+  --font-serif: Georgia, "Times New Roman", serif;
+
+  --font-sans: Arial, Helvetica, sans-serif;
+
+  --page-width: 860px;
+
+  --page-gutter: 12px;
+  --content-padding: 16px;
+
+  --section-space: 56px;
+  --module-space: 40px;
+
+  --transition-fast: 160ms ease;
+}
+
+/* ============================================
+   2. MØRKT TEMA
+============================================ */
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+
+  --paper: #211d1a;
+  --paper-light: #2d2823;
+  --paper-strong: #40382f;
+
+  --ink: #f2e8d3;
+  --muted: #c4b8a1;
+  --rule: #988b76;
+
+  --accent: #e07360;
+  --amber: #efb54b;
+  --blue: #80a9ca;
+
+  --page-background: #151311;
+
+  --darkroom-background: #260c0b;
+  --darkroom-surface: #f7f1e3;
+  --darkroom-text: #231f1c;
+
+  --header-background: rgba(33, 29, 26, 0.96);
+
+  --focus-color: #e0a030;
+}
+
+@media (prefers-color-scheme: dark) {
+  html[data-theme="auto"] {
+    color-scheme: dark;
+
+    --paper: #211d1a;
+    --paper-light: #2d2823;
+    --paper-strong: #40382f;
+
+    --ink: #f2e8d3;
+    --muted: #c4b8a1;
+    --rule: #988b76;
+
+    --accent: #e07360;
+    --amber: #efb54b;
+    --blue: #80a9ca;
+
+    --page-background: #151311;
+
+    --darkroom-background: #260c0b;
+    --darkroom-surface: #f7f1e3;
+    --darkroom-text: #231f1c;
+
+    --header-background: rgba(33, 29, 26, 0.96);
+
+    --focus-color: #e0a030;
+  }
+}
+
+/* ============================================
+   3. RESET
+============================================ */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+body {
+  margin: 0;
+
+  overflow-x: hidden;
+
+  background: var(--page-background);
+
+  color: var(--ink);
+
+  font-family: var(--font-serif);
+
+  line-height: 1.55;
+
+  transition:
+    background-color var(--transition-fast),
+    color var(--transition-fast);
+}
+
+img,
+svg,
+video {
+  display: block;
+
+  max-width: 100%;
+
+  height: auto;
+}
+
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+}
+
+ul,
+ol {
+  margin-top: 0;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+a {
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p {
+  overflow-wrap: break-word;
+}
+
+/* ============================================
+   4. TILGJENGELIGHET
+============================================ */
+
+:focus-visible {
+  outline: 3px solid var(--focus-color);
+
+  outline-offset: 4px;
+}
+
+.skip-link {
+  position: fixed;
+
+  z-index: 9999;
+
+  top: 8px;
+  left: 8px;
+
+  padding: 12px 16px;
+
+  background: var(--ink);
+
+  color: var(--paper);
+
+  font-family: var(--font-sans);
+
+  font-weight: bold;
+
+  transform: translateY(-160%);
+
+  transition: transform var(--transition-fast);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+/* ============================================
+   5. SIDEBREDDE
+============================================ */
+
+.page-shell {
+  width: calc(100% - (var(--page-gutter) * 2));
+
+  max-width: var(--page-width);
+
+  margin-inline: auto;
+}
+
+/* ============================================
+   6. SIDEHODE
+============================================ */
+
+.site-header {
+  position: sticky;
+
+  z-index: 1000;
+
+  top: 0;
+
+  background: var(--header-background);
+
+  border-bottom: 1px solid var(--rule);
+
+  -webkit-backdrop-filter: blur(10px);
+
+  backdrop-filter: blur(10px);
+}
+
+.header-inner {
+  position: relative;
+
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    auto;
+
+  align-items: center;
+
+  gap: 8px;
+
+  width: calc(100% - 20px);
+
+  max-width: var(--page-width);
+
+  min-height: 64px;
+
+  margin-inline: auto;
+}
+
+.site-logo {
+  min-width: 0;
+
+  font-family: var(--font-sans);
+
+  font-size: 0.65rem;
+  font-weight: bold;
+
+  letter-spacing: 0.1em;
+
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.header-actions {
+  display: flex;
+
+  gap: 6px;
+}
+
+/* ============================================
+   7. HEADERKNAPPER
+============================================ */
+
+.theme-button,
+.menu-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 48px;
+
+  background: transparent;
+
+  color: var(--ink);
+
+  border: 1px solid var(--rule);
+
+  cursor: pointer;
+
+  font-family: var(--font-sans);
+
+  font-size: 0.65rem;
+  font-weight: bold;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.theme-button {
+  min-width: 48px;
+
+  padding: 8px;
+}
+
+.menu-button {
+  gap: 8px;
+
+  min-width: 88px;
+
+  padding: 8px 12px;
+}
+
+.theme-button:hover,
+.menu-button:hover {
+  background: var(--paper-strong);
+}
+
+.menu-button[aria-expanded="true"] {
+  background: var(--ink);
+
+  color: var(--paper);
+}
+
+.theme-button-label {
+  position: absolute;
+
+  width: 1px;
+  height: 1px;
+
+  margin: -1px;
+  padding: 0;
+
+  overflow: hidden;
+
+  clip: rect(0, 0, 0, 0);
+
+  white-space: nowrap;
+
+  border: 0;
+}
+
+.menu-button-text {
+  display: inline;
+}
+
+.menu-icon {
+  display: grid;
+
+  gap: 4px;
+
+  width: 17px;
+}
+
+.menu-icon span {
+  display: block;
+
+  width: 100%;
+  height: 1px;
+
+  background: currentColor;
+
+  transition:
+    transform var(--transition-fast),
+    opacity var(--transition-fast);
+}
+
+.menu-button[aria-expanded="true"] .menu-icon span:nth-child(1) {
+  transform: translateY(5px) rotate(45deg);
+}
+
+.menu-button[aria-expanded="true"] .menu-icon span:nth-child(2) {
+  opacity: 0;
+}
+
+.menu-button[aria-expanded="true"] .menu-icon span:nth-child(3) {
+  transform: translateY(-5px) rotate(-45deg);
+}
+
+/* ============================================
+   8. MOBILNAVIGASJON
+============================================ */
+
+.main-navigation {
+  display: none;
+
+  position: absolute;
+
+  top: 100%;
+  right: 0;
+  left: 0;
+
+  padding: 8px 14px 18px;
+
+  background: var(--paper);
+
+  border-bottom: 1px solid var(--rule);
+
+  box-shadow: 0 14px 24px rgba(0, 0, 0, 0.14);
+}
+
+.main-navigation[data-open="true"] {
+  display: block;
+}
+
+.main-navigation ul {
+  display: grid;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+}
+
+.main-navigation li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.main-navigation li:last-child {
+  border-bottom: 0;
+}
+
+.main-navigation a {
+  display: flex;
+
+  align-items: center;
+
+  min-height: 52px;
+
+  padding: 10px 6px;
+
+  font-family: var(--font-sans);
+
+  font-size: 0.72rem;
+  font-weight: bold;
+
+  letter-spacing: 0.1em;
+
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.main-navigation a:hover {
+  background: var(--paper-strong);
+}
+
+.main-navigation a[aria-current="true"] {
+  color: var(--accent);
+}
+
+/* ============================================
+   9. TEMAMENY
+============================================ */
+
+.theme-menu {
+  position: absolute;
+
+  z-index: 1100;
+
+  top: calc(100% - 2px);
+  right: 0;
+
+  width: min(230px, calc(100vw - 20px));
+
+  padding: 10px;
+
+  background: var(--paper-light);
+
+  color: var(--ink);
+
+  border: 1px solid var(--rule);
+
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+.theme-menu-title {
+  margin: 0 0 6px;
+
+  font-family: var(--font-sans);
+
+  font-size: 0.66rem;
+  font-weight: bold;
+
+  letter-spacing: 0.1em;
+
+  text-transform: uppercase;
+}
+
+.theme-menu button {
+  display: block;
+
+  width: 100%;
+  min-height: 44px;
+
+  padding: 10px;
+
+  background: transparent;
+
+  color: inherit;
+
+  border: 0;
+
+  cursor: pointer;
+
+  text-align: left;
+}
+
+.theme-menu button:hover,
+.theme-menu button[aria-pressed="true"] {
+  background: var(--paper-strong);
+}
+
+/* ============================================
+   10. HERO
+============================================ */
+
+.hero {
+  padding: 56px var(--content-padding);
+
+  background: var(--paper);
+
+  border-right: 1px solid var(--rule);
+
+  border-left: 1px solid var(--rule);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+
+  color: var(--muted);
+
+  font-family: var(--font-sans);
+
+  font-size: 0.62rem;
+  font-weight: bold;
+
+  letter-spacing: 0.16em;
+
+  text-transform: uppercase;
+}
+
+.hero h1 {
+  margin: 0;
+
+  font-size: clamp(3rem, 16vw, 4.4rem);
+
+  font-weight: normal;
+
+  letter-spacing: -0.05em;
+
+  line-height: 0.9;
+}
+
+.hero-subtitle {
+  margin: 20px 0 0;
+
+  color: var(--muted);
+
+  font-size: 1rem;
+  font-style: italic;
+
+  line-height: 1.4;
+}
+
+.hero-introduction {
+  max-width: 55ch;
+
+  margin: 32px 0 0;
+
+  font-size: 0.94rem;
+}
+
+/* ============================================
+   11. KAPITLER
+============================================ */
+
+.chapter {
+  padding: var(--section-space) var(--content-padding);
+
+  background: var(--paper);
+
+  border-right: 1px solid var(--rule);
+
+  border-bottom: 1px solid var(--rule);
+
+  border-left: 1px solid var(--rule);
+}
+
+.chapter-header {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 16px;
+
+  padding-bottom: 32px;
+
+  border-bottom: 1px solid var(--rule);
+}
+
+.chapter-number {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 52px;
+  height: 52px;
+
+  margin: 0;
+
+  background: var(--ink);
+
+  color: var(--paper);
+
+  border-radius: 50%;
+
+  font-family: var(--font-sans);
+
+  font-size: 0.62rem;
+  font-weight: bold;
+
+  letter-spacing: 0.06em;
+
+  text-transform: uppercase;
+}
+
+.chapter-header h2 {
+  margin: 0;
+
+  font-size: clamp(2rem, 10vw, 2.8rem);
+
+  font-weight: normal;
+
+  letter-spacing: -0.035em;
+
+  line-height: 1;
+}
+
+/* ============================================
+   12. INNHOLDSMODULER
+============================================ */
+
+.content-module {
+  padding-top: var(--module-space);
+}
+
+.content-module + .content-module {
+  margin-top: var(--module-space);
+
+  border-top: 1px solid var(--rule);
+}
+
+.module-header {
+  display: flex;
+
+  align-items: baseline;
+
+  gap: 10px;
+
+  margin-bottom: 18px;
+}
+
+.module-header h3 {
+  margin: 0;
+
+  font-size: clamp(1.4rem, 7vw, 1.8rem);
+
+  font-weight: normal;
+
+  line-height: 1.1;
+}
+
+.module-number {
+  flex: 0 0 auto;
+
+  margin: 0;
+
+  color: var(--muted);
+
+  font-family: var(--font-sans);
+
+  font-size: 0.6rem;
+  font-weight: bold;
+
+  letter-spacing: 0.1em;
+}
+
+/* ============================================
+   13. DIAGRAMKORT
+============================================ */
+
+.diagram-card {
+  position: relative;
+
+  width: 100%;
+
+  padding: 14px;
+
+  overflow: hidden;
+
+  background: var(--paper-light);
+
+  color: var(--ink);
+
+  border-top: 1px solid var(--rule);
+
+  border-bottom: 1px solid var(--rule);
+}
+
+.diagram-card > img,
+.diagram-card figure > img {
+  width: 100%;
+  height: auto;
+
+  margin-inline: auto;
+}
+
+.diagram-card figcaption {
+  max-width: 60ch;
+
+  margin-top: 14px;
+
+  color: var(--muted);
+
+  font-size: 0.76rem;
+  font-style: italic;
+
+  line-height: 1.45;
+}
+
+/* ============================================
+   14. TEKST OG DIAGRAMGRID
+============================================ */
+
+.prose-columns {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 18px;
+
+  margin-top: 24px;
+
+  font-size: 0.9rem;
+}
+
+.prose-columns p {
+  margin: 0;
+}
+
+.lead-term {
+  font-family: var(--font-sans);
+
+  font-size: 0.72em;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.diagram-grid {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 20px;
+}
+
+/* ============================================
+   15. EKSPONERING
+============================================ */
+
+.spectrum-scale {
+  display: grid;
+
+  grid-template-columns: repeat(4, 1fr);
+
+  margin-top: 8px;
+
+  color: var(--muted);
+
+  font-family: var(--font-sans);
+
+  font-size: 0.5rem;
+}
+
+.spectrum-scale span:nth-child(2),
+.spectrum-scale span:nth-child(3) {
+  text-align: center;
+}
+
+.spectrum-scale span:last-child {
+  text-align: right;
+}
+
+.range-labels {
+  display: grid;
+
+  grid-template-columns: 1fr auto 1fr;
+
+  gap: 6px;
+
+  margin-top: 8px;
+
+  color: var(--muted);
+
+  font-family: var(--font-sans);
+
+  font-size: 0.5rem;
+  font-weight: bold;
+
+  letter-spacing: 0.04em;
+
+  text-transform: uppercase;
+}
+
+.range-labels span:nth-child(2) {
+  text-align: center;
+}
+
+.range-labels span:last-child {
+  text-align: right;
+}
+
+.opposing-labels {
+  display: flex;
+
+  justify-content: space-between;
+
+  gap: 10px;
+
+  margin-top: 10px;
+
+  color: var(--muted);
+
+  font-family: var(--font-sans);
+
+  font-size: 0.52rem;
+  font-weight: bold;
+
+  letter-spacing: 0.04em;
+
+  text-transform: uppercase;
+}
+
+.opposing-labels span:last-child {
+  text-align: right;
+}
+
+.distance-labels {
+  display: grid;
+
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+
+  gap: 4px;
+
+  margin-top: 12px;
+
+  text-align: center;
+}
+
+.distance-labels div {
+  display: flex;
+
+  flex-direction: column;
+}
+
+.distance-labels strong {
+  font-family: var(--font-sans);
+
+  font-size: 0.64rem;
+}
+
+.distance-labels span {
+  color: var(--muted);
+
+  font-size: 0.62rem;
+  font-style: italic;
+}
+
+/* ============================================
+   16. HORISONTALE DIAGRAMMER
+============================================ */
+
+.scroll-instruction {
+  margin: 0 0 8px;
+
+  color: var(--muted);
+
+  font-family: var(--font-sans);
+
+  font-size: 0.58rem;
+  font-weight: bold;
+
+  letter-spacing: 0.06em;
+
+  text-transform: uppercase;
+}
+
+.scroll-instruction::before {
+  margin-right: 6px;
+
+  content: "←";
+}
+
+.scroll-instruction::after {
+  margin-left: 6px;
+
+  content: "→";
+}
+
+.horizontal-diagram {
+  width: 100%;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  padding-bottom: 8px;
+
+  overscroll-behavior-x: contain;
+
+  scrollbar-width: thin;
+
+  scroll-snap-type: x proximity;
+}
+
+.horizontal-diagram:focus-visible {
+  outline-offset: -3px;
+}
+
+.horizontal-diagram-inner {
+  min-width: 540px;
+}
+
+.horizontal-diagram img {
+  width: 100%;
+  max-width: none;
+
+  height: auto;
+}
+
+.eight-step-scale,
+.five-step-scale,
+.three-step-scale,
+.four-step-scale {
+  display: grid;
+
+  margin-top: 8px;
+
+  font-family: var(--font-sans);
+
+  font-size: 0.56rem;
+  font-weight: bold;
+
+  text-align: center;
+}
+
+.eight-step-scale {
+  grid-template-columns: repeat(8, minmax(0, 1fr));
+}
+
+.five-step-scale {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.three-step-scale {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.four-step-scale {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+/* ============================================
+   17. FILM
+============================================ */
+
+.film-diagram-layout {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 24px;
+}
+
+.film-diagram-layout > img {
+  width: 100%;
+  max-width: 480px;
+
+  margin-inline: auto;
+}
+
+.film-layer-labels,
+.equipment-labels {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 8px;
+}
+
+.film-layer-labels div,
+.equipment-labels div {
+  padding-bottom: 8px;
+
+  border-bottom: 1px solid var(--rule);
+}
+
+.film-layer-labels dt,
+.equipment-labels dt {
+  font-family: var(--font-sans);
+
+  font-size: 0.62rem;
+  font-weight: bold;
+
+  letter-spacing: 0.06em;
+
+  text-transform: uppercase;
+}
+
+.film-layer-labels dd,
+.equipment-labels dd {
+  margin-top: 2px;
+
+  color: var(--muted);
+
+  font-size: 0.72rem;
+}
+
+.film-sequence-inner {
+  min-width: 620px;
+}
+
+.film-sequence-inner img {
+  width: 100%;
+}
+
+.film-stage-labels {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 8px;
+
+  margin: 12px 0 0;
+
+  padding: 0;
+
+  list-style-position: inside;
+
+  font-size: 0.62rem;
+
+  line-height: 1.35;
+}
+
+/* ============================================
+   18. MØRKEROM
+============================================ */
+
+.darkroom-chapter {
+  padding: var(--section-space) 0;
+
+  background: var(--darkroom-background);
+
+  border: 0;
+}
+
+.darkroom-inner {
+  padding-inline: var(--content-padding);
+}
+
+.darkroom-chapter .chapter-header {
+  color: #f7f1e3;
+
+  border-color: rgba(247, 241, 227, 0.4);
+}
+
+.darkroom-chapter .chapter-number {
+  background: #f7f1e3;
+
+  color: #3a1210;
+}
+
+.darkroom-chapter .eyebrow {
+  color: #d9cdb8;
+}
+
+.darkroom-chapter .module-header {
+  color: #f7f1e3;
+}
+
+.darkroom-chapter .content-module + .content-module {
+  border-color: rgba(247, 241, 227, 0.4);
+}
+
+.darkroom-card,
+.method-module {
+  background: var(--darkroom-surface);
+
+  color: var(--darkroom-text);
+}
+
+.darkroom-card {
+  border-color: #8b7964;
+}
+
+.darkroom-card .scroll-instruction,
+.darkroom-card figcaption {
+  color: #6e6a58;
+}
+
+.development-sequence-inner {
+  min-width: 720px;
+}
+
+.development-sequence-inner img {
+  width: 100%;
+}
+
+.development-labels {
+  display: grid;
+
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+
+  gap: 6px;
+
+  margin: 12px 0 0;
+
+  padding: 0;
+
+  list-style: none;
+
+  text-align: center;
+}
+
+.development-labels li {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 3px;
+
+  font-size: 0.62rem;
+}
+
+.development-labels strong {
+  font-family: var(--font-sans);
+
+  font-size: 0.58rem;
+
+  letter-spacing: 0.04em;
+
+  text-transform: uppercase;
+}
+
+.development-labels span {
+  color: #6e6a58;
+}
+
+/* ============================================
+   19. MØRKEROMSMETODER
+============================================ */
+
+.darkroom-methods {
+  padding-top: var(--module-space);
+}
+
+.darkroom-methods > .module-header {
+  border-top: 1px solid rgba(247, 241, 227, 0.4);
+
+  padding-top: var(--module-space);
+}
+
+.darkroom-module-grid {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 16px;
+
+  margin-top: 24px;
+}
+
+.method-module {
+  padding: 16px;
+
+  border: 1px solid #8b7964;
+}
+
+.method-module h4 {
+  margin: 0 0 16px;
+
+  font-size: 1.35rem;
+  font-weight: normal;
+}
+
+.method-module figure > img {
+  width: 100%;
+  max-width: 360px;
+
+  margin-inline: auto;
+}
+
+.method-module-wide figure > img {
+  max-width: 480px;
+}
+
+.method-module figcaption {
+  margin-top: 12px;
+
+  color: #6e6a58;
+
+  font-size: 0.74rem;
+  font-style: italic;
+}
+
+.tray-labels {
+  display: grid;
+
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+
+  gap: 4px;
+
+  margin: 8px 0 0;
+
+  padding: 0;
+
+  list-style: none;
+
+  font-family: var(--font-sans);
+
+  font-size: 0.52rem;
+  font-weight: bold;
+
+  text-align: center;
+}
+
+/* ============================================
+   20. BUNNTEKST
+============================================ */
+
+.site-footer {
+  padding: 32px 0;
+
+  background: var(--page-background);
+
+  color: var(--muted);
+
+  font-family: var(--font-sans);
+
+  font-size: 0.58rem;
+  font-weight: bold;
+
+  letter-spacing: 0.08em;
+
+  text-transform: uppercase;
+}
+
+.footer-inner {
+  display: grid;
+
+  grid-template-columns: 1fr;
+
+  gap: 10px;
+}
+
+.footer-inner p {
+  margin: 0;
+}
+
+.footer-inner a {
+  width: fit-content;
+
+  text-underline-offset: 4px;
+}
+
+/* ============================================
+   21. STØRRE MOBIL
+============================================ */
+
+@media (min-width: 480px) {
+  :root {
+    --page-gutter: 16px;
+    --content-padding: 22px;
+  }
+
+  .hero {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .diagram-card {
+    padding: 18px;
+  }
+
+  .range-labels,
+  .opposing-labels {
+    font-size: 0.58rem;
+  }
+
+  .spectrum-scale {
+    font-size: 0.56rem;
+  }
+}
+
+/* ============================================
+   22. NETTBRETT
+============================================ */
+
+@media (min-width: 700px) {
+  :root {
+    --page-gutter: 24px;
+    --content-padding: 32px;
+
+    --section-space: 80px;
+    --module-space: 56px;
+  }
+
+  .hero h1 {
+    font-size: clamp(4rem, 10vw, 6rem);
+  }
+
+  .chapter-header {
+    grid-template-columns: auto 1fr;
+
+    align-items: start;
+
+    gap: 28px;
+  }
+
+  .chapter-number {
+    width: 60px;
+    height: 60px;
+  }
+
+  .prose-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 32px;
+  }
+
+  .diagram-grid-two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .film-diagram-layout {
+    grid-template-columns:
+      minmax(0, 1.6fr)
+      minmax(180px, 1fr);
+
+    align-items: center;
+  }
+
+  .equipment-labels {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+
+  .darkroom-module-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+  }
+
+  .method-module-wide {
+    grid-column: 1 / -1;
+  }
+
+  .horizontal-diagram-inner,
+  .film-sequence-inner {
+    min-width: 0;
+  }
+
+  .development-sequence-inner {
+    min-width: 680px;
+  }
+
+  .scroll-instruction {
+    display: none;
+  }
+
+  .method-module figure > img {
+    max-width: 100%;
+  }
+
+  .footer-inner {
+    grid-template-columns: 1fr 1fr auto;
+
+    align-items: center;
+  }
+}
+
+/* ============================================
+   23. DESKTOP
+============================================ */
+
+@media (min-width: 820px) {
+  :root {
+    --page-gutter: 32px;
+    --content-padding: 40px;
+
+    --section-space: 96px;
+    --module-space: 64px;
+  }
+
+  html {
+    scroll-padding-top: 90px;
+  }
+
+  .header-inner {
+    grid-template-columns: auto 1fr auto;
+
+    gap: 24px;
+
+    min-height: 72px;
+  }
+
+  .site-logo {
+    font-size: 0.7rem;
+  }
+
+  .header-actions {
+    grid-column: 3;
+  }
+
+  .theme-button {
+    width: auto;
+
+    padding-inline: 14px;
+  }
+
+  .theme-button-label {
+    position: static;
+
+    width: auto;
+    height: auto;
+
+    margin: 0;
+
+    overflow: visible;
+
+    clip: auto;
+
+    white-space: normal;
+  }
+
+  .menu-button {
+    display: none;
+  }
+
+  .main-navigation {
+    display: block;
+
+    position: static;
+
+    grid-column: 2;
+    grid-row: 1;
+
+    justify-self: end;
+
+    padding: 0;
+
+    background: transparent;
+
+    border: 0;
+
+    box-shadow: none;
+  }
+
+  .main-navigation ul {
+    display: flex;
+
+    align-items: center;
+
+    gap: 22px;
+  }
+
+  .main-navigation li {
+    border: 0;
+  }
+
+  .main-navigation a {
+    position: relative;
+
+    min-height: auto;
+
+    padding: 24px 0;
+
+    font-size: 0.64rem;
+  }
+
+  .main-navigation a::after {
+    position: absolute;
+
+    right: 0;
+    bottom: 16px;
+    left: 0;
+
+    height: 2px;
+
+    background: var(--accent);
+
+    content: "";
+
+    transform: scaleX(0);
+
+    transition: transform var(--transition-fast);
+  }
+
+  .main-navigation a:hover::after,
+  .main-navigation a[aria-current="true"]::after {
+    transform: scaleX(1);
+  }
+
+  .hero {
+    padding-top: 96px;
+    padding-bottom: 96px;
+  }
+
+  .diagram-card {
+    padding: 28px;
+  }
+
+  .development-sequence-inner {
+    min-width: 0;
+  }
+}
+
+/* ============================================
+   24. REDUSERT BEVEGELSE
+============================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+
+    animation-duration: 0.01ms !important;
+
+    animation-iteration-count: 1 !important;
+  }
+}
+
+/* ============================================
+   25. UTSKRIFT
+============================================ */
+
+@media print {
+  :root {
+    --paper: #ffffff;
+    --paper-light: #ffffff;
+
+    --ink: #000000;
+    --muted: #333333;
+
+    --page-background: #ffffff;
+  }
+
+  .site-header,
+  .skip-link,
+  .theme-menu,
+  .scroll-instruction {
+    display: none !important;
+  }
+
+  .page-shell {
+    width: 100%;
+
+    max-width: none;
+  }
+
+  .hero,
+  .chapter {
+    border-right: 0;
+    border-left: 0;
+  }
+
+  .darkroom-chapter {
+    background: #ffffff;
+  }
+
+  .darkroom-chapter .chapter-header,
+  .darkroom-chapter .module-header {
+    color: #000000;
+  }
+
+  .horizontal-diagram {
+    overflow: visible;
+  }
+
+  .horizontal-diagram-inner,
+  .film-sequence-inner,
+  .development-sequence-inner {
+    min-width: 0;
+  }
+}

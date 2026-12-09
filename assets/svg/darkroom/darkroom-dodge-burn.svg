@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-dodge-burn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210.5 114.25">
+  <g id="darkroom-dodge-burn-2" data-name="darkroom-dodge-burn">
+    <rect id="print-paper" x="20.25" y="34" width="170" height="60" style="fill: #9a917f; stroke: #231f1c; stroke-width: .5px;"/>
+    <ellipse id="dodged-area" cx="60.25" cy="72" rx="26" ry="14" style="fill: #ede4d0;"/>
+    <ellipse id="burned-area" cx="150.25" cy="64" rx="26" ry="18" style="fill: #4a443a;"/>
+    <g id="dodging-card">
+      <line x1="60.25" y1="20" x2="60.25" y2="48" style="fill: none; stroke: #231f1c; stroke-width: .75px;"/>
+      <ellipse cx="60.25" cy="56" rx="16" ry="6" style="fill: #231f1c;"/>
+    </g>
+  </g>
+</svg>

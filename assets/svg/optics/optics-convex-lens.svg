@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="optics-convex-lens" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 461 221">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2 {
+        stroke: #c9b07a;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke-width: .75px;
+      }
+
+      .cls-2, .cls-6, .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-2, .cls-5 {
+        stroke-linejoin: round;
+      }
+
+      .cls-3 {
+        fill: #bcd3de;
+        stroke: #7a98a8;
+      }
+
+      .cls-6 {
+        stroke: #231f1c;
+        stroke-width: .5px;
+      }
+
+      .cls-7 {
+        fill: #231f1c;
+      }
+
+      .cls-8 {
+        fill: #c9b07a;
+      }
+
+      .cls-4 {
+        stroke: #cfc3a5;
+        stroke-dasharray: 3 3;
+      }
+
+      .cls-5 {
+        stroke: #e0a030;
+      }
+    </style>
+  </defs>
+  <g id="optics-convex-lens-2" data-name="optics-convex-lens">
+    <line id="optical-axis" class="cls-4" x1="20" y1="110.58" x2="440" y2="110.58"/>
+    <path id="lens" class="cls-3" d="M190,47.58q25,63,0,126Q165,110.58,190,47.58Z"/>
+    <polyline id="ray-7" class="cls-2" points="20 60.58 190 60.58 330 110.58 440 199.87"/>
+    <polygon id="ray-7-arrowhead" class="cls-8" points="109 60.58 101 63.38 101 57.78 109 60.58"/>
+    <polyline id="ray-6" class="cls-5" points="20 77.25 190 77.25 330 110.58 440 170.1"/>
+    <polygon id="ray-6-arrowhead" class="cls-1" points="109 77.25 101 80.05 101 74.45 109 77.25"/>
+    <polyline id="ray-5" class="cls-5" points="20 93.91 190 93.91 330 110.58 440 140.34"/>
+    <polygon id="ray-5-arrowhead" class="cls-1" points="109 93.91 101 96.71 101 91.11 109 93.91"/>
+    <polyline id="ray-4" class="cls-5" points="20 110.58 190 110.58 330 110.58 440 110.58"/>
+    <polygon id="ray-4-arrowhead" class="cls-1" points="109 110.58 101 113.38 101 107.78 109 110.58"/>
+    <polyline id="ray-3" class="cls-5" points="20 127.25 190 127.25 330 110.58 440 80.82"/>
+    <polygon id="ray-3-arrowhead" class="cls-1" points="109 127.25 101 130.05 101 124.45 109 127.25"/>
+    <polyline id="ray-2" class="cls-5" points="20 143.91 190 143.91 330 110.58 440 51.06"/>
+    <polygon id="ray-2-arrowhead" class="cls-1" points="109 143.91 101 146.71 101 141.11 109 143.91"/>
+    <polyline id="ray-1" class="cls-2" points="20 160.58 190 160.58 330 110.58 440 21.29"/>
+    <polygon id="ray-1-arrowhead" class="cls-8" points="109 160.58 101 163.38 101 157.78 109 160.58"/>
+    <circle id="focal-point" class="cls-7" cx="330" cy="110.58" r="2.5"/>
+    <line id="focal-length-line" class="cls-6" x1="190" y1="145.58" x2="330" y2="145.58"/>
+    <line id="focal-length-tick-lens" class="cls-6" x1="190" y1="141.58" x2="190" y2="149.58"/>
+    <line id="focal-length-tick-focus" class="cls-6" x1="330" y1="141.58" x2="330" y2="149.58"/>
+  </g>
+</svg>

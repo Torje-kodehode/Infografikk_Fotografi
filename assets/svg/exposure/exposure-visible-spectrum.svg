@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="exposure-visible-spectrum" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 523 74">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #231f1c;
+        stroke-width: .5px;
+      }
+
+      .cls-2 {
+        fill: url(#linear-gradient);
+      }
+    </style>
+    <linearGradient id="linear-gradient" x1="418.48" y1="202.48" x2="419.48" y2="202.48" gradientTransform="translate(-202105 4891.5) scale(483 -24)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5a0a7a"/>
+      <stop offset=".1" stop-color="#5a14e6"/>
+      <stop offset=".17" stop-color="#1e50ff"/>
+      <stop offset=".22" stop-color="#00a0ff"/>
+      <stop offset=".3" stop-color="#00e6e6"/>
+      <stop offset=".38" stop-color="#00f080"/>
+      <stop offset=".42" stop-color="#30e000"/>
+      <stop offset=".5" stop-color="#a0e60a"/>
+      <stop offset=".6" stop-color="#fff000"/>
+      <stop offset=".67" stop-color="#ff9a00"/>
+      <stop offset=".72" stop-color="#ff5a00"/>
+      <stop offset=".78" stop-color="#ff1a00"/>
+      <stop offset=".9" stop-color="#b40a00"/>
+      <stop offset="1" stop-color="#4a0000"/>
+    </linearGradient>
+  </defs>
+  <g id="exposure-visible-spectrum-2" data-name="exposure-visible-spectrum">
+    <rect id="spectrum-band" class="cls-2" x="20" y="20" width="483" height="24"/>
+    <g id="scale-ticks">
+      <line id="tick" class="cls-1" x1="44" y1="46" x2="44" y2="54"/>
+      <line id="tick-2" data-name="tick" class="cls-1" x1="175" y1="46" x2="175" y2="54"/>
+      <line id="tick-3" data-name="tick" class="cls-1" x1="305" y1="46" x2="305" y2="54"/>
+      <line id="tick-4" data-name="tick" class="cls-1" x1="436" y1="46" x2="436" y2="54"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-dodge-burn" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210.5 114.25">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #4a443a;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke-width: .75px;
+      }
+
+      .cls-2, .cls-3 {
+        stroke: #231f1c;
+      }
+
+      .cls-4 {
+        fill: #231f1c;
+      }
+
+      .cls-3 {
+        fill: #9a917f;
+        stroke-width: .5px;
+      }
+
+      .cls-5 {
+        fill: #ede4d0;
+      }
+    </style>
+  </defs>
+  <g id="darkroom-dodge-burn-2" data-name="darkroom-dodge-burn">
+    <rect id="print-paper" class="cls-3" x="20.25" y="34" width="170" height="60"/>
+    <ellipse id="dodged-area" class="cls-5" cx="60.25" cy="72" rx="26" ry="14"/>
+    <ellipse id="burned-area" class="cls-1" cx="150.25" cy="64" rx="26" ry="18"/>
+    <g id="dodging-card">
+      <line class="cls-2" x1="60.25" y1="20" x2="60.25" y2="48"/>
+      <ellipse class="cls-4" cx="60.25" cy="56" rx="16" ry="6"/>
+    </g>
+  </g>
+</svg>

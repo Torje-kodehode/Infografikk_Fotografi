@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="optics-image-formation" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 215">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2, .cls-3 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7 {
+        fill: none;
+      }
+
+      .cls-2, .cls-5 {
+        stroke: #231f1c;
+      }
+
+      .cls-3 {
+        stroke: #b03a2e;
+      }
+
+      .cls-4 {
+        stroke: #9a948a;
+      }
+
+      .cls-4, .cls-5 {
+        stroke-width: .5px;
+      }
+
+      .cls-8 {
+        fill: #bcd3de;
+        stroke: #7a98a8;
+      }
+
+      .cls-8, .cls-6, .cls-7 {
+        stroke-width: .75px;
+      }
+
+      .cls-9 {
+        fill: #231f1c;
+      }
+
+      .cls-10 {
+        fill: #b03a2e;
+      }
+
+      .cls-6 {
+        stroke: #cfc3a5;
+        stroke-dasharray: 3 3;
+      }
+
+      .cls-7 {
+        stroke: #e0a030;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+  <g id="optics-image-formation-2" data-name="optics-image-formation">
+    <line id="optical-axis" class="cls-6" x1="20" y1="95.08" x2="660" y2="95.08"/>
+    <path id="lens" class="cls-8" d="M350,20.08q16,75,0,150Q334,95.08,350,20.08Z"/>
+    <line id="image-plane" class="cls-4" x1="500" y1="55.08" x2="500" y2="135.08"/>
+    <line id="object-arrow-shaft" class="cls-2" x1="50" y1="95.08" x2="50" y2="49.08"/>
+    <polygon id="object-arrow-head" class="cls-9" points="50 43.08 54 53.08 46 53.08 50 43.08"/>
+    <polyline id="ray-3" class="cls-7" points="50 45.08 350 45.08 500 120.08"/>
+    <line id="ray-2" class="cls-7" x1="50" y1="45.08" x2="500" y2="120.08"/>
+    <polyline id="ray-1" class="cls-7" points="50 45.08 350 120.08 500 120.08"/>
+    <polygon class="cls-1" points="203.5 45.08 196.5 47.68 196.5 42.48 203.5 45.08"/>
+    <polygon class="cls-1" points="203.45 70.66 196.12 72.07 196.98 66.94 203.45 70.66"/>
+    <polygon class="cls-1" points="123.4 63.43 115.97 64.25 117.24 59.21 123.4 63.43"/>
+    <polygon class="cls-1" points="428.13 84.15 420.71 83.34 423.03 78.69 428.13 84.15"/>
+    <polygon class="cls-1" points="428.5 120.08 421.5 122.68 421.5 117.48 428.5 120.08"/>
+    <line id="image-arrow-shaft" class="cls-3" x1="500" y1="95.08" x2="500" y2="115.08"/>
+    <polygon id="image-arrow-head" class="cls-10" points="500 123.08 496 113.08 504 113.08 500 123.08"/>
+    <circle id="focal-point-object-side" class="cls-9" cx="250" cy="95.08" r="2.5"/>
+    <circle id="focal-point-image-side" class="cls-9" cx="450" cy="95.08" r="2.5"/>
+    <line id="object-distance-line" class="cls-5" x1="50" y1="190.08" x2="350" y2="190.08"/>
+    <line id="object-distance-tick-object" class="cls-5" x1="50" y1="186.08" x2="50" y2="194.08"/>
+    <line id="distance-tick-lens" class="cls-5" x1="350" y1="186.08" x2="350" y2="194.08"/>
+    <line id="image-distance-line" class="cls-5" x1="350" y1="190.08" x2="500" y2="190.08"/>
+    <line id="image-distance-tick-image" class="cls-5" x1="500" y1="186.08" x2="500" y2="194.08"/>
+  </g>
+</svg>

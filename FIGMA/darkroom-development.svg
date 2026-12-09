@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-development" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 668.5 164">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2, .cls-3, .cls-4 {
+        fill: #2f5f86;
+      }
+
+      .cls-5, .cls-6, .cls-7 {
+        fill: #f7f1e3;
+      }
+
+      .cls-5, .cls-3, .cls-8, .cls-9, .cls-10, .cls-11, .cls-4, .cls-7 {
+        stroke: #231f1c;
+      }
+
+      .cls-5, .cls-3, .cls-8, .cls-11 {
+        stroke-width: .5px;
+      }
+
+      .cls-8, .cls-9, .cls-10 {
+        fill: none;
+      }
+
+      .cls-9 {
+        stroke-width: .75px;
+      }
+
+      .cls-12 {
+        fill: #231f1c;
+      }
+
+      .cls-13 {
+        fill: #f3e9cc;
+      }
+
+      .cls-11, .cls-14 {
+        fill: #b03a2e;
+      }
+
+      .cls-15 {
+        fill: #bdd3de;
+      }
+    </style>
+  </defs>
+  <g id="darkroom-development-2" data-name="darkroom-development">
+    <g id="darkroom-development-3" data-name="darkroom-development">
+      <g id="stage-1-loading-tank">
+        <circle id="darkness-marker" class="cls-12" cx="43.5" cy="30.5" r="10"/>
+        <g id="developer-tank">
+          <polygon id="funnel" class="cls-7" points="33.5 62.5 53.5 62.5 49.5 50.5 37.5 50.5 33.5 62.5"/>
+          <rect id="lid" class="cls-4" x="20.5" y="62.5" width="46" height="6"/>
+          <rect id="tank-body" class="cls-7" x="23.5" y="68.5" width="40" height="75"/>
+          <g id="film-reel">
+            <circle class="cls-8" cx="43.5" cy="106.5" r="14"/>
+            <circle class="cls-8" cx="43.5" cy="106.5" r="8"/>
+            <circle class="cls-8" cx="43.5" cy="106.5" r="3"/>
+          </g>
+        </g>
+      </g>
+      <g id="stage-2-developer">
+        <g id="timer">
+          <circle class="cls-7" cx="157.5" cy="30.5" r="10"/>
+          <line class="cls-10" x1="157.5" y1="30.5" x2="157.5" y2="23.5"/>
+          <line class="cls-10" x1="157.5" y1="30.5" x2="162.5" y2="30.5"/>
+        </g>
+        <g id="developer-tank-2" data-name="developer-tank">
+          <g id="tray-body">
+            <rect class="cls-7" x="120.5" y="98.5" width="74" height="45"/>
+            <rect class="cls-1" x="121.5" y="113.5" width="72" height="29"/>
+          </g>
+          <g id="film-strip">
+            <rect class="cls-12" x="150.5" y="70.5" width="14" height="62"/>
+            <rect class="cls-6" x="152" y="76.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="160.5" y="76.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="152" y="88.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="160.5" y="88.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="152" y="100.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="160.5" y="100.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="152" y="112.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="160.5" y="112.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="152" y="124.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="160.5" y="124.5" width="2.5" height="4"/>
+          </g>
+        </g>
+        <g id="thermometer">
+          <rect class="cls-5" x="182.5" y="56.5" width="4" height="34"/>
+          <rect class="cls-14" x="183.7" y="74.5" width="1.6" height="16"/>
+          <circle class="cls-11" cx="184.5" cy="94.5" r="4"/>
+        </g>
+      </g>
+      <g id="stage-3-stop-bath">
+        <g id="timer-2" data-name="timer">
+          <circle class="cls-7" cx="271.5" cy="30.5" r="10"/>
+          <line class="cls-10" x1="271.5" y1="30.5" x2="271.5" y2="23.5"/>
+          <line class="cls-10" x1="271.5" y1="30.5" x2="276.5" y2="30.5"/>
+        </g>
+        <g id="stop-bath-tank">
+          <g id="tray-body-2" data-name="tray-body">
+            <rect class="cls-7" x="234.5" y="98.5" width="74" height="45"/>
+            <rect class="cls-15" x="235.5" y="113.5" width="72" height="29"/>
+          </g>
+          <g id="film-strip-2" data-name="film-strip">
+            <rect class="cls-12" x="264.5" y="70.5" width="14" height="62"/>
+            <rect class="cls-6" x="266" y="76.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="274.5" y="76.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="266" y="88.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="274.5" y="88.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="266" y="100.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="274.5" y="100.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="266" y="112.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="274.5" y="112.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="266" y="124.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="274.5" y="124.5" width="2.5" height="4"/>
+          </g>
+        </g>
+      </g>
+      <g id="stage-4-fixer">
+        <g id="timer-3" data-name="timer">
+          <circle class="cls-7" cx="385.5" cy="30.5" r="10"/>
+          <line class="cls-10" x1="385.5" y1="30.5" x2="385.5" y2="23.5"/>
+          <line class="cls-10" x1="385.5" y1="30.5" x2="390.5" y2="30.5"/>
+        </g>
+        <g id="fixer-tank">
+          <g id="tray-body-3" data-name="tray-body">
+            <rect class="cls-7" x="348.5" y="98.5" width="74" height="45"/>
+            <rect class="cls-13" x="349.5" y="113.5" width="72" height="29"/>
+          </g>
+          <g id="film-strip-3" data-name="film-strip">
+            <rect class="cls-12" x="378.5" y="70.5" width="14" height="62"/>
+            <rect class="cls-6" x="380" y="76.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="388.5" y="76.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="380" y="88.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="388.5" y="88.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="380" y="100.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="388.5" y="100.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="380" y="112.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="388.5" y="112.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="380" y="124.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="388.5" y="124.5" width="2.5" height="4"/>
+          </g>
+        </g>
+      </g>
+      <g id="stage-5-wash">
+        <g id="timer-4" data-name="timer">
+          <circle class="cls-7" cx="499.5" cy="30.5" r="10"/>
+          <line class="cls-10" x1="499.5" y1="30.5" x2="499.5" y2="23.5"/>
+          <line class="cls-10" x1="499.5" y1="30.5" x2="504.5" y2="30.5"/>
+        </g>
+        <g id="wash-tank">
+          <g id="tray-body-4" data-name="tray-body">
+            <rect class="cls-7" x="462.5" y="98.5" width="74" height="45"/>
+            <rect class="cls-15" x="463.5" y="113.5" width="72" height="29"/>
+          </g>
+          <g id="water-drops">
+            <polygon class="cls-2" points="472.5 68.5 469.5 76.5 474.5 76.5 472.5 68.5"/>
+            <circle class="cls-2" cx="472.5" cy="76.5" r="2.5"/>
+            <polygon class="cls-2" points="520.5 68.5 517.5 76.5 522.5 76.5 520.5 68.5"/>
+            <circle class="cls-2" cx="520.5" cy="76.5" r="2.5"/>
+          </g>
+          <g id="film-strip-4" data-name="film-strip">
+            <rect class="cls-12" x="492.5" y="78.5" width="14" height="54"/>
+            <rect class="cls-6" x="494" y="84.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="502.5" y="84.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="494" y="96.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="502.5" y="96.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="494" y="108.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="502.5" y="108.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="494" y="120.5" width="2.5" height="4"/>
+            <rect class="cls-6" x="502.5" y="120.5" width="2.5" height="4"/>
+          </g>
+        </g>
+      </g>
+      <g id="stage-6-dry">
+        <g id="timer-5" data-name="timer">
+          <circle class="cls-7" cx="613.5" cy="30.5" r="10"/>
+          <line class="cls-10" x1="613.5" y1="30.5" x2="613.5" y2="23.5"/>
+          <line class="cls-10" x1="613.5" y1="30.5" x2="618.5" y2="30.5"/>
+        </g>
+        <line id="drying-line" class="cls-8" x1="578.5" y1="58.5" x2="648.5" y2="58.5"/>
+        <rect id="film-clip" class="cls-3" x="608.5" y="54.5" width="10" height="8"/>
+        <g id="film-strip-5" data-name="film-strip">
+          <rect class="cls-12" x="606.5" y="62.5" width="14" height="81"/>
+          <rect class="cls-6" x="608" y="68.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="616.5" y="68.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="608" y="80.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="616.5" y="80.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="608" y="92.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="616.5" y="92.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="608" y="104.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="616.5" y="104.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="608" y="116.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="616.5" y="116.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="608" y="128.5" width="2.5" height="4"/>
+          <rect class="cls-6" x="616.5" y="128.5" width="2.5" height="4"/>
+        </g>
+      </g>
+      <g id="process-arrows">
+        <g id="process-arrow-1">
+          <line class="cls-9" x1="86.5" y1="123.5" x2="110.5" y2="123.5"/>
+          <polygon id="arrowhead" class="cls-12" points="116.5 123.5 109.5 120.5 109.5 126.5 116.5 123.5"/>
+        </g>
+        <g id="process-arrow-2">
+          <line class="cls-9" x1="200.5" y1="123.5" x2="224.5" y2="123.5"/>
+          <polygon id="arrowhead-2" data-name="arrowhead" class="cls-12" points="230.5 123.5 223.5 120.5 223.5 126.5 230.5 123.5"/>
+        </g>
+        <g id="process-arrow-3">
+          <line class="cls-9" x1="314.5" y1="123.5" x2="338.5" y2="123.5"/>
+          <polygon id="arrowhead-3" data-name="arrowhead" class="cls-12" points="344.5 123.5 337.5 120.5 337.5 126.5 344.5 123.5"/>
+        </g>
+        <g id="process-arrow-4">
+          <line class="cls-9" x1="428.5" y1="123.5" x2="452.5" y2="123.5"/>
+          <polygon id="arrowhead-4" data-name="arrowhead" class="cls-12" points="458.5 123.5 451.5 120.5 451.5 126.5 458.5 123.5"/>
+        </g>
+        <g id="process-arrow-5">
+          <line class="cls-9" x1="542.5" y1="123.5" x2="566.5" y2="123.5"/>
+          <polygon id="arrowhead-5" data-name="arrowhead" class="cls-12" points="572.5 123.5 565.5 120.5 565.5 126.5 572.5 123.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

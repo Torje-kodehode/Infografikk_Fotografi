@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="darkroom-gradation-bars" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224.5 80.5">
+  <g id="darkroom-gradation-bars-2" data-name="darkroom-gradation-bars">
+    <g id="gradation-bar-1">
+      <rect x="20.25" y="20.25" width="28" height="40" style="fill: #a8a08e; stroke: #231f1c; stroke-width: .5px;"/>
+      <rect x="48.25" y="20.25" width="28" height="40" style="fill: #7a7261; stroke: #231f1c; stroke-width: .5px;"/>
+    </g>
+    <g id="gradation-bar-2">
+      <rect x="84.25" y="20.25" width="28" height="40" style="fill: #c9bfa9; stroke: #231f1c; stroke-width: .5px;"/>
+      <rect x="112.25" y="20.25" width="28" height="40" style="fill: #4a443a; stroke: #231f1c; stroke-width: .5px;"/>
+    </g>
+    <g id="gradation-bar-3">
+      <rect x="148.25" y="20.25" width="28" height="40" style="fill: #ede4d0; stroke: #231f1c; stroke-width: .5px;"/>
+      <rect x="176.25" y="20.25" width="28" height="40" style="fill: #231f1c; stroke: #231f1c; stroke-width: .5px;"/>
+    </g>
+  </g>
+</svg>
