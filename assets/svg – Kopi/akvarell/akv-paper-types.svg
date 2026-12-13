@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_05-akvarell" data-name="05-akvarell" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 509 234.88">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke-dasharray: 2 2;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5, .cls-6 {
+        fill: none;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-5, .cls-6 {
+        stroke: #5a5348;
+      }
+
+      .cls-1, .cls-3 {
+        stroke-width: .5px;
+      }
+
+      .cls-2 {
+        stroke-width: .3px;
+      }
+
+      .cls-4, .cls-7 {
+        stroke: #231f1c;
+      }
+
+      .cls-5 {
+        stroke-width: .8px;
+      }
+
+      .cls-7 {
+        fill: #f7f1e3;
+      }
+
+      .cls-6 {
+        stroke-dasharray: 3 2;
+        stroke-width: .75px;
+      }
+    </style>
+  </defs>
+  <g id="akv-paper-types">
+    <g id="akv-paper-types-2" data-name="akv-paper-types">
+      <g id="akv-paper-types-3" data-name="akv-paper-types">
+        <g id="akv-paper-hot-press">
+          <rect id="paper-sheet" class="cls-7" x="20.5" y="20.5" width="140" height="140"/>
+          <g id="surface-grain">
+            <line id="grain-1" class="cls-2" x1="102.54" y1="141.11" x2="112.85" y2="142.01"/>
+            <line id="grain-2" class="cls-2" x1="131.89" y1="142.4" x2="141.17" y2="142.4"/>
+            <line id="grain-3" class="cls-2" x1="99.86" y1="146.96" x2="104.31" y2="146.01"/>
+            <line id="grain-4" class="cls-2" x1="65.4" y1="103.73" x2="74.6" y2="102.96"/>
+            <line id="grain-5" class="cls-2" x1="96.23" y1="100.78" x2="105.95" y2="101.59"/>
+            <line id="grain-6" class="cls-2" x1="121.16" y1="64.14" x2="126" y2="64.63"/>
+            <line id="grain-7" class="cls-2" x1="131.96" y1="101.34" x2="143.22" y2="100.37"/>
+            <line id="grain-8" class="cls-2" x1="112.64" y1="106.05" x2="123.37" y2="105.72"/>
+            <line id="grain-9" class="cls-2" x1="118.82" y1="59.88" x2="122.93" y2="60.67"/>
+            <line id="grain-10" class="cls-2" x1="105.22" y1="127.84" x2="110.1" y2="126.95"/>
+            <line id="grain-11" class="cls-2" x1="33.8" y1="63.41" x2="42.85" y2="62.56"/>
+            <line id="grain-12" class="cls-2" x1="80.65" y1="139.71" x2="86.69" y2="138.81"/>
+            <line id="grain-13" class="cls-2" x1="44.2" y1="122.97" x2="55.61" y2="123.62"/>
+            <line id="grain-14" class="cls-2" x1="82.72" y1="64.41" x2="92.83" y2="63.71"/>
+          </g>
+          <g id="height-profile">
+            <line id="profile-baseline" class="cls-1" x1="20.5" y1="182.5" x2="160.5" y2="182.5"/>
+            <polyline id="profile-line" class="cls-4" points="20.5 182.92 24.5 183.06 28.5 182.35 32.5 182.79 36.5 182.38 40.5 182.83 44.5 182.72 48.5 182.42 52.5 182.01 56.5 182.99 60.5 182.92 64.5 182.23 68.5 182.16 72.5 182.85 76.5 182.39 80.5 182.66 84.5 182.07 88.5 183.03 92.5 182.06 96.5 182.03 100.5 182.78 104.5 182.27 108.5 182.93 112.5 182.48 116.5 182.25 120.5 182.08 124.5 182.77 128.5 182.35 132.5 182.29 136.5 182.69 140.5 181.92 144.5 182.94 148.5 182.99 152.5 182.65 156.5 182.05 160.5 182.85"/>
+          </g>
+          <rect id="label-slot" class="cls-6" x="50.5" y="200.5" width="80" height="14"/>
+        </g>
+        <g id="akv-paper-cold-press">
+          <rect id="paper-sheet-2" data-name="paper-sheet" class="cls-7" x="184.5" y="20.5" width="140" height="140"/>
+          <g id="surface-grain-2" data-name="surface-grain">
+            <circle id="grain-1-2" data-name="grain-1" class="cls-3" cx="218.47" cy="64.24" r="1.2"/>
+            <circle id="grain-2-2" data-name="grain-2" class="cls-3" cx="302.19" cy="119.22" r="1.06"/>
+            <circle id="grain-3-2" data-name="grain-3" class="cls-3" cx="242.87" cy="109.38" r="1.27"/>
+            <circle id="grain-4-2" data-name="grain-4" class="cls-3" cx="229.55" cy="98.86" r="1.21"/>
+            <circle id="grain-5-2" data-name="grain-5" class="cls-3" cx="285.46" cy="93.68" r=".81"/>
+            <circle id="grain-6-2" data-name="grain-6" class="cls-3" cx="282.62" cy="91.76" r="1.28"/>
+            <circle id="grain-7-2" data-name="grain-7" class="cls-3" cx="239.89" cy="145.64" r=".85"/>
+            <circle id="grain-8-2" data-name="grain-8" class="cls-3" cx="302.12" cy="32.31" r="1.28"/>
+            <circle id="grain-9-2" data-name="grain-9" class="cls-3" cx="248.04" cy="37.92" r=".96"/>
+            <circle id="grain-10-2" data-name="grain-10" class="cls-3" cx="207.66" cy="67.44" r=".76"/>
+            <circle id="grain-11-2" data-name="grain-11" class="cls-3" cx="205.63" cy="46.98" r="1.12"/>
+            <circle id="grain-12-2" data-name="grain-12" class="cls-3" cx="200.33" cy="64.82" r=".94"/>
+            <circle id="grain-13-2" data-name="grain-13" class="cls-3" cx="289.88" cy="31.29" r=".92"/>
+            <circle id="grain-14-2" data-name="grain-14" class="cls-3" cx="232.97" cy="107.21" r=".81"/>
+            <circle id="grain-15" class="cls-3" cx="279.7" cy="96.31" r="1.02"/>
+            <circle id="grain-16" class="cls-3" cx="263.17" cy="30.77" r=".88"/>
+            <circle id="grain-17" class="cls-3" cx="256.16" cy="90.15" r="1.19"/>
+            <circle id="grain-18" class="cls-3" cx="225.28" cy="143.67" r=".8"/>
+            <circle id="grain-19" class="cls-3" cx="228.12" cy="121.79" r=".87"/>
+            <circle id="grain-20" class="cls-3" cx="266.52" cy="109.77" r=".9"/>
+            <circle id="grain-21" class="cls-3" cx="209.26" cy="138.64" r="1.17"/>
+            <circle id="grain-22" class="cls-3" cx="252.31" cy="124.54" r=".96"/>
+            <circle id="grain-23" class="cls-3" cx="203.23" cy="126.63" r=".8"/>
+            <circle id="grain-24" class="cls-3" cx="283.76" cy="32.53" r=".86"/>
+            <circle id="grain-25" class="cls-3" cx="238.97" cy="129.76" r=".72"/>
+            <circle id="grain-26" class="cls-3" cx="288.69" cy="141.81" r="1.05"/>
+            <circle id="grain-27" class="cls-3" cx="242.56" cy="131.21" r="1.18"/>
+            <circle id="grain-28" class="cls-3" cx="314.25" cy="66.74" r=".92"/>
+            <circle id="grain-29" class="cls-3" cx="220.84" cy="40.66" r="1.06"/>
+            <circle id="grain-30" class="cls-3" cx="266.65" cy="100.33" r="1.22"/>
+            <circle id="grain-31" class="cls-3" cx="250.17" cy="56.22" r=".85"/>
+            <circle id="grain-32" class="cls-3" cx="258.42" cy="66.86" r=".84"/>
+            <path id="grain-33" class="cls-3" d="M276.48,59.92c.5,0,.91.41.91.91s-.41.91-.91.91-.91-.41-.91-.91S275.98,59.92,276.48,59.92Z"/>
+            <circle id="grain-34" class="cls-3" cx="220.28" cy="99.65" r=".95"/>
+            <circle id="grain-35" class="cls-3" cx="224.36" cy="55.52" r="1.05"/>
+            <circle id="grain-36" class="cls-3" cx="198.27" cy="131.39" r="1.2"/>
+            <circle id="grain-37" class="cls-3" cx="229.66" cy="31.86" r="1.17"/>
+            <circle id="grain-38" class="cls-3" cx="211.94" cy="122.78" r=".72"/>
+            <circle id="grain-39" class="cls-3" cx="195.48" cy="87.56" r="1.14"/>
+            <circle id="grain-40" class="cls-3" cx="282.03" cy="111.55" r=".74"/>
+            <circle id="grain-41" class="cls-3" cx="251.72" cy="137.64" r="1.11"/>
+            <circle id="grain-42" class="cls-3" cx="269.83" cy="85.64" r=".97"/>
+            <circle id="grain-43" class="cls-3" cx="237.54" cy="94.03" r="1.28"/>
+            <circle id="grain-44" class="cls-3" cx="291.71" cy="74.97" r="1.27"/>
+            <circle id="grain-45" class="cls-3" cx="270.31" cy="103.69" r="1.02"/>
+            <circle id="grain-46" class="cls-3" cx="265.17" cy="41" r=".75"/>
+            <circle id="grain-47" class="cls-3" cx="257.39" cy="54.55" r="1.18"/>
+            <circle id="grain-48" class="cls-3" cx="232.23" cy="48.29" r="1.12"/>
+            <circle id="grain-49" class="cls-3" cx="215" cy="104.41" r=".84"/>
+            <circle id="grain-50" class="cls-3" cx="198.07" cy="30.57" r=".8"/>
+            <circle id="grain-51" class="cls-3" cx="285.25" cy="86.13" r=".95"/>
+            <circle id="grain-52" class="cls-3" cx="221.01" cy="62.27" r="1.11"/>
+            <circle id="grain-53" class="cls-3" cx="233.63" cy="36.89" r=".85"/>
+            <circle id="grain-54" class="cls-3" cx="220.47" cy="99.14" r="1.22"/>
+            <circle id="grain-55" class="cls-3" cx="250.31" cy="96.12" r="1.15"/>
+            <circle id="grain-56" class="cls-3" cx="296.69" cy="143.24" r="1.04"/>
+            <circle id="grain-57" class="cls-3" cx="313.12" cy="120.21" r="1.04"/>
+            <circle id="grain-58" class="cls-3" cx="265.29" cy="84.29" r="1.24"/>
+            <circle id="grain-59" class="cls-3" cx="205.18" cy="117.43" r=".76"/>
+            <circle id="grain-60" class="cls-3" cx="225.7" cy="74.64" r="1.1"/>
+            <circle id="grain-61" class="cls-3" cx="238.44" cy="78.81" r="1.13"/>
+            <circle id="grain-62" class="cls-3" cx="290.2" cy="55.67" r="1.2"/>
+            <circle id="grain-63" class="cls-3" cx="222.87" cy="114.81" r=".88"/>
+            <circle id="grain-64" class="cls-3" cx="285.5" cy="132.41" r="1.22"/>
+            <circle id="grain-65" class="cls-3" cx="283.59" cy="108.78" r=".74"/>
+            <circle id="grain-66" class="cls-3" cx="284.94" cy="57.43" r="1.09"/>
+            <circle id="grain-67" class="cls-3" cx="210.12" cy="30.83" r="1.16"/>
+            <circle id="grain-68" class="cls-3" cx="223.25" cy="97.91" r="1.26"/>
+            <circle id="grain-69" class="cls-3" cx="208.24" cy="45.78" r="1.17"/>
+            <circle id="grain-70" class="cls-3" cx="211.01" cy="147.6" r="1.26"/>
+          </g>
+          <g id="height-profile-2" data-name="height-profile">
+            <line id="profile-baseline-2" data-name="profile-baseline" class="cls-1" x1="184.5" y1="182.5" x2="324.5" y2="182.5"/>
+            <polyline id="profile-line-2" data-name="profile-line" class="cls-4" points="184.5 184.82 188.5 180.99 192.5 179.67 196.5 182.2 200.5 179.58 204.5 184.33 208.5 185.47 212.5 180.64 216.5 183.87 220.5 180.89 224.5 183.38 228.5 185.01 232.5 183.44 236.5 184.1 240.5 180.04 244.5 184.72 248.5 183.74 252.5 182.77 256.5 180.42 260.5 182.5 264.5 181.67 268.5 182.53 272.5 180.96 276.5 181.03 280.5 180.53 284.5 181.9 288.5 182.48 292.5 181.66 296.5 179.71 300.5 183.05 304.5 183.05 308.5 179.81 312.5 181.68 316.5 184.65 320.5 179.67 324.5 181.09"/>
+          </g>
+          <rect id="label-slot-2" data-name="label-slot" class="cls-6" x="214.5" y="200.5" width="80" height="14"/>
+        </g>
+        <g id="akv-paper-rough">
+          <rect id="paper-sheet-3" data-name="paper-sheet" class="cls-7" x="348.5" y="20.5" width="140" height="140"/>
+          <g id="surface-grain-3" data-name="surface-grain">
+            <path id="grain-1-3" data-name="grain-1" class="cls-5" d="M439.4,137.92l3.05-1.13,1.84,2.11-3.53,1.09L439.4,137.92Z"/>
+            <path id="grain-2-3" data-name="grain-2" class="cls-5" d="M443.8,136.39l4.27.76-2,2.45-3.52.99L443.8,136.39Z"/>
+            <path id="grain-3-3" data-name="grain-3" class="cls-5" d="M414.82,74.97l4.3,1.83-1.33,3.37-2.43,1.21L414.82,74.97Z"/>
+            <path id="grain-4-3" data-name="grain-4" class="cls-5" d="M382.4,83.14l2.25.15-.14,5.19-2.74.84L382.4,83.14Z"/>
+            <path id="grain-5-3" data-name="grain-5" class="cls-5" d="M409.1,74.58l5.38-.75-1,2.31-4.55,1.18L409.1,74.58Z"/>
+            <path id="grain-6-3" data-name="grain-6" class="cls-5" d="M447.94,40.69l3.85.99.65,5.45-2.26-1.3L447.94,40.69Z"/>
+            <path id="grain-7-3" data-name="grain-7" class="cls-5" d="M466.19,106.23l3.07,1.9-.34,3.43-3.34-1.36L466.19,106.23Z"/>
+            <path id="grain-8-3" data-name="grain-8" class="cls-5" d="M387.2,122.79l5.43,1.03,1.81,4.33-3.24,1.18L387.2,122.79Z"/>
+            <path id="grain-9-3" data-name="grain-9" class="cls-5" d="M410.2,144.43l5.69-.64-1.98,4.29-3.45-.69L410.2,144.43Z"/>
+            <path id="grain-10-3" data-name="grain-10" class="cls-5" d="M364.11,105.21l3.68-1.38v3.71s-3.62.27-3.62.27L364.11,105.21Z"/>
+            <path id="grain-11-3" data-name="grain-11" class="cls-5" d="M447.38,42.73l2.67-.37,1.46,3.01-3.91-1.4L447.38,42.73Z"/>
+            <path id="grain-12-3" data-name="grain-12" class="cls-5" d="M441.76,83.76l5.13.22.71,5.81-2.3-.07L441.76,83.76Z"/>
+            <path id="grain-13-3" data-name="grain-13" class="cls-5" d="M424.16,79.71l2.04.54.91,5.74-2.2-.79L424.16,79.71Z"/>
+            <path id="grain-14-3" data-name="grain-14" class="cls-5" d="M400.41,124.28l3.66-.07-.33,4.62-3.12.76L400.41,124.28Z"/>
+            <path id="grain-15-2" data-name="grain-15" class="cls-5" d="M429.12,48.96l3.88,1.3.29,2.22-4.4-1.22L429.12,48.96Z"/>
+            <path id="grain-16-2" data-name="grain-16" class="cls-5" d="M451.46,136.64l5.97-1.04.37,5.46-4.15-.41L451.46,136.64Z"/>
+            <path id="grain-17-2" data-name="grain-17" class="cls-5" d="M386.99,141.13l5.9,1.99-1.94,5.21-2.3,1.49L386.99,141.13Z"/>
+            <path id="grain-18-2" data-name="grain-18" class="cls-5" d="M383.46,84.75l5.11,1.12-.38,4.44-4.73,1.14v-6.7Z"/>
+            <path id="grain-19-2" data-name="grain-19" class="cls-5" d="M436.65,33.89l4.85-.95.7,2.04-4.56-.28L436.65,33.89Z"/>
+            <path id="grain-20-2" data-name="grain-20" class="cls-5" d="M388.14,84.54l5.94.35.95,3.98-3.58-.41L388.14,84.54Z"/>
+            <path id="grain-21-2" data-name="grain-21" class="cls-5" d="M413.16,109.92l2.09.8.22,2.1-4.78.66L413.16,109.92Z"/>
+            <path id="grain-22-2" data-name="grain-22" class="cls-5" d="M430.38,53.98l2.69.22.21,4.31-3-.72L430.38,53.98Z"/>
+            <path id="grain-23-2" data-name="grain-23" class="cls-5" d="M449.72,98.98l5.08-1.09-.35,4.33-3.69-1.09L449.72,98.98Z"/>
+            <path id="grain-24-2" data-name="grain-24" class="cls-5" d="M402.19,35.06l4.39,1.4-1.01,2.95-3.9-.74L402.19,35.06Z"/>
+            <path id="grain-25-2" data-name="grain-25" class="cls-5" d="M459.67,71.81l4.83-.08-1.46,4.73-4.22.15L459.67,71.81Z"/>
+            <path id="grain-26-2" data-name="grain-26" class="cls-5" d="M388.76,67.81l4.45,1.18-1.83,2.24-4-1.04L388.76,67.81Z"/>
+            <path id="grain-27-2" data-name="grain-27" class="cls-5" d="M402.55,90.21l5.47.76-1.53,3.83-3.63-.28L402.55,90.21Z"/>
+            <path id="grain-28-2" data-name="grain-28" class="cls-5" d="M374.45,64.28l2.07.97-.59,4.82-4.93.82L374.45,64.28Z"/>
+            <circle id="grain-pit-1" class="cls-5" cx="441.55" cy="82.47" r="2.89"/>
+            <circle id="grain-pit-2" class="cls-5" cx="424.71" cy="106.4" r="1.59"/>
+            <circle id="grain-pit-3" class="cls-5" cx="426.16" cy="102.35" r="1.99"/>
+            <circle id="grain-pit-4" class="cls-5" cx="463.58" cy="85.19" r="2.93"/>
+            <circle id="grain-pit-5" class="cls-5" cx="376.94" cy="124.35" r="2.67"/>
+            <circle id="grain-pit-6" class="cls-5" cx="453.2" cy="81.28" r="1.68"/>
+            <circle id="grain-pit-7" class="cls-5" cx="427.31" cy="42.44" r="1.82"/>
+            <circle id="grain-pit-8" class="cls-5" cx="422.81" cy="60.04" r="1.98"/>
+            <circle id="grain-pit-9" class="cls-5" cx="362.57" cy="107.98" r="2.66"/>
+            <circle id="grain-pit-10" class="cls-5" cx="412.68" cy="75.28" r="2.59"/>
+            <circle id="grain-pit-11" class="cls-5" cx="400.7" cy="106.73" r="2.54"/>
+            <circle id="grain-pit-12" class="cls-5" cx="375.35" cy="139.67" r="2.38"/>
+            <circle id="grain-pit-13" class="cls-5" cx="360.52" cy="112.14" r="1.92"/>
+            <circle id="grain-pit-14" class="cls-5" cx="472.12" cy="110.24" r="2.45"/>
+            <circle id="grain-pit-15" class="cls-5" cx="406.65" cy="143.04" r="1.88"/>
+            <circle id="grain-pit-16" class="cls-5" cx="440.5" cy="76.96" r="2.04"/>
+            <circle id="grain-pit-17" class="cls-5" cx="423.3" cy="87.26" r="2.7"/>
+            <circle id="grain-pit-18" class="cls-5" cx="402.11" cy="56.29" r="2.91"/>
+            <circle id="grain-pit-19" class="cls-5" cx="474.67" cy="141.97" r="1.84"/>
+            <circle id="grain-pit-20" class="cls-5" cx="385.56" cy="118.45" r="2.44"/>
+            <circle id="grain-pit-21" class="cls-5" cx="445.93" cy="73.7" r="2.08"/>
+            <circle id="grain-pit-22" class="cls-5" cx="421.39" cy="64.92" r="2.09"/>
+            <circle id="grain-pit-23" class="cls-5" cx="388.32" cy="118.96" r="2.03"/>
+            <circle id="grain-pit-24" class="cls-5" cx="390.23" cy="103.16" r="2.46"/>
+            <circle id="grain-pit-25" class="cls-5" cx="441.98" cy="37.31" r="2.24"/>
+          </g>
+          <g id="height-profile-3" data-name="height-profile">
+            <line id="profile-baseline-3" data-name="profile-baseline" class="cls-1" x1="348.5" y1="182.5" x2="488.5" y2="182.5"/>
+            <polyline id="profile-line-3" data-name="profile-line" class="cls-4" points="348.5 177.57 353.5 186.76 358.5 188.44 363.5 176.06 368.5 176.08 373.5 188.38 378.5 180.43 383.5 186.63 388.5 187.59 393.5 185.84 398.5 175.55 403.5 187.42 408.5 179.35 413.5 181.27 418.5 187.52 423.5 177.11 428.5 181.07 433.5 188.5 438.5 187.65 443.5 183.47 448.5 176.74 453.5 181.98 458.5 187.21 463.5 187.63 468.5 184.09 473.5 186.75 478.5 186.2 483.5 176.96 488.5 185.32"/>
+          </g>
+          <rect id="label-slot-3" data-name="label-slot" class="cls-6" x="378.5" y="200.5" width="80" height="14"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

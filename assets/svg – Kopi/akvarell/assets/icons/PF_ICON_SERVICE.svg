@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_07_SYMBOLS" data-name="07_SYMBOLS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #16171a;
+        stroke-width: 16px;
+      }
+    </style>
+  </defs>
+  <g id="PF_ICON_SERVICE">
+    <g>
+      <path id="PF_ICON_SERVICE_BORE" class="cls-1" d="M360,250l-55,95h-110l-55-95,55-95h110L360,250Z"/>
+      <circle id="PF_ICON_SERVICE_NUT" class="cls-1" cx="250" cy="250" r="38"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,264 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_04-autoskissen" data-name="04-autoskissen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 821 221">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        fill: none;
+      }
+
+      .cls-2, .cls-4 {
+        stroke-width: 1.2px;
+      }
+
+      .cls-2, .cls-12, .cls-9 {
+        stroke: #e0a030;
+      }
+
+      .cls-13 {
+        fill: #2f5f86;
+      }
+
+      .cls-14, .cls-12, .cls-15, .cls-16 {
+        fill: #f7f1e3;
+      }
+
+      .cls-14, .cls-17, .cls-15, .cls-18, .cls-8, .cls-19, .cls-10 {
+        stroke: #5a5348;
+      }
+
+      .cls-14, .cls-18 {
+        stroke-width: .5px;
+      }
+
+      .cls-3, .cls-7 {
+        stroke: #2f5f86;
+      }
+
+      .cls-4, .cls-5, .cls-6, .cls-16 {
+        stroke: #231f1c;
+      }
+
+      .cls-12 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-5, .cls-10 {
+        stroke-width: .75px;
+      }
+
+      .cls-20, .cls-17 {
+        fill: #231f1c;
+      }
+
+      .cls-17, .cls-15, .cls-19 {
+        stroke-width: .4px;
+      }
+
+      .cls-7 {
+        stroke-width: .6px;
+      }
+
+      .cls-18, .cls-19 {
+        fill: #5a5348;
+      }
+
+      .cls-21 {
+        fill: #b03a2e;
+      }
+
+      .cls-10 {
+        stroke-dasharray: 3 2;
+      }
+
+      .cls-11 {
+        stroke: #b03a2e;
+      }
+    </style>
+  </defs>
+  <g id="auto-pipeline">
+    <g id="auto-pipeline-2" data-name="auto-pipeline">
+      <g id="auto-pipeline-3" data-name="auto-pipeline">
+        <g id="input-nodes">
+          <g id="node-fargebildet">
+            <rect id="node-box" class="cls-16" x="20.5" y="20.5" width="100" height="36"/>
+            <g id="glyph-color-image">
+              <rect class="cls-1" x="28.5" y="26.5" width="11" height="11"/>
+              <rect class="cls-21" x="40.5" y="26.5" width="11" height="11"/>
+              <rect class="cls-13" x="28.5" y="38.5" width="11" height="11"/>
+              <rect class="cls-20" x="40.5" y="38.5" width="11" height="11"/>
+            </g>
+            <rect id="label-slot" class="cls-10" x="60.5" y="30.5" width="54" height="16"/>
+          </g>
+          <g id="node-dybden">
+            <rect id="node-box-2" data-name="node-box" class="cls-16" x="20.5" y="68.5" width="100" height="36"/>
+            <g id="glyph-depth-bars">
+              <rect class="cls-13" x="28.5" y="92.5" width="5" height="6"/>
+              <rect class="cls-13" x="35" y="86.5" width="5" height="12"/>
+              <rect class="cls-13" x="41.5" y="80.5" width="5" height="18"/>
+              <rect class="cls-13" x="48" y="74.5" width="5" height="24"/>
+            </g>
+            <rect id="label-slot-2" data-name="label-slot" class="cls-10" x="60.5" y="78.5" width="54" height="16"/>
+          </g>
+          <g id="node-normalene">
+            <rect id="node-box-3" data-name="node-box" class="cls-16" x="20.5" y="116.5" width="100" height="36"/>
+            <g id="glyph-normal-vectors">
+              <line class="cls-11" x1="34.5" y1="128.5" x2="38" y2="122.44"/>
+              <circle class="cls-21" cx="34.5" cy="128.5" r="1.5"/>
+              <line class="cls-11" x1="46.5" y1="128.5" x2="53.08" y2="126.11"/>
+              <circle class="cls-21" cx="46.5" cy="128.5" r="1.5"/>
+              <line class="cls-11" x1="34.5" y1="140.5" x2="41.08" y2="142.89"/>
+              <circle class="cls-21" cx="34.5" cy="140.5" r="1.5"/>
+              <line class="cls-11" x1="46.5" y1="140.5" x2="50" y2="146.56"/>
+              <circle class="cls-21" cx="46.5" cy="140.5" r="1.5"/>
+            </g>
+            <rect id="label-slot-3" data-name="label-slot" class="cls-10" x="60.5" y="126.5" width="54" height="16"/>
+          </g>
+          <g id="node-utsnitt-og-fokus">
+            <rect id="node-box-4" data-name="node-box" class="cls-16" x="20.5" y="164.5" width="100" height="36"/>
+            <g id="glyph-crop-focus">
+              <path id="focus-corners" class="cls-6" d="M28.5,176.5v-6h6M46.5,170.5h6v6M52.5,188.5v6h-6M34.5,194.5h-6v-6"/>
+              <circle class="cls-2" cx="40.5" cy="182.5" r="3"/>
+            </g>
+            <rect id="label-slot-4" data-name="label-slot" class="cls-10" x="60.5" y="174.5" width="54" height="16"/>
+          </g>
+        </g>
+        <g id="input-merge">
+          <line class="cls-8" x1="120.5" y1="38.5" x2="146.5" y2="38.5"/>
+          <line class="cls-8" x1="120.5" y1="86.5" x2="146.5" y2="86.5"/>
+          <line class="cls-8" x1="120.5" y1="134.5" x2="146.5" y2="134.5"/>
+          <line class="cls-8" x1="120.5" y1="182.5" x2="146.5" y2="182.5"/>
+          <line id="merge-bus" class="cls-8" x1="146.5" y1="38.5" x2="146.5" y2="182.5"/>
+          <circle class="cls-20" cx="146.5" cy="110.5" r="2.5"/>
+        </g>
+        <g id="process-arrow-1">
+          <line id="arrow-line" class="cls-6" x1="146.5" y1="110.5" x2="175.5" y2="110.5"/>
+          <polygon id="arrowhead" class="cls-20" points="180.5 110.5 174.5 107.5 174.5 113.5 180.5 110.5"/>
+        </g>
+        <g id="node-skisse-py">
+          <rect id="node-box-5" data-name="node-box" class="cls-12" x="180.5" y="76.5" width="100" height="68"/>
+          <g id="glyph-pixels-to-vector">
+            <rect class="cls-18" x="190.5" y="88.5" width="6" height="6"/>
+            <rect class="cls-14" x="197.5" y="88.5" width="6" height="6"/>
+            <rect class="cls-18" x="204.5" y="88.5" width="6" height="6"/>
+            <rect class="cls-14" x="190.5" y="95.5" width="6" height="6"/>
+            <rect class="cls-18" x="197.5" y="95.5" width="6" height="6"/>
+            <rect class="cls-14" x="204.5" y="95.5" width="6" height="6"/>
+            <rect class="cls-18" x="190.5" y="102.5" width="6" height="6"/>
+            <rect class="cls-14" x="197.5" y="102.5" width="6" height="6"/>
+            <rect class="cls-18" x="204.5" y="102.5" width="6" height="6"/>
+            <g id="transform-arrow">
+              <line id="arrow-line-2" data-name="arrow-line" class="cls-9" x1="214.5" y1="103.5" x2="225.5" y2="103.5"/>
+              <polygon id="arrowhead-2" data-name="arrowhead" class="cls-1" points="230.5 103.5 224.5 100.5 224.5 106.5 230.5 103.5"/>
+            </g>
+            <path id="vector-curve" class="cls-4" d="M236.5,112.5c6-22,22-22,34-6"/>
+            <rect class="cls-16" x="234.5" y="110.5" width="4" height="4"/>
+            <rect class="cls-16" x="268.5" y="104.5" width="4" height="4"/>
+          </g>
+          <rect id="label-slot-5" data-name="label-slot" class="cls-10" x="188.5" y="124.5" width="84" height="12"/>
+        </g>
+        <g id="node-skisse-svg">
+          <rect id="node-box-6" data-name="node-box" class="cls-16" x="320.5" y="76.5" width="90" height="68"/>
+          <g id="glyph-vector-path">
+            <line class="cls-7" x1="334.5" y1="112.5" x2="350.5" y2="84.5"/>
+            <line class="cls-7" x1="396.5" y1="108.5" x2="374.5" y2="84.5"/>
+            <path id="vector-path" class="cls-4" d="M334.5,112.5c16-28,40-28,62-4"/>
+            <rect class="cls-16" x="332.5" y="110.5" width="4" height="4"/>
+            <rect class="cls-16" x="394.5" y="106.5" width="4" height="4"/>
+            <circle class="cls-13" cx="350.5" cy="84.5" r="1.8"/>
+            <circle class="cls-13" cx="374.5" cy="84.5" r="1.8"/>
+          </g>
+          <rect id="label-slot-6" data-name="label-slot" class="cls-10" x="328.5" y="124.5" width="74" height="12"/>
+        </g>
+        <g id="node-baner-json">
+          <rect id="node-box-7" data-name="node-box" class="cls-16" x="450.5" y="76.5" width="90" height="68"/>
+          <g id="glyph-path-data">
+            <polyline class="cls-3" points="462.5 90.5 484.5 86.5 506.5 94.5 528.5 90.5"/>
+            <circle class="cls-20" cx="462.5" cy="90.5" r="1.5"/>
+            <circle class="cls-20" cx="484.5" cy="86.5" r="1.5"/>
+            <circle class="cls-20" cx="506.5" cy="94.5" r="1.5"/>
+            <circle class="cls-20" cx="528.5" cy="90.5" r="1.5"/>
+            <polyline class="cls-3" points="462.5 100.5 484.5 96.5 506.5 104.5 528.5 100.5"/>
+            <circle class="cls-20" cx="462.5" cy="100.5" r="1.5"/>
+            <circle class="cls-20" cx="484.5" cy="96.5" r="1.5"/>
+            <circle class="cls-20" cx="506.5" cy="104.5" r="1.5"/>
+            <circle class="cls-20" cx="528.5" cy="100.5" r="1.5"/>
+            <polyline class="cls-3" points="462.5 110.5 484.5 106.5 506.5 114.5 528.5 110.5"/>
+            <circle class="cls-20" cx="462.5" cy="110.5" r="1.5"/>
+            <circle class="cls-20" cx="484.5" cy="106.5" r="1.5"/>
+            <circle class="cls-20" cx="506.5" cy="114.5" r="1.5"/>
+            <circle class="cls-20" cx="528.5" cy="110.5" r="1.5"/>
+          </g>
+          <rect id="label-slot-7" data-name="label-slot" class="cls-10" x="458.5" y="124.5" width="74" height="12"/>
+        </g>
+        <g id="node-side-png">
+          <rect id="node-box-8" data-name="node-box" class="cls-16" x="580.5" y="76.5" width="90" height="68"/>
+          <g id="glyph-pixel-grid">
+            <rect class="cls-17" x="604.5" y="86.5" width="7" height="7"/>
+            <rect class="cls-15" x="611.5" y="86.5" width="7" height="7"/>
+            <rect class="cls-19" x="618.5" y="86.5" width="7" height="7"/>
+            <rect class="cls-17" x="625.5" y="86.5" width="7" height="7"/>
+            <rect class="cls-15" x="632.5" y="86.5" width="7" height="7"/>
+            <rect class="cls-19" x="639.5" y="86.5" width="7" height="7"/>
+            <rect class="cls-17" x="604.5" y="93.5" width="7" height="7"/>
+            <rect class="cls-15" x="611.5" y="93.5" width="7" height="7"/>
+            <rect class="cls-19" x="618.5" y="93.5" width="7" height="7"/>
+            <rect class="cls-17" x="625.5" y="93.5" width="7" height="7"/>
+            <rect class="cls-15" x="632.5" y="93.5" width="7" height="7"/>
+            <rect class="cls-19" x="639.5" y="93.5" width="7" height="7"/>
+            <rect class="cls-17" x="604.5" y="100.5" width="7" height="7"/>
+            <rect class="cls-15" x="611.5" y="100.5" width="7" height="7"/>
+            <rect class="cls-19" x="618.5" y="100.5" width="7" height="7"/>
+            <rect class="cls-17" x="625.5" y="100.5" width="7" height="7"/>
+            <rect class="cls-15" x="632.5" y="100.5" width="7" height="7"/>
+            <rect class="cls-19" x="639.5" y="100.5" width="7" height="7"/>
+            <rect class="cls-17" x="604.5" y="107.5" width="7" height="7"/>
+            <rect class="cls-15" x="611.5" y="107.5" width="7" height="7"/>
+            <rect class="cls-19" x="618.5" y="107.5" width="7" height="7"/>
+            <rect class="cls-17" x="625.5" y="107.5" width="7" height="7"/>
+            <rect class="cls-15" x="632.5" y="107.5" width="7" height="7"/>
+            <rect class="cls-19" x="639.5" y="107.5" width="7" height="7"/>
+          </g>
+          <rect id="label-slot-8" data-name="label-slot" class="cls-10" x="588.5" y="124.5" width="74" height="12"/>
+        </g>
+        <g id="node-stadier">
+          <rect id="node-box-9" data-name="node-box" class="cls-16" x="710.5" y="76.5" width="90" height="68"/>
+          <g id="glyph-stage-progression">
+            <rect class="cls-5" x="720.5" y="90.5" width="10" height="10"/>
+            <rect class="cls-20" x="720.5" y="98.83" width="10" height="1.67"/>
+            <rect class="cls-5" x="733.5" y="90.5" width="10" height="10"/>
+            <rect class="cls-20" x="733.5" y="97.17" width="10" height="3.33"/>
+            <rect class="cls-5" x="746.5" y="90.5" width="10" height="10"/>
+            <rect class="cls-20" x="746.5" y="95.5" width="10" height="5"/>
+            <rect class="cls-5" x="759.5" y="90.5" width="10" height="10"/>
+            <rect class="cls-20" x="759.5" y="93.83" width="10" height="6.67"/>
+            <rect class="cls-5" x="772.5" y="90.5" width="10" height="10"/>
+            <rect class="cls-20" x="772.5" y="92.17" width="10" height="8.33"/>
+            <rect class="cls-5" x="785.5" y="90.5" width="10" height="10"/>
+            <rect class="cls-20" x="785.5" y="90.5" width="10" height="10"/>
+          </g>
+          <rect id="label-slot-9" data-name="label-slot" class="cls-10" x="718.5" y="124.5" width="74" height="12"/>
+        </g>
+        <g id="process-arrow-2">
+          <line id="arrow-line-3" data-name="arrow-line" class="cls-6" x1="280.5" y1="110.5" x2="315.5" y2="110.5"/>
+          <polygon id="arrowhead-3" data-name="arrowhead" class="cls-20" points="320.5 110.5 314.5 107.5 314.5 113.5 320.5 110.5"/>
+        </g>
+        <g id="process-arrow-3">
+          <line id="arrow-line-4" data-name="arrow-line" class="cls-6" x1="410.5" y1="110.5" x2="445.5" y2="110.5"/>
+          <polygon id="arrowhead-4" data-name="arrowhead" class="cls-20" points="450.5 110.5 444.5 107.5 444.5 113.5 450.5 110.5"/>
+        </g>
+        <g id="process-arrow-4">
+          <line id="arrow-line-5" data-name="arrow-line" class="cls-6" x1="540.5" y1="110.5" x2="575.5" y2="110.5"/>
+          <polygon id="arrowhead-5" data-name="arrowhead" class="cls-20" points="580.5 110.5 574.5 107.5 574.5 113.5 580.5 110.5"/>
+        </g>
+        <g id="process-arrow-5">
+          <line id="arrow-line-6" data-name="arrow-line" class="cls-6" x1="670.5" y1="110.5" x2="705.5" y2="110.5"/>
+          <polygon id="arrowhead-6" data-name="arrowhead" class="cls-20" points="710.5 110.5 704.5 107.5 704.5 113.5 710.5 110.5"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

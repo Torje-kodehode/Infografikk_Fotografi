@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_03-polar-lyd" data-name="03-polar-lyd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 310 310">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        stroke: #231f1c;
+      }
+
+      .cls-4 {
+        stroke: #b03a2e;
+      }
+
+      .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-4, .cls-2 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-5 {
+        stroke: #5a5348;
+        stroke-width: .75px;
+      }
+
+      .cls-2, .cls-3 {
+        fill: #f7f1e3;
+      }
+    </style>
+  </defs>
+  <g id="polar-ring-sequencer">
+    <g id="polar-ring-sequencer-2" data-name="polar-ring-sequencer">
+      <g id="polar-ring-sequencer-3" data-name="polar-ring-sequencer">
+        <g id="playhead">
+          <line class="cls-4" x1="155" y1="145" x2="155" y2="23"/>
+        </g>
+        <g id="ring-1">
+          <circle id="ring-track" class="cls-5" cx="155" cy="155" r="130"/>
+          <circle id="step-1-pulse" class="cls-1" cx="155" cy="25" r="4.5"/>
+          <circle id="step-2" class="cls-3" cx="204.75" cy="34.9" r="4.5"/>
+          <circle id="step-3" class="cls-3" cx="246.92" cy="63.08" r="4.5"/>
+          <circle id="step-4" class="cls-3" cx="275.1" cy="105.25" r="4.5"/>
+          <circle id="step-5-pulse" class="cls-1" cx="285" cy="155" r="4.5"/>
+          <circle id="step-6" class="cls-3" cx="275.1" cy="204.75" r="4.5"/>
+          <circle id="step-7" class="cls-3" cx="246.92" cy="246.92" r="4.5"/>
+          <circle id="step-8-pulse" class="cls-1" cx="204.75" cy="275.1" r="4.5"/>
+          <circle id="step-9" class="cls-3" cx="155" cy="285" r="4.5"/>
+          <circle id="step-10" class="cls-3" cx="105.25" cy="275.1" r="4.5"/>
+          <circle id="step-11-pulse" class="cls-1" cx="63.08" cy="246.92" r="4.5"/>
+          <circle id="step-12" class="cls-3" cx="34.9" cy="204.75" r="4.5"/>
+          <circle id="step-13" class="cls-3" cx="25" cy="155" r="4.5"/>
+          <circle id="step-14-pulse" class="cls-1" cx="34.9" cy="105.25" r="4.5"/>
+          <circle id="step-15" class="cls-3" cx="63.08" cy="63.08" r="4.5"/>
+          <circle id="step-16" class="cls-3" cx="105.25" cy="34.9" r="4.5"/>
+        </g>
+        <g id="ring-2">
+          <circle id="ring-track-2" data-name="ring-track" class="cls-5" cx="155" cy="155" r="100"/>
+          <circle id="step-1-pulse-2" data-name="step-1-pulse" class="cls-1" cx="155" cy="55" r="4.5"/>
+          <circle id="step-2-2" data-name="step-2" class="cls-3" cx="205" cy="68.4" r="4.5"/>
+          <circle id="step-3-pulse" class="cls-1" cx="241.6" cy="105" r="4.5"/>
+          <circle id="step-4-2" data-name="step-4" class="cls-3" cx="255" cy="155" r="4.5"/>
+          <circle id="step-5-pulse-2" data-name="step-5-pulse" class="cls-1" cx="241.6" cy="205" r="4.5"/>
+          <circle id="step-6-2" data-name="step-6" class="cls-3" cx="205" cy="241.6" r="4.5"/>
+          <circle id="step-7-pulse" class="cls-1" cx="155" cy="255" r="4.5"/>
+          <circle id="step-8-pulse-2" data-name="step-8-pulse" class="cls-1" cx="105" cy="241.6" r="4.5"/>
+          <circle id="step-9-2" data-name="step-9" class="cls-3" cx="68.4" cy="205" r="4.5"/>
+          <circle id="step-10-pulse" class="cls-1" cx="55" cy="155" r="4.5"/>
+          <circle id="step-11" class="cls-3" cx="68.4" cy="105" r="4.5"/>
+          <circle id="step-12-pulse" class="cls-1" cx="105" cy="68.4" r="4.5"/>
+        </g>
+        <g id="ring-3">
+          <circle id="ring-track-3" data-name="ring-track" class="cls-5" cx="155" cy="155" r="70"/>
+          <circle id="step-1-pulse-3" data-name="step-1-pulse" class="cls-1" cx="155" cy="85" r="4.5"/>
+          <circle id="step-2-3" data-name="step-2" class="cls-3" cx="204.5" cy="105.5" r="4.5"/>
+          <circle id="step-3-2" data-name="step-3" class="cls-3" cx="225" cy="155" r="4.5"/>
+          <circle id="step-4-pulse" class="cls-1" cx="204.5" cy="204.5" r="4.5"/>
+          <circle id="step-5" class="cls-3" cx="155" cy="225" r="4.5"/>
+          <circle id="step-6-3" data-name="step-6" class="cls-3" cx="105.5" cy="204.5" r="4.5"/>
+          <circle id="step-7-pulse-2" data-name="step-7-pulse" class="cls-1" cx="85" cy="155" r="4.5"/>
+          <circle id="step-8" class="cls-3" cx="105.5" cy="105.5" r="4.5"/>
+        </g>
+        <g id="ring-4">
+          <circle id="ring-track-4" data-name="ring-track" class="cls-5" cx="155" cy="155" r="40"/>
+          <circle id="step-1-pulse-4" data-name="step-1-pulse" class="cls-1" cx="155" cy="115" r="4.5"/>
+          <circle id="step-2-4" data-name="step-2" class="cls-3" cx="193.04" cy="142.64" r="4.5"/>
+          <circle id="step-3-3" data-name="step-3" class="cls-3" cx="178.51" cy="187.36" r="4.5"/>
+          <circle id="step-4-pulse-2" data-name="step-4-pulse" class="cls-1" cx="131.49" cy="187.36" r="4.5"/>
+          <circle id="step-5-2" data-name="step-5" class="cls-3" cx="116.96" cy="142.64" r="4.5"/>
+        </g>
+        <circle id="hub" class="cls-2" cx="155" cy="155" r="9"/>
+      </g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_07_SYMBOLS" data-name="07_SYMBOLS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #16171a;
+        stroke-width: 16px;
+      }
+    </style>
+  </defs>
+  <g id="PF_ICON_OUTPUT">
+    <g>
+      <path id="PF_ICON_OUTPUT_TRAY" class="cls-1" d="M250,138.5v140"/>
+      <path id="PF_ICON_OUTPUT_HEAD" class="cls-1" d="M170,218.5l80,80,80-80"/>
+      <path id="PF_ICON_OUTPUT_SHAFT" class="cls-1" d="M140,353.5h220"/>
+    </g>
+  </g>
+</svg>

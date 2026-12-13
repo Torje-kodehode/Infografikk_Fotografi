@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_07_SYMBOLS" data-name="07_SYMBOLS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #16171a;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #16171a;
+        stroke-width: 16px;
+      }
+    </style>
+  </defs>
+  <g id="PF_ICON_WARNING">
+    <g>
+      <path id="PF_ICON_WARNING_DOT" class="cls-2" d="M250,144.1l125,220H125L250,144.1Z"/>
+      <rect id="PF_ICON_WARNING_BAR" class="cls-1" x="242" y="214.1" width="16" height="80"/>
+      <rect id="PF_ICON_WARNING_TRIANGLE" class="cls-1" x="242" y="319.1" width="16" height="16"/>
+    </g>
+  </g>
+</svg>

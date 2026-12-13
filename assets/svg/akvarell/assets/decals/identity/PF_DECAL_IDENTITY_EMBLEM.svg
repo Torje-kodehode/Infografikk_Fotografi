@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_01_IDENTITY" data-name="01_IDENTITY" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #16171a;
+      }
+
+      .cls-2 {
+        fill: #e8e0c8;
+      }
+
+      .cls-3 {
+        stroke-width: 3px;
+      }
+
+      .cls-3, .cls-4 {
+        fill: none;
+        stroke: #16171a;
+        stroke-miterlimit: 10;
+      }
+
+      .cls-4 {
+        stroke-width: 14px;
+      }
+    </style>
+  </defs>
+  <g id="PF_DECAL_IDENTITY_EMBLEM">
+    <rect id="PF_PLATE" class="cls-2" y="0" width="900" height="500" rx="10" ry="10"/>
+    <rect id="PF_FRAME" class="cls-3" x="10" y="10" width="880" height="480"/>
+    <circle id="PF_EMBLEM_RING" class="cls-4" cx="450" cy="250" r="130"/>
+    <path id="PF_EMBLEM_DISC" class="cls-1" d="M450,180c-38.66,0-70,31.34-70,70s31.34,70,70,70,70-31.34,70-70S488.66,180,450,180ZM450,266c-8.84,0-16-7.16-16-16s7.16-16,16-16,16,7.16,16,16S458.84,266,450,266Z"/>
+    <line id="PF_EMBLEM_TICK_N" class="cls-4" x1="450" y1="120" x2="450" y2="70"/>
+    <line id="PF_EMBLEM_TICK_E" class="cls-4" x1="580" y1="250" x2="610" y2="250"/>
+    <line id="PF_EMBLEM_TICK_S" class="cls-4" x1="450" y1="380" x2="450" y2="410"/>
+    <line id="PF_EMBLEM_TICK_W" class="cls-4" x1="320" y1="250" x2="290" y2="250"/>
+  </g>
+</svg>

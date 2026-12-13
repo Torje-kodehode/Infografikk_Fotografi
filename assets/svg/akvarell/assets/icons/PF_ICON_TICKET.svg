@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_07_SYMBOLS" data-name="07_SYMBOLS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #16171a;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #16171a;
+        stroke-width: 16px;
+      }
+    </style>
+  </defs>
+  <g id="PF_ICON_TICKET">
+    <g>
+      <path id="PF_ICON_TICKET_HOLE_3" class="cls-2" d="M170,170h210v160H120v-110L170,170Z"/>
+      <circle id="PF_ICON_TICKET_HOLE_2" class="cls-1" cx="180" cy="250" r="14"/>
+      <circle id="PF_ICON_TICKET_HOLE_1" class="cls-1" cx="240" cy="250" r="14"/>
+      <circle id="PF_ICON_TICKET_STRIP" class="cls-1" cx="300" cy="250" r="14"/>
+    </g>
+  </g>
+</svg>

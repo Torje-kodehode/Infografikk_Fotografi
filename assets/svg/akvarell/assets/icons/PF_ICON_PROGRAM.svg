@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_07_SYMBOLS" data-name="07_SYMBOLS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #16171a;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #16171a;
+        stroke-width: 16px;
+      }
+    </style>
+  </defs>
+  <g id="PF_ICON_PROGRAM">
+    <g>
+      <path id="PF_ICON_PROGRAM_MARK_3" class="cls-2" d="M210,170h160"/>
+      <path id="PF_ICON_PROGRAM_MARK_2" class="cls-2" d="M210,250h160"/>
+      <path id="PF_ICON_PROGRAM_MARK_1" class="cls-2" d="M210,330h160"/>
+      <rect id="PF_ICON_PROGRAM_ROW_3" class="cls-1" x="130" y="155" width="30" height="30"/>
+      <rect id="PF_ICON_PROGRAM_ROW_2" class="cls-1" x="130" y="235" width="30" height="30"/>
+      <rect id="PF_ICON_PROGRAM_ROW_1" class="cls-1" x="130" y="315" width="30" height="30"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_04-autoskissen" data-name="04-autoskissen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390.75 301.98">
+  <defs>
+    <style>
+      .cls-1 {
+        stroke: #2f5f86;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-1, .cls-3, .cls-5 {
+        stroke-width: .7px;
+      }
+
+      .cls-2 {
+        stroke: #231f1c;
+        stroke-width: 1.2px;
+      }
+
+      .cls-3, .cls-4 {
+        stroke: #5a5348;
+      }
+
+      .cls-4 {
+        stroke-dasharray: 3 2;
+        stroke-width: .75px;
+      }
+
+      .cls-5 {
+        stroke: #b03a2e;
+      }
+    </style>
+  </defs>
+  <g id="auto-ruler-hatching">
+    <g id="auto-ruler-hatching-2" data-name="auto-ruler-hatching">
+      <g id="auto-ruler-hatching-3" data-name="auto-ruler-hatching">
+        <g id="form-sphere">
+          <g id="sphere-straight-hatching">
+            <g id="hatch-lines">
+              <line class="cls-3" x1="35.67" y1="91.19" x2="48.74" y2="104.25"/>
+              <line class="cls-3" x1="38.65" y1="88.22" x2="57.26" y2="106.83"/>
+              <line class="cls-3" x1="41.61" y1="85.25" x2="63.94" y2="107.58"/>
+              <line class="cls-3" x1="44.58" y1="82.28" x2="69.69" y2="107.38"/>
+              <line class="cls-3" x1="47.56" y1="79.31" x2="74.81" y2="106.55"/>
+              <line class="cls-3" x1="50.53" y1="76.34" x2="79.43" y2="105.24"/>
+              <line class="cls-3" x1="53.49" y1="73.37" x2="83.65" y2="103.52"/>
+              <line class="cls-3" x1="56.47" y1="70.4" x2="87.53" y2="101.46"/>
+              <line class="cls-3" x1="59.44" y1="67.43" x2="91.07" y2="99.07"/>
+              <line class="cls-3" x1="62.4" y1="64.46" x2="94.33" y2="96.39"/>
+              <line class="cls-3" x1="65.38" y1="61.49" x2="97.29" y2="93.41"/>
+              <line class="cls-3" x1="68.35" y1="58.52" x2="99.96" y2="90.14"/>
+              <line class="cls-3" x1="71.31" y1="55.55" x2="102.33" y2="86.57"/>
+              <line class="cls-3" x1="74.28" y1="52.58" x2="104.39" y2="82.68"/>
+              <line class="cls-3" x1="77.25" y1="49.61" x2="106.08" y2="78.44"/>
+              <line class="cls-3" x1="80.22" y1="46.64" x2="107.39" y2="73.8"/>
+              <line class="cls-3" x1="83.19" y1="43.67" x2="108.18" y2="68.66"/>
+              <line class="cls-3" x1="86.17" y1="40.7" x2="108.35" y2="62.88"/>
+              <line class="cls-3" x1="89.14" y1="37.73" x2="107.54" y2="56.13"/>
+              <line class="cls-3" x1="92.11" y1="34.76" x2="104.82" y2="47.47"/>
+            </g>
+            <circle id="form-outline" class="cls-2" cx="65.38" cy="64.6" r="44"/>
+            <rect id="label-slot" class="cls-4" x="20.38" y="123.6" width="90" height="12"/>
+          </g>
+          <g id="sphere-form-following-hatching">
+            <g id="hatch-lines-2" data-name="hatch-lines">
+              <path class="cls-1" d="M151.6,60.2c0,6.77,19.6,12.26,43.78,12.26s43.77-5.49,43.77-12.26"/>
+              <path class="cls-1" d="M151.38,64.7c0,6.8,19.69,12.32,44,12.32s44-5.52,44-12.32"/>
+              <path class="cls-1" d="M151.62,69.2c0,6.77,19.61,12.25,43.77,12.24,24.16,0,43.73-5.48,43.74-12.24"/>
+              <path class="cls-1" d="M152.32,73.7c0,6.66,19.28,12.05,43.06,12.05s43.05-5.39,43.05-12.05"/>
+              <path class="cls-1" d="M153.52,78.2c0,6.47,18.74,11.72,41.85,11.72s41.86-5.25,41.86-11.72h0"/>
+              <path class="cls-1" d="M155.27,82.7c0,6.2,17.96,11.23,40.1,11.23s40.11-5.03,40.11-11.23"/>
+              <path class="cls-1" d="M157.62,87.2c0,5.84,16.91,10.57,37.75,10.57s37.75-4.73,37.75-10.57"/>
+              <path class="cls-1" d="M160.71,91.7c0,5.36,15.52,9.71,34.66,9.71s34.67-4.35,34.67-9.71"/>
+              <path class="cls-1" d="M164.76,96.2c0,4.73,13.72,8.57,30.63,8.56,16.9,0,30.59-3.83,30.6-8.56"/>
+              <path class="cls-1" d="M170.21,100.7c0,3.89,11.27,7.04,25.16,7.04s25.17-3.15,25.17-7.04h0"/>
+              <path class="cls-1" d="M178.41,105.2c0,2.62,7.6,4.75,16.97,4.75s16.96-2.13,16.96-4.75"/>
+            </g>
+            <circle id="form-outline-2" data-name="form-outline" class="cls-2" cx="195.38" cy="64.6" r="44"/>
+            <rect id="label-slot-2" data-name="label-slot" class="cls-4" x="150.38" y="123.6" width="90" height="12"/>
+          </g>
+          <g id="sphere-cross-hatching">
+            <g id="hatch-lines-3" data-name="hatch-lines">
+              <path class="cls-5" d="M325.38,76.92c24.3,0,44-5.52,44-12.32"/>
+              <path class="cls-5" d="M325.38,83.76c23.99,0,43.44-5.44,43.44-12.16h0"/>
+              <path class="cls-5" d="M325.38,90.28c23.03,0,41.7-5.23,41.7-11.68"/>
+              <path class="cls-5" d="M325.38,96.43c21.35,0,38.67-4.85,38.67-10.83h0"/>
+              <path class="cls-5" d="M325.38,102.1c18.74,0,33.94-4.25,33.94-9.5h0"/>
+              <path class="cls-5" d="M325.38,107.07c14.72,0,26.66-3.34,26.66-7.47h0"/>
+              <path class="cls-5" d="M325.38,20.6c4.04,0,7.32,19.7,7.32,44s-3.28,44-7.32,44"/>
+              <path class="cls-5" d="M325.38,20.6c8.1,0,14.67,19.7,14.67,44s-6.57,44-14.68,44"/>
+              <path class="cls-5" d="M325.38,20.6c12.15,0,22,19.7,22,44s-9.85,44-22,44"/>
+              <path class="cls-5" d="M325.38,20.6c16.19,0,29.32,19.7,29.32,44s-13.13,44-29.32,44"/>
+              <path class="cls-5" d="M325.38,20.6c20.25,0,36.66,19.7,36.66,44s-16.41,44-36.66,44"/>
+            </g>
+            <circle id="form-outline-3" data-name="form-outline" class="cls-2" cx="325.38" cy="64.6" r="44"/>
+            <rect id="label-slot-3" data-name="label-slot" class="cls-4" x="280.38" y="123.6" width="90" height="12"/>
+          </g>
+        </g>
+        <g id="form-block">
+          <g id="block-straight-hatching">
+            <g id="hatch-lines-4" data-name="hatch-lines">
+              <g id="hatch-left-face">
+                <line class="cls-3" x1="59.58" y1="201" x2="65.38" y2="206.78"/>
+                <line class="cls-3" x1="48.01" y1="195.79" x2="65.38" y2="213.15"/>
+                <line class="cls-3" x1="36.44" y1="190.58" x2="65.38" y2="219.51"/>
+                <line class="cls-3" x1="25.38" y1="185.87" x2="65.38" y2="225.87"/>
+                <line class="cls-3" x1="25.38" y1="192.24" x2="65.38" y2="232.24"/>
+                <line class="cls-3" x1="25.38" y1="198.6" x2="65.38" y2="238.6"/>
+                <line class="cls-3" x1="25.38" y1="204.97" x2="65.38" y2="244.97"/>
+                <line class="cls-3" x1="25.38" y1="211.33" x2="54.96" y2="240.91"/>
+                <line class="cls-3" x1="25.38" y1="217.69" x2="43.38" y2="235.71"/>
+                <line class="cls-3" x1="25.38" y1="224.06" x2="31.82" y2="230.5"/>
+              </g>
+              <g id="hatch-right-face">
+                <line class="cls-3" x1="103.18" y1="186.59" x2="105.38" y2="188.78"/>
+                <line class="cls-3" x1="98.79" y1="188.56" x2="105.38" y2="195.15"/>
+                <line class="cls-3" x1="94.4" y1="190.54" x2="105.38" y2="201.51"/>
+                <line class="cls-3" x1="90.01" y1="192.51" x2="105.38" y2="207.87"/>
+                <line class="cls-3" x1="85.62" y1="194.49" x2="105.38" y2="214.24"/>
+                <line class="cls-3" x1="81.24" y1="196.46" x2="105.38" y2="220.6"/>
+                <line class="cls-3" x1="76.85" y1="198.44" x2="105.38" y2="226.97"/>
+                <line class="cls-3" x1="72.46" y1="200.41" x2="101.43" y2="229.38"/>
+                <line class="cls-3" x1="68.06" y1="202.39" x2="97.04" y2="231.35"/>
+                <line class="cls-3" x1="65.38" y1="206.06" x2="92.64" y2="233.33"/>
+                <line class="cls-3" x1="65.38" y1="212.42" x2="88.25" y2="235.3"/>
+                <line class="cls-3" x1="65.38" y1="218.79" x2="83.86" y2="237.28"/>
+                <line class="cls-3" x1="65.38" y1="225.15" x2="79.47" y2="239.25"/>
+                <line class="cls-3" x1="65.38" y1="231.51" x2="75.08" y2="241.23"/>
+                <line class="cls-3" x1="65.38" y1="237.88" x2="70.71" y2="243.2"/>
+                <line class="cls-3" x1="65.38" y1="244.24" x2="66.31" y2="245.18"/>
+              </g>
+            </g>
+            <g id="form-outline-4" data-name="form-outline">
+              <polygon class="cls-2" points="65.38 167.6 105.38 185.6 65.38 203.6 25.38 185.6 65.38 167.6"/>
+              <polygon class="cls-2" points="25.38 185.6 65.38 203.6 65.38 245.6 25.38 227.6 25.38 185.6"/>
+              <polygon class="cls-2" points="65.38 203.6 105.38 185.6 105.38 227.6 65.38 245.6 65.38 203.6"/>
+            </g>
+            <rect id="label-slot-4" data-name="label-slot" class="cls-4" x="20.38" y="269.6" width="90" height="12"/>
+          </g>
+          <g id="block-form-following-hatching">
+            <g id="hatch-lines-5" data-name="hatch-lines">
+              <g id="hatch-left-face-2" data-name="hatch-left-face">
+                <line class="cls-1" x1="155.38" y1="187.79" x2="195.38" y2="205.79"/>
+                <line class="cls-1" x1="155.38" y1="192.18" x2="195.38" y2="210.18"/>
+                <line class="cls-1" x1="155.38" y1="196.57" x2="195.38" y2="214.57"/>
+                <line class="cls-1" x1="155.38" y1="200.95" x2="195.38" y2="218.95"/>
+                <line class="cls-1" x1="155.38" y1="205.34" x2="195.38" y2="223.34"/>
+                <line class="cls-1" x1="155.38" y1="209.72" x2="195.38" y2="227.72"/>
+                <line class="cls-1" x1="155.38" y1="214.11" x2="195.38" y2="232.11"/>
+                <line class="cls-1" x1="155.38" y1="218.5" x2="195.38" y2="236.5"/>
+                <line class="cls-1" x1="155.38" y1="222.88" x2="195.38" y2="240.88"/>
+                <line class="cls-1" x1="155.38" y1="227.27" x2="195.38" y2="245.27"/>
+              </g>
+              <g id="hatch-right-face-2" data-name="hatch-right-face">
+                <line class="cls-1" x1="195.38" y1="205.79" x2="235.38" y2="187.79"/>
+                <line class="cls-1" x1="195.38" y1="210.18" x2="235.38" y2="192.18"/>
+                <line class="cls-1" x1="195.38" y1="214.57" x2="235.38" y2="196.57"/>
+                <line class="cls-1" x1="195.38" y1="218.95" x2="235.38" y2="200.95"/>
+                <line class="cls-1" x1="195.38" y1="223.34" x2="235.38" y2="205.34"/>
+                <line class="cls-1" x1="195.38" y1="227.72" x2="235.38" y2="209.72"/>
+                <line class="cls-1" x1="195.38" y1="232.11" x2="235.38" y2="214.11"/>
+                <line class="cls-1" x1="195.38" y1="236.5" x2="235.38" y2="218.5"/>
+                <line class="cls-1" x1="195.38" y1="240.88" x2="235.38" y2="222.88"/>
+                <line class="cls-1" x1="195.38" y1="245.27" x2="235.38" y2="227.27"/>
+              </g>
+            </g>
+            <g id="form-outline-5" data-name="form-outline">
+              <polygon class="cls-2" points="195.38 167.6 235.38 185.6 195.38 203.6 155.38 185.6 195.38 167.6"/>
+              <polygon class="cls-2" points="155.38 185.6 195.38 203.6 195.38 245.6 155.38 227.6 155.38 185.6"/>
+              <polygon class="cls-2" points="195.38 203.6 235.38 185.6 235.38 227.6 195.38 245.6 195.38 203.6"/>
+            </g>
+            <rect id="label-slot-5" data-name="label-slot" class="cls-4" x="150.38" y="269.6" width="90" height="12"/>
+          </g>
+          <g id="block-cross-hatching">
+            <g id="hatch-lines-6" data-name="hatch-lines">
+              <g id="hatch-left-face-3" data-name="hatch-left-face">
+                <line class="cls-5" x1="285.38" y1="188.89" x2="325.38" y2="206.89"/>
+                <line class="cls-5" x1="285.38" y1="195.47" x2="325.38" y2="213.47"/>
+                <line class="cls-5" x1="285.38" y1="202.05" x2="325.38" y2="220.05"/>
+                <line class="cls-5" x1="285.38" y1="208.63" x2="325.38" y2="226.63"/>
+                <line class="cls-5" x1="285.38" y1="215.21" x2="325.38" y2="233.21"/>
+                <line class="cls-5" x1="285.38" y1="221.79" x2="325.38" y2="239.79"/>
+                <line class="cls-5" x1="322.38" y1="202.25" x2="322.38" y2="244.25"/>
+                <line class="cls-5" x1="316.38" y1="199.55" x2="316.38" y2="241.55"/>
+                <line class="cls-5" x1="310.38" y1="196.85" x2="310.38" y2="238.85"/>
+                <line class="cls-5" x1="304.38" y1="194.15" x2="304.38" y2="236.15"/>
+                <line class="cls-5" x1="298.38" y1="191.45" x2="298.38" y2="233.45"/>
+                <line class="cls-5" x1="292.38" y1="188.75" x2="292.38" y2="230.75"/>
+                <line class="cls-5" x1="286.38" y1="186.05" x2="286.38" y2="228.05"/>
+              </g>
+              <g id="hatch-right-face-3" data-name="hatch-right-face">
+                <line class="cls-5" x1="325.38" y1="205.79" x2="365.38" y2="187.79"/>
+                <line class="cls-5" x1="325.38" y1="210.18" x2="365.38" y2="192.18"/>
+                <line class="cls-5" x1="325.38" y1="214.57" x2="365.38" y2="196.57"/>
+                <line class="cls-5" x1="325.38" y1="218.95" x2="365.38" y2="200.95"/>
+                <line class="cls-5" x1="325.38" y1="223.34" x2="365.38" y2="205.34"/>
+                <line class="cls-5" x1="325.38" y1="227.72" x2="365.38" y2="209.72"/>
+                <line class="cls-5" x1="325.38" y1="232.11" x2="365.38" y2="214.11"/>
+                <line class="cls-5" x1="325.38" y1="236.5" x2="365.38" y2="218.5"/>
+                <line class="cls-5" x1="325.38" y1="240.88" x2="365.38" y2="222.88"/>
+                <line class="cls-5" x1="325.38" y1="245.27" x2="365.38" y2="227.27"/>
+                <line class="cls-5" x1="363.38" y1="186.5" x2="363.38" y2="228.5"/>
+                <line class="cls-5" x1="359.38" y1="188.3" x2="359.38" y2="230.3"/>
+                <line class="cls-5" x1="355.38" y1="190.1" x2="355.38" y2="232.1"/>
+                <line class="cls-5" x1="351.38" y1="191.9" x2="351.38" y2="233.9"/>
+                <line class="cls-5" x1="347.38" y1="193.7" x2="347.38" y2="235.7"/>
+                <line class="cls-5" x1="343.38" y1="195.5" x2="343.38" y2="237.5"/>
+                <line class="cls-5" x1="339.38" y1="197.3" x2="339.38" y2="239.3"/>
+                <line class="cls-5" x1="335.38" y1="199.1" x2="335.38" y2="241.1"/>
+                <line class="cls-5" x1="331.38" y1="200.9" x2="331.38" y2="242.9"/>
+                <line class="cls-5" x1="327.38" y1="202.7" x2="327.38" y2="244.7"/>
+              </g>
+            </g>
+            <g id="form-outline-6" data-name="form-outline">
+              <polygon class="cls-2" points="325.38 167.6 365.38 185.6 325.38 203.6 285.38 185.6 325.38 167.6"/>
+              <polygon class="cls-2" points="285.38 185.6 325.38 203.6 325.38 245.6 285.38 227.6 285.38 185.6"/>
+              <polygon class="cls-2" points="325.38 203.6 365.38 185.6 365.38 227.6 325.38 245.6 325.38 203.6"/>
+            </g>
+            <rect id="label-slot-6" data-name="label-slot" class="cls-4" x="280.38" y="269.6" width="90" height="12"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

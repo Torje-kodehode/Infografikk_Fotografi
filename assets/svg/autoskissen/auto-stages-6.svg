@@ -1,0 +1,259 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_04-autoskissen" data-name="04-autoskissen" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760.75 152.62">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #5a5348;
+      }
+
+      .cls-2 {
+        stroke: #e0a030;
+        stroke-width: 1.6px;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5, .cls-6, .cls-7, .cls-8, .cls-9, .cls-10, .cls-11 {
+        fill: none;
+      }
+
+      .cls-3 {
+        stroke-miterlimit: 4;
+        stroke-width: .6px;
+      }
+
+      .cls-3, .cls-4, .cls-5, .cls-7, .cls-9, .cls-11 {
+        stroke: #5a5348;
+      }
+
+      .cls-4 {
+        stroke-miterlimit: 4;
+        stroke-width: .6px;
+      }
+
+      .cls-5 {
+        stroke-width: .5px;
+      }
+
+      .cls-6 {
+        stroke-width: 1.4px;
+      }
+
+      .cls-6, .cls-10 {
+        stroke: #231f1c;
+      }
+
+      .cls-12 {
+        fill: #231f1c;
+      }
+
+      .cls-7 {
+        stroke-miterlimit: 4;
+        stroke-width: .6px;
+      }
+
+      .cls-8 {
+        stroke: #2f5f86;
+        stroke-width: .8px;
+      }
+
+      .cls-9 {
+        stroke-width: .75px;
+      }
+
+      .cls-10 {
+        stroke-width: .6px;
+      }
+    </style>
+  </defs>
+  <g id="auto-stages-6">
+    <g id="auto-stages-6-2" data-name="auto-stages-6">
+      <g id="auto-stages-6-3" data-name="auto-stages-6">
+        <g id="stage-1">
+          <rect id="stage-frame" class="cls-9" x="20.38" y="20.38" width="100" height="100"/>
+          <g id="stage-art">
+            <g id="search-strokes">
+              <ellipse class="cls-3" cx="70.37" cy="66.38" rx="30" ry="26" transform="translate(-10.46 13.23) rotate(-10)"/>
+              <ellipse class="cls-7" cx="72.82" cy="64.96" rx="29" ry="27" transform="translate(-8.77 118.49) rotate(-75)"/>
+              <ellipse class="cls-4" cx="67.68" cy="68.03" rx="27" ry="29" transform="translate(-27.94 76.15) rotate(-50)"/>
+            </g>
+            <line id="ground-hint" class="cls-5" x1="34.38" y1="94.38" x2="82.38" y2="93.38"/>
+          </g>
+          <g id="progress">
+            <rect id="progress-track" class="cls-5" x="20.38" y="128.38" width="100" height="4"/>
+            <rect id="progress-fill" class="cls-12" x="20.38" y="128.38" width="16.67" height="4"/>
+          </g>
+        </g>
+        <g id="stage-arrow-1">
+          <line id="arrow-line" class="cls-11" x1="124.38" y1="70.38" x2="135.38" y2="70.38"/>
+          <polygon id="arrowhead" class="cls-1" points="140.38 70.38 134.38 67.38 134.38 73.38 140.38 70.38"/>
+        </g>
+        <g id="stage-2">
+          <rect id="stage-frame-2" data-name="stage-frame" class="cls-9" x="144.38" y="20.38" width="100" height="100"/>
+          <g id="stage-art-2" data-name="stage-art">
+            <circle id="contour" class="cls-6" cx="194.38" cy="66.38" r="28"/>
+            <line id="ground-line" class="cls-6" x1="154.38" y1="94.38" x2="234.38" y2="94.38"/>
+          </g>
+          <g id="progress-2" data-name="progress">
+            <rect id="progress-track-2" data-name="progress-track" class="cls-5" x="144.38" y="128.38" width="100" height="4"/>
+            <rect id="progress-fill-2" data-name="progress-fill" class="cls-12" x="144.38" y="128.38" width="33.33" height="4"/>
+          </g>
+        </g>
+        <g id="stage-arrow-2">
+          <line id="arrow-line-2" data-name="arrow-line" class="cls-11" x1="248.38" y1="70.38" x2="259.38" y2="70.38"/>
+          <polygon id="arrowhead-2" data-name="arrowhead" class="cls-1" points="264.38 70.38 258.38 67.38 258.38 73.38 264.38 70.38"/>
+        </g>
+        <g id="stage-3">
+          <rect id="stage-frame-3" data-name="stage-frame" class="cls-9" x="268.38" y="20.38" width="100" height="100"/>
+          <g id="stage-art-3" data-name="stage-art">
+            <circle id="contour-2" data-name="contour" class="cls-6" cx="318.38" cy="66.38" r="28"/>
+            <line id="ground-line-2" data-name="ground-line" class="cls-6" x1="278.38" y1="94.38" x2="358.38" y2="94.38"/>
+            <g id="form-lines">
+              <ellipse class="cls-8" cx="318.38" cy="66.38" rx="28" ry="8"/>
+              <ellipse class="cls-8" cx="318.38" cy="66.38" rx="10" ry="28"/>
+            </g>
+          </g>
+          <g id="progress-3" data-name="progress">
+            <rect id="progress-track-3" data-name="progress-track" class="cls-5" x="268.38" y="128.38" width="100" height="4"/>
+            <rect id="progress-fill-3" data-name="progress-fill" class="cls-12" x="268.38" y="128.38" width="50" height="4"/>
+          </g>
+        </g>
+        <g id="stage-arrow-3">
+          <line id="arrow-line-3" data-name="arrow-line" class="cls-11" x1="372.38" y1="70.38" x2="383.38" y2="70.38"/>
+          <polygon id="arrowhead-3" data-name="arrowhead" class="cls-1" points="388.38 70.38 382.38 67.38 382.38 73.38 388.38 70.38"/>
+        </g>
+        <g id="stage-4">
+          <rect id="stage-frame-4" data-name="stage-frame" class="cls-9" x="392.38" y="20.38" width="100" height="100"/>
+          <g id="stage-art-4" data-name="stage-art">
+            <circle id="contour-3" data-name="contour" class="cls-6" cx="442.38" cy="66.38" r="28"/>
+            <line id="ground-line-3" data-name="ground-line" class="cls-6" x1="402.38" y1="94.38" x2="482.38" y2="94.38"/>
+            <g id="form-lines-2" data-name="form-lines">
+              <ellipse class="cls-8" cx="442.38" cy="66.38" rx="28" ry="8"/>
+              <ellipse class="cls-8" cx="442.38" cy="66.38" rx="10" ry="28"/>
+            </g>
+            <g id="detail">
+              <path id="highlight-arc" class="cls-2" d="M421.7,58.85c2.23-6.11,7.04-10.92,13.16-13.15"/>
+              <g id="surface-marks">
+                <circle class="cls-1" cx="454.38" cy="76.38" r=".8"/>
+                <circle class="cls-1" cx="459.38" cy="68.38" r=".8"/>
+                <circle class="cls-1" cx="450.38" cy="83.38" r=".8"/>
+                <circle class="cls-1" cx="461.38" cy="78.38" r=".8"/>
+                <circle class="cls-1" cx="446.38" cy="74.38" r=".8"/>
+              </g>
+              <ellipse id="cast-shadow-outline" class="cls-9" cx="466.38" cy="97.38" rx="22" ry="4.5"/>
+            </g>
+          </g>
+          <g id="progress-4" data-name="progress">
+            <rect id="progress-track-4" data-name="progress-track" class="cls-5" x="392.38" y="128.38" width="100" height="4"/>
+            <rect id="progress-fill-4" data-name="progress-fill" class="cls-12" x="392.38" y="128.38" width="66.67" height="4"/>
+          </g>
+        </g>
+        <g id="stage-arrow-4">
+          <line id="arrow-line-4" data-name="arrow-line" class="cls-11" x1="496.38" y1="70.38" x2="507.38" y2="70.38"/>
+          <polygon id="arrowhead-4" data-name="arrowhead" class="cls-1" points="512.38 70.38 506.38 67.38 506.38 73.38 512.38 70.38"/>
+        </g>
+        <g id="stage-5">
+          <rect id="stage-frame-5" data-name="stage-frame" class="cls-9" x="516.38" y="20.38" width="100" height="100"/>
+          <g id="stage-art-5" data-name="stage-art">
+            <circle id="contour-4" data-name="contour" class="cls-6" cx="566.38" cy="66.38" r="28"/>
+            <line id="ground-line-4" data-name="ground-line" class="cls-6" x1="526.38" y1="94.38" x2="606.38" y2="94.38"/>
+            <g id="form-lines-3" data-name="form-lines">
+              <ellipse class="cls-8" cx="566.38" cy="66.38" rx="28" ry="8"/>
+              <ellipse class="cls-8" cx="566.38" cy="66.38" rx="10" ry="28"/>
+            </g>
+            <g id="detail-2" data-name="detail">
+              <path id="highlight-arc-2" data-name="highlight-arc" class="cls-2" d="M545.71,58.85c2.22-6.11,7.03-10.92,13.14-13.15"/>
+              <g id="surface-marks-2" data-name="surface-marks">
+                <circle class="cls-1" cx="578.38" cy="76.38" r=".8"/>
+                <circle class="cls-1" cx="583.38" cy="68.38" r=".8"/>
+                <circle class="cls-1" cx="574.38" cy="83.38" r=".8"/>
+                <circle class="cls-1" cx="585.38" cy="78.38" r=".8"/>
+                <circle class="cls-1" cx="570.38" cy="74.38" r=".8"/>
+              </g>
+              <ellipse id="cast-shadow-outline-2" data-name="cast-shadow-outline" class="cls-9" cx="590.38" cy="97.38" rx="22" ry="4.5"/>
+            </g>
+            <g id="hatch-light-shadow">
+              <line class="cls-10" x1="553.51" y1="87.17" x2="558.57" y2="92.21"/>
+              <line class="cls-10" x1="556.47" y1="84.19" x2="565.65" y2="93.36"/>
+              <line class="cls-10" x1="559.45" y1="81.22" x2="571.16" y2="92.94"/>
+              <line class="cls-10" x1="562.41" y1="78.26" x2="575.83" y2="91.67"/>
+              <line class="cls-10" x1="565.39" y1="75.28" x2="579.86" y2="89.76"/>
+              <line class="cls-10" x1="568.35" y1="72.31" x2="583.39" y2="87.35"/>
+              <line class="cls-10" x1="571.33" y1="69.35" x2="586.43" y2="84.46"/>
+              <line class="cls-10" x1="574.29" y1="66.38" x2="589.02" y2="81.1"/>
+              <line class="cls-10" x1="577.27" y1="63.4" x2="591.09" y2="77.24"/>
+              <line class="cls-10" x1="580.23" y1="60.44" x2="592.59" y2="72.81"/>
+              <line class="cls-10" x1="583.21" y1="57.47" x2="593.34" y2="67.6"/>
+              <line class="cls-10" x1="586.17" y1="54.49" x2="592.88" y2="61.19"/>
+            </g>
+            <g id="cast-shadow-hatch">
+              <line class="cls-10" x1="576.54" y1="93.88" x2="604.21" y2="93.88"/>
+              <line class="cls-10" x1="570.01" y1="95.68" x2="610.74" y2="95.68"/>
+              <line class="cls-10" x1="568.39" y1="97.47" x2="612.36" y2="97.47"/>
+              <line class="cls-10" x1="570.43" y1="99.28" x2="610.32" y2="99.28"/>
+            </g>
+          </g>
+          <g id="progress-5" data-name="progress">
+            <rect id="progress-track-5" data-name="progress-track" class="cls-5" x="516.38" y="128.38" width="100" height="4"/>
+            <rect id="progress-fill-5" data-name="progress-fill" class="cls-12" x="516.38" y="128.38" width="83.33" height="4"/>
+          </g>
+        </g>
+        <g id="stage-arrow-5">
+          <line id="arrow-line-5" data-name="arrow-line" class="cls-11" x1="620.38" y1="70.38" x2="631.38" y2="70.38"/>
+          <polygon id="arrowhead-5" data-name="arrowhead" class="cls-1" points="636.38 70.38 630.38 67.38 630.38 73.38 636.38 70.38"/>
+        </g>
+        <g id="stage-6">
+          <rect id="stage-frame-6" data-name="stage-frame" class="cls-9" x="640.38" y="20.38" width="100" height="100"/>
+          <g id="stage-art-6" data-name="stage-art">
+            <circle id="contour-5" data-name="contour" class="cls-6" cx="690.38" cy="66.38" r="28"/>
+            <line id="ground-line-5" data-name="ground-line" class="cls-6" x1="650.38" y1="94.38" x2="730.38" y2="94.38"/>
+            <g id="form-lines-4" data-name="form-lines">
+              <ellipse class="cls-8" cx="690.38" cy="66.38" rx="28" ry="8"/>
+              <ellipse class="cls-8" cx="690.38" cy="66.38" rx="10" ry="28"/>
+            </g>
+            <g id="detail-3" data-name="detail">
+              <path id="highlight-arc-3" data-name="highlight-arc" class="cls-2" d="M669.71,58.85c2.22-6.11,7.03-10.92,13.14-13.15"/>
+              <g id="surface-marks-3" data-name="surface-marks">
+                <circle class="cls-1" cx="702.38" cy="76.38" r=".8"/>
+                <circle class="cls-1" cx="707.38" cy="68.38" r=".8"/>
+                <circle class="cls-1" cx="698.38" cy="83.38" r=".8"/>
+                <circle class="cls-1" cx="709.38" cy="78.38" r=".8"/>
+                <circle class="cls-1" cx="694.38" cy="74.38" r=".8"/>
+              </g>
+            </g>
+            <g id="hatch-light-shadow-2" data-name="hatch-light-shadow">
+              <line class="cls-10" x1="676.66" y1="88.01" x2="679.91" y2="91.26"/>
+              <line class="cls-10" x1="678.78" y1="85.89" x2="685.89" y2="93"/>
+              <line class="cls-10" x1="680.9" y1="83.76" x2="690.51" y2="93.38"/>
+              <line class="cls-10" x1="683.03" y1="81.65" x2="694.43" y2="93.07"/>
+              <line class="cls-10" x1="685.15" y1="79.53" x2="697.91" y2="92.31"/>
+              <line class="cls-10" x1="687.27" y1="77.4" x2="701.03" y2="91.18"/>
+              <line class="cls-10" x1="689.39" y1="75.28" x2="703.86" y2="89.76"/>
+              <line class="cls-10" x1="691.51" y1="73.17" x2="706.42" y2="88.08"/>
+              <line class="cls-10" x1="693.62" y1="71.04" x2="708.74" y2="86.17"/>
+              <line class="cls-10" x1="695.74" y1="68.92" x2="710.83" y2="84.01"/>
+              <line class="cls-10" x1="697.88" y1="66.79" x2="712.67" y2="81.6"/>
+              <line class="cls-10" x1="699.99" y1="64.67" x2="714.27" y2="78.96"/>
+              <line class="cls-10" x1="702.11" y1="62.56" x2="715.59" y2="76.03"/>
+              <line class="cls-10" x1="704.23" y1="60.44" x2="716.59" y2="72.81"/>
+              <line class="cls-10" x1="706.35" y1="58.31" x2="717.22" y2="69.19"/>
+              <line class="cls-10" x1="708.47" y1="56.19" x2="717.34" y2="65.06"/>
+              <line class="cls-10" x1="710.59" y1="54.08" x2="716.64" y2="60.12"/>
+              <line class="cls-10" x1="712.72" y1="51.95" x2="713.91" y2="53.13"/>
+            </g>
+            <g id="hatch-cross-shadow">
+              <line class="cls-10" x1="716.17" y1="58.4" x2="682.4" y2="92.18"/>
+              <line class="cls-10" x1="716.98" y1="61.83" x2="685.83" y2="92.99"/>
+              <line class="cls-10" x1="717.36" y1="65.69" x2="689.68" y2="93.36"/>
+              <line class="cls-10" x1="717.1" y1="70.19" x2="694.2" y2="93.11"/>
+              <line class="cls-10" x1="715.64" y1="75.9" x2="699.91" y2="91.64"/>
+            </g>
+            <ellipse id="cast-shadow-fill" class="cls-12" cx="714.38" cy="97.38" rx="22" ry="4.5"/>
+          </g>
+          <g id="progress-6" data-name="progress">
+            <rect id="progress-track-6" data-name="progress-track" class="cls-5" x="640.38" y="128.38" width="100" height="4"/>
+            <rect id="progress-fill-6" data-name="progress-fill" class="cls-12" x="640.38" y="128.38" width="100" height="4"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

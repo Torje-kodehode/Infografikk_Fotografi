@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_03-polar-lyd" data-name="03-polar-lyd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 766 281.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        stroke: #231f1c;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-6 {
+        fill: none;
+      }
+
+      .cls-2, .cls-5 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-7 {
+        fill: #2f5f86;
+      }
+
+      .cls-3, .cls-6 {
+        stroke-width: .75px;
+      }
+
+      .cls-5 {
+        fill: #f7f1e3;
+      }
+
+      .cls-8 {
+        fill: #b03a2e;
+      }
+
+      .cls-6 {
+        stroke: #5a5348;
+        stroke-dasharray: 3 2;
+      }
+    </style>
+  </defs>
+  <g id="polar-modules">
+    <g id="polar-modules-2" data-name="polar-modules">
+      <g id="polar-modules-3" data-name="polar-modules">
+        <g id="polar-module-klang">
+          <g id="module-body">
+            <rect class="cls-5" x="23" y="20.75" width="120" height="240"/>
+            <line class="cls-3" x1="23" y1="36.75" x2="143" y2="36.75"/>
+            <circle class="cls-4" cx="33" cy="28.75" r="2.5"/>
+            <circle class="cls-4" cx="133" cy="28.75" r="2.5"/>
+          </g>
+          <g id="control-areas">
+            <rect id="area-osc-a" class="cls-6" x="33" y="44.75" width="100" height="48"/>
+            <rect id="area-osc-b" class="cls-6" x="33" y="98.75" width="100" height="48"/>
+            <rect id="area-filter-env" class="cls-6" x="33" y="152.75" width="100" height="54"/>
+          </g>
+          <g id="controls">
+            <g id="osc-a-knob-1">
+              <circle class="cls-5" cx="53" cy="68.75" r="8"/>
+              <line class="cls-2" x1="53" y1="68.75" x2="53" y2="62.75"/>
+            </g>
+            <g id="osc-a-knob-2">
+              <circle class="cls-5" cx="83" cy="68.75" r="8"/>
+              <line class="cls-2" x1="83" y1="68.75" x2="83" y2="62.75"/>
+            </g>
+            <g id="osc-a-knob-3">
+              <circle class="cls-5" cx="113" cy="68.75" r="8"/>
+              <line class="cls-2" x1="113" y1="68.75" x2="113" y2="62.75"/>
+            </g>
+            <g id="osc-b-knob-1">
+              <circle class="cls-5" cx="53" cy="122.75" r="8"/>
+              <line class="cls-2" x1="53" y1="122.75" x2="53" y2="116.75"/>
+            </g>
+            <g id="osc-b-knob-2">
+              <circle class="cls-5" cx="83" cy="122.75" r="8"/>
+              <line class="cls-2" x1="83" y1="122.75" x2="83" y2="116.75"/>
+            </g>
+            <g id="osc-b-knob-3">
+              <circle class="cls-5" cx="113" cy="122.75" r="8"/>
+              <line class="cls-2" x1="113" y1="122.75" x2="113" y2="116.75"/>
+            </g>
+            <g id="filter-knob-1">
+              <circle class="cls-5" cx="53" cy="179.75" r="8"/>
+              <line class="cls-2" x1="53" y1="179.75" x2="53" y2="173.75"/>
+            </g>
+            <g id="filter-knob-2">
+              <circle class="cls-5" cx="83" cy="179.75" r="8"/>
+              <line class="cls-2" x1="83" y1="179.75" x2="83" y2="173.75"/>
+            </g>
+            <g id="env-slider">
+              <line class="cls-4" x1="115" y1="160.75" x2="115" y2="198.75"/>
+              <rect class="cls-5" x="111" y="175.95" width="8" height="5"/>
+            </g>
+          </g>
+          <rect id="ports-area" class="cls-6" x="33" y="214.75" width="100" height="36"/>
+          <g id="ports">
+            <g id="port-control-in">
+              <circle class="cls-5" cx="53" cy="232.75" r="6"/>
+              <circle class="cls-7" cx="53" cy="232.75" r="2.5"/>
+            </g>
+            <g id="port-audio-out">
+              <circle class="cls-5" cx="113" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="113" cy="232.75" r="2.5"/>
+            </g>
+          </g>
+          <g id="connection-points">
+            <circle id="connection-left" class="cls-7" cx="23" cy="232.75" r="3"/>
+            <circle id="connection-right" class="cls-8" cx="143" cy="232.75" r="3"/>
+          </g>
+        </g>
+        <g id="polar-module-minne">
+          <g id="module-body-2" data-name="module-body">
+            <rect class="cls-5" x="173" y="20.75" width="120" height="240"/>
+            <line class="cls-3" x1="173" y1="36.75" x2="293" y2="36.75"/>
+            <circle class="cls-4" cx="183" cy="28.75" r="2.5"/>
+            <circle class="cls-4" cx="283" cy="28.75" r="2.5"/>
+          </g>
+          <g id="control-areas-2" data-name="control-areas">
+            <rect id="area-slots" class="cls-6" x="183" y="44.75" width="100" height="40"/>
+            <rect id="area-playback" class="cls-6" x="183" y="90.75" width="100" height="60"/>
+            <rect id="area-direction" class="cls-6" x="183" y="156.75" width="100" height="50"/>
+          </g>
+          <g id="controls-2" data-name="controls">
+            <rect id="slot-button-1" class="cls-5" x="193" y="58.75" width="12" height="12"/>
+            <rect id="slot-button-2" class="cls-5" x="217" y="58.75" width="12" height="12"/>
+            <rect id="slot-button-3" class="cls-5" x="241" y="58.75" width="12" height="12"/>
+            <rect id="slot-button-4" class="cls-5" x="265" y="58.75" width="12" height="12"/>
+            <g id="playback-knob-1">
+              <circle class="cls-5" cx="203" cy="120.75" r="8"/>
+              <line class="cls-2" x1="203" y1="120.75" x2="203" y2="114.75"/>
+            </g>
+            <g id="playback-knob-2">
+              <circle class="cls-5" cx="233" cy="120.75" r="8"/>
+              <line class="cls-2" x1="233" y1="120.75" x2="233" y2="114.75"/>
+            </g>
+            <g id="playback-knob-3">
+              <circle class="cls-5" cx="263" cy="120.75" r="8"/>
+              <line class="cls-2" x1="263" y1="120.75" x2="263" y2="114.75"/>
+            </g>
+            <rect id="direction-button-1" class="cls-5" x="197" y="175.75" width="12" height="12"/>
+            <rect id="direction-button-2" class="cls-5" x="227" y="175.75" width="12" height="12"/>
+            <rect id="direction-button-3" class="cls-5" x="257" y="175.75" width="12" height="12"/>
+          </g>
+          <rect id="ports-area-2" data-name="ports-area" class="cls-6" x="183" y="214.75" width="100" height="36"/>
+          <g id="ports-2" data-name="ports">
+            <g id="port-audio-in">
+              <circle class="cls-5" cx="203" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="203" cy="232.75" r="2.5"/>
+            </g>
+            <g id="port-audio-out-2" data-name="port-audio-out">
+              <circle class="cls-5" cx="263" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="263" cy="232.75" r="2.5"/>
+            </g>
+          </g>
+          <g id="connection-points-2" data-name="connection-points">
+            <circle id="connection-left-2" data-name="connection-left" class="cls-8" cx="173" cy="232.75" r="3"/>
+            <circle id="connection-right-2" data-name="connection-right" class="cls-8" cx="293" cy="232.75" r="3"/>
+          </g>
+        </g>
+        <g id="polar-module-takt">
+          <g id="module-body-3" data-name="module-body">
+            <rect class="cls-5" x="323" y="20.75" width="120" height="240"/>
+            <line class="cls-3" x1="323" y1="36.75" x2="443" y2="36.75"/>
+            <circle class="cls-4" cx="333" cy="28.75" r="2.5"/>
+            <circle class="cls-4" cx="433" cy="28.75" r="2.5"/>
+          </g>
+          <g id="control-areas-3" data-name="control-areas">
+            <rect id="area-pads" class="cls-6" x="333" y="44.75" width="100" height="86"/>
+            <rect id="area-tempo" class="cls-6" x="333" y="136.75" width="100" height="70"/>
+          </g>
+          <g id="controls-3" data-name="controls">
+            <rect id="pad-1" class="cls-5" x="345" y="50.75" width="34" height="34"/>
+            <rect id="pad-2" class="cls-5" x="387" y="50.75" width="34" height="34"/>
+            <rect id="pad-3" class="cls-5" x="345" y="92.75" width="34" height="34"/>
+            <rect id="pad-4" class="cls-5" x="387" y="92.75" width="34" height="34"/>
+            <g id="tempo-knob">
+              <circle class="cls-5" cx="358" cy="170.75" r="8"/>
+              <line class="cls-2" x1="358" y1="170.75" x2="358" y2="164.75"/>
+            </g>
+            <g id="swing-knob">
+              <circle class="cls-5" cx="408" cy="170.75" r="8"/>
+              <line class="cls-2" x1="408" y1="170.75" x2="408" y2="164.75"/>
+            </g>
+          </g>
+          <rect id="ports-area-3" data-name="ports-area" class="cls-6" x="333" y="214.75" width="100" height="36"/>
+          <g id="ports-3" data-name="ports">
+            <g id="port-clock-out">
+              <circle class="cls-5" cx="353" cy="232.75" r="6"/>
+              <circle class="cls-1" cx="353" cy="232.75" r="2.5"/>
+            </g>
+            <g id="port-audio-out-3" data-name="port-audio-out">
+              <circle class="cls-5" cx="413" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="413" cy="232.75" r="2.5"/>
+            </g>
+          </g>
+          <g id="connection-points-3" data-name="connection-points">
+            <circle id="connection-left-3" data-name="connection-left" class="cls-1" cx="323" cy="232.75" r="3"/>
+            <circle id="connection-right-3" data-name="connection-right" class="cls-8" cx="443" cy="232.75" r="3"/>
+          </g>
+        </g>
+        <g id="polar-module-ring">
+          <g id="module-body-4" data-name="module-body">
+            <rect class="cls-5" x="473" y="20.75" width="120" height="240"/>
+            <line class="cls-3" x1="473" y1="36.75" x2="593" y2="36.75"/>
+            <circle class="cls-4" cx="483" cy="28.75" r="2.5"/>
+            <circle class="cls-4" cx="583" cy="28.75" r="2.5"/>
+          </g>
+          <g id="control-areas-4" data-name="control-areas">
+            <rect id="area-rings" class="cls-6" x="483" y="44.75" width="100" height="100"/>
+            <rect id="area-steps" class="cls-6" x="483" y="150.75" width="100" height="56"/>
+          </g>
+          <g id="controls-4" data-name="controls">
+            <g id="ring-knob-1">
+              <circle class="cls-5" cx="508" cy="72.75" r="8"/>
+              <line class="cls-2" x1="508" y1="72.75" x2="508" y2="66.75"/>
+            </g>
+            <g id="ring-knob-2">
+              <circle class="cls-5" cx="558" cy="72.75" r="8"/>
+              <line class="cls-2" x1="558" y1="72.75" x2="558" y2="66.75"/>
+            </g>
+            <g id="ring-knob-3">
+              <circle class="cls-5" cx="508" cy="118.75" r="8"/>
+              <line class="cls-2" x1="508" y1="118.75" x2="508" y2="112.75"/>
+            </g>
+            <g id="ring-knob-4">
+              <circle class="cls-5" cx="558" cy="118.75" r="8"/>
+              <line class="cls-2" x1="558" y1="118.75" x2="558" y2="112.75"/>
+            </g>
+            <g id="steps-knob">
+              <circle class="cls-5" cx="503" cy="178.75" r="8"/>
+              <line class="cls-2" x1="503" y1="178.75" x2="503" y2="172.75"/>
+            </g>
+            <rect id="steps-button-1" class="cls-5" x="527" y="172.75" width="12" height="12"/>
+            <rect id="steps-button-2" class="cls-5" x="545" y="172.75" width="12" height="12"/>
+            <rect id="steps-button-3" class="cls-5" x="563" y="172.75" width="12" height="12"/>
+          </g>
+          <rect id="ports-area-4" data-name="ports-area" class="cls-6" x="483" y="214.75" width="100" height="36"/>
+          <g id="ports-4" data-name="ports">
+            <g id="port-clock-in">
+              <circle class="cls-5" cx="503" cy="232.75" r="6"/>
+              <circle class="cls-1" cx="503" cy="232.75" r="2.5"/>
+            </g>
+            <g id="port-audio-out-4" data-name="port-audio-out">
+              <circle class="cls-5" cx="563" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="563" cy="232.75" r="2.5"/>
+            </g>
+          </g>
+          <g id="connection-points-4" data-name="connection-points">
+            <circle id="connection-left-4" data-name="connection-left" class="cls-1" cx="473" cy="232.75" r="3"/>
+            <circle id="connection-right-4" data-name="connection-right" class="cls-8" cx="593" cy="232.75" r="3"/>
+          </g>
+        </g>
+        <g id="polar-module-miks">
+          <g id="module-body-5" data-name="module-body">
+            <rect class="cls-5" x="623" y="20.75" width="120" height="240"/>
+            <line class="cls-3" x1="623" y1="36.75" x2="743" y2="36.75"/>
+            <circle class="cls-4" cx="633" cy="28.75" r="2.5"/>
+            <circle class="cls-4" cx="733" cy="28.75" r="2.5"/>
+          </g>
+          <g id="control-areas-5" data-name="control-areas">
+            <rect id="area-channels" class="cls-6" x="633" y="44.75" width="100" height="120"/>
+            <rect id="area-master" class="cls-6" x="633" y="170.75" width="100" height="36"/>
+          </g>
+          <g id="controls-5" data-name="controls">
+            <g id="channel-slider-1">
+              <line class="cls-4" x1="645" y1="60.75" x2="645" y2="150.75"/>
+              <rect class="cls-5" x="641" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="channel-slider-2">
+              <line class="cls-4" x1="656" y1="60.75" x2="656" y2="150.75"/>
+              <rect class="cls-5" x="652" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="channel-slider-3">
+              <line class="cls-4" x1="667" y1="60.75" x2="667" y2="150.75"/>
+              <rect class="cls-5" x="663" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="channel-slider-4">
+              <line class="cls-4" x1="678" y1="60.75" x2="678" y2="150.75"/>
+              <rect class="cls-5" x="674" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="channel-slider-5">
+              <line class="cls-4" x1="689" y1="60.75" x2="689" y2="150.75"/>
+              <rect class="cls-5" x="685" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="channel-slider-6">
+              <line class="cls-4" x1="700" y1="60.75" x2="700" y2="150.75"/>
+              <rect class="cls-5" x="696" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="channel-slider-7">
+              <line class="cls-4" x1="711" y1="60.75" x2="711" y2="150.75"/>
+              <rect class="cls-5" x="707" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="channel-slider-8">
+              <line class="cls-4" x1="722" y1="60.75" x2="722" y2="150.75"/>
+              <rect class="cls-5" x="718" y="96.75" width="8" height="5"/>
+            </g>
+            <g id="master-knob">
+              <circle class="cls-5" cx="658" cy="188.75" r="8"/>
+              <line class="cls-2" x1="658" y1="188.75" x2="658" y2="182.75"/>
+            </g>
+            <g id="monitor-knob">
+              <circle class="cls-5" cx="708" cy="188.75" r="8"/>
+              <line class="cls-2" x1="708" y1="188.75" x2="708" y2="182.75"/>
+            </g>
+          </g>
+          <rect id="ports-area-5" data-name="ports-area" class="cls-6" x="633" y="214.75" width="100" height="36"/>
+          <g id="ports-5" data-name="ports">
+            <g id="port-audio-in-1">
+              <circle class="cls-5" cx="653" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="653" cy="232.75" r="2.5"/>
+            </g>
+            <g id="port-audio-in-2">
+              <circle class="cls-5" cx="683" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="683" cy="232.75" r="2.5"/>
+            </g>
+            <g id="port-audio-out-5" data-name="port-audio-out">
+              <circle class="cls-5" cx="713" cy="232.75" r="6"/>
+              <circle class="cls-8" cx="713" cy="232.75" r="2.5"/>
+            </g>
+          </g>
+          <g id="connection-points-5" data-name="connection-points">
+            <circle id="connection-left-5" data-name="connection-left" class="cls-8" cx="623" cy="232.75" r="3"/>
+            <circle id="connection-right-5" data-name="connection-right" class="cls-8" cx="743" cy="232.75" r="3"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

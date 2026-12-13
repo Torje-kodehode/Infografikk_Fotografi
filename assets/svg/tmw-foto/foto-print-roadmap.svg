@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_02-tmw-foto" data-name="02-tmw-foto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 549.5 122.75">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-1, .cls-2 {
+        stroke-width: .5px;
+      }
+
+      .cls-1, .cls-3, .cls-4 {
+        stroke: #231f1c;
+      }
+
+      .cls-2 {
+        stroke: #5a5348;
+      }
+
+      .cls-2, .cls-3 {
+        fill: none;
+      }
+
+      .cls-5 {
+        fill: #231f1c;
+      }
+
+      .cls-4 {
+        fill: #f7f1e3;
+        stroke-width: 1.5px;
+      }
+    </style>
+  </defs>
+  <g id="foto-print-roadmap">
+    <g id="foto-print-roadmap-2" data-name="foto-print-roadmap">
+      <g id="foto-print-roadmap-3" data-name="foto-print-roadmap">
+        <g id="roadmap-step-r1">
+          <circle id="node-r1" class="cls-4" cx="34.75" cy="34.75" r="14"/>
+          <line id="leader-r1" class="cls-2" x1="34.75" y1="48.75" x2="34.75" y2="82.75"/>
+          <circle id="marker-r1" class="cls-1" cx="34.75" cy="82.75" r="2.5"/>
+        </g>
+        <g id="roadmap-step-r2">
+          <circle id="node-r2" class="cls-4" cx="114.75" cy="34.75" r="14"/>
+          <line id="leader-r2" class="cls-2" x1="114.75" y1="48.75" x2="114.75" y2="82.75"/>
+          <circle id="marker-r2" class="cls-1" cx="114.75" cy="82.75" r="2.5"/>
+        </g>
+        <g id="roadmap-step-r3">
+          <circle id="node-r3" class="cls-4" cx="194.75" cy="34.75" r="14"/>
+          <line id="leader-r3" class="cls-2" x1="194.75" y1="48.75" x2="194.75" y2="82.75"/>
+          <circle id="marker-r3" class="cls-1" cx="194.75" cy="82.75" r="2.5"/>
+        </g>
+        <g id="roadmap-step-r4">
+          <circle id="node-r4" class="cls-4" cx="274.75" cy="34.75" r="14"/>
+          <line id="leader-r4" class="cls-2" x1="274.75" y1="48.75" x2="274.75" y2="82.75"/>
+          <circle id="marker-r4" class="cls-1" cx="274.75" cy="82.75" r="2.5"/>
+        </g>
+        <g id="roadmap-step-r5">
+          <circle id="node-r5" class="cls-4" cx="354.75" cy="34.75" r="14"/>
+          <line id="leader-r5" class="cls-2" x1="354.75" y1="48.75" x2="354.75" y2="82.75"/>
+          <circle id="marker-r5" class="cls-1" cx="354.75" cy="82.75" r="2.5"/>
+        </g>
+        <g id="roadmap-step-r6">
+          <circle id="node-r6" class="cls-4" cx="434.75" cy="34.75" r="14"/>
+          <line id="leader-r6" class="cls-2" x1="434.75" y1="48.75" x2="434.75" y2="82.75"/>
+          <circle id="marker-r6" class="cls-1" cx="434.75" cy="82.75" r="2.5"/>
+        </g>
+        <g id="roadmap-step-r7">
+          <circle id="node-r7" class="cls-4" cx="514.75" cy="34.75" r="14"/>
+          <line id="leader-r7" class="cls-2" x1="514.75" y1="48.75" x2="514.75" y2="82.75"/>
+          <circle id="marker-r7" class="cls-1" cx="514.75" cy="82.75" r="2.5"/>
+        </g>
+        <g id="roadmap-arrow-1">
+          <line id="roadmap-arrow-1-shaft" class="cls-3" x1="51.75" y1="34.75" x2="90.75" y2="34.75"/>
+          <polygon id="roadmap-arrow-1-arrowhead" class="cls-5" points="97.75 34.75 90.75 38.25 90.75 31.25 97.75 34.75"/>
+        </g>
+        <g id="roadmap-arrow-2">
+          <line id="roadmap-arrow-2-shaft" class="cls-3" x1="131.75" y1="34.75" x2="170.75" y2="34.75"/>
+          <polygon id="roadmap-arrow-2-arrowhead" class="cls-5" points="177.75 34.75 170.75 38.25 170.75 31.25 177.75 34.75"/>
+        </g>
+        <g id="roadmap-arrow-3">
+          <line id="roadmap-arrow-3-shaft" class="cls-3" x1="211.75" y1="34.75" x2="250.75" y2="34.75"/>
+          <polygon id="roadmap-arrow-3-arrowhead" class="cls-5" points="257.75 34.75 250.75 38.25 250.75 31.25 257.75 34.75"/>
+        </g>
+        <g id="roadmap-arrow-4">
+          <line id="roadmap-arrow-4-shaft" class="cls-3" x1="291.75" y1="34.75" x2="330.75" y2="34.75"/>
+          <polygon id="roadmap-arrow-4-arrowhead" class="cls-5" points="337.75 34.75 330.75 38.25 330.75 31.25 337.75 34.75"/>
+        </g>
+        <g id="roadmap-arrow-5">
+          <line id="roadmap-arrow-5-shaft" class="cls-3" x1="371.75" y1="34.75" x2="410.75" y2="34.75"/>
+          <polygon id="roadmap-arrow-5-arrowhead" class="cls-5" points="417.75 34.75 410.75 38.25 410.75 31.25 417.75 34.75"/>
+        </g>
+        <g id="roadmap-arrow-6">
+          <line id="roadmap-arrow-6-shaft" class="cls-3" x1="451.75" y1="34.75" x2="490.75" y2="34.75"/>
+          <polygon id="roadmap-arrow-6-arrowhead" class="cls-5" points="497.75 34.75 490.75 38.25 490.75 31.25 497.75 34.75"/>
+        </g>
+        <g id="roadmap-rule">
+          <line id="path-rule" class="cls-2" x1="20.75" y1="96.75" x2="514.75" y2="96.75"/>
+          <line id="rule-cap-start" class="cls-2" x1="20.75" y1="90.75" x2="20.75" y2="102.75"/>
+          <line id="rule-cap-end" class="cls-2" x1="514.75" y1="90.75" x2="514.75" y2="102.75"/>
+          <line id="rule-tick-r1" class="cls-2" x1="34.75" y1="92.75" x2="34.75" y2="100.75"/>
+          <line id="rule-tick-r2" class="cls-2" x1="114.75" y1="92.75" x2="114.75" y2="100.75"/>
+          <line id="rule-tick-r3" class="cls-2" x1="194.75" y1="92.75" x2="194.75" y2="100.75"/>
+          <line id="rule-tick-r4" class="cls-2" x1="274.75" y1="92.75" x2="274.75" y2="100.75"/>
+          <line id="rule-tick-r5" class="cls-2" x1="354.75" y1="92.75" x2="354.75" y2="100.75"/>
+          <line id="rule-tick-r6" class="cls-2" x1="434.75" y1="92.75" x2="434.75" y2="100.75"/>
+          <line id="rule-tick-r7" class="cls-2" x1="514.75" y1="92.75" x2="514.75" y2="100.75"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

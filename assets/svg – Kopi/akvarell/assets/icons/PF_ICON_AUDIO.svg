@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_07_SYMBOLS" data-name="07_SYMBOLS" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #16171a;
+        stroke-width: 16px;
+      }
+    </style>
+  </defs>
+  <g id="PF_ICON_AUDIO">
+    <g>
+      <path id="PF_ICON_AUDIO_WAVE_2" class="cls-1" d="M131.23,210h50l70-60v200l-70-60h-50V210Z"/>
+      <path id="PF_ICON_AUDIO_WAVE_1" class="cls-1" d="M296.23,200c27.61,27.06,28.07,71.38,1.01,98.99q-.5.51-1.01,1.01"/>
+      <path id="PF_ICON_AUDIO_BODY" class="cls-1" d="M331.23,165c46.94,42.78,50.32,115.52,7.54,162.46q-3.59,3.94-7.54,7.54"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_03-polar-lyd" data-name="03-polar-lyd" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 588.5 255.5">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e0a030;
+      }
+
+      .cls-2 {
+        stroke: #e0a030;
+      }
+
+      .cls-2, .cls-3, .cls-4, .cls-5 {
+        fill: none;
+      }
+
+      .cls-2, .cls-3, .cls-6 {
+        stroke-width: 1.5px;
+      }
+
+      .cls-3 {
+        stroke: #b03a2e;
+      }
+
+      .cls-7 {
+        fill: #231f1c;
+      }
+
+      .cls-4 {
+        stroke-width: 2px;
+      }
+
+      .cls-4, .cls-6 {
+        stroke: #231f1c;
+      }
+
+      .cls-6 {
+        fill: #f7f1e3;
+      }
+
+      .cls-8 {
+        fill: #b03a2e;
+      }
+
+      .cls-5 {
+        stroke: #5a5348;
+        stroke-dasharray: 3 2;
+        stroke-width: .75px;
+      }
+    </style>
+  </defs>
+  <g id="polar-bench-graph">
+    <g id="polar-bench-graph-2" data-name="polar-bench-graph">
+      <g id="polar-bench-graph-3" data-name="polar-bench-graph">
+        <g id="nodes">
+          <g id="node-takt">
+            <rect id="node-box" class="cls-6" x="24.25" y="42.75" width="90" height="60"/>
+            <rect id="label-slot" class="cls-5" x="34.25" y="66.75" width="70" height="12"/>
+            <circle id="port-in" class="cls-6" cx="24.25" cy="72.75" r="3.5"/>
+            <circle id="port-out" class="cls-6" cx="114.25" cy="72.75" r="3.5"/>
+          </g>
+          <g id="node-klang">
+            <rect id="node-box-2" data-name="node-box" class="cls-6" x="24.25" y="152.75" width="90" height="60"/>
+            <rect id="label-slot-2" data-name="label-slot" class="cls-5" x="34.25" y="176.75" width="70" height="12"/>
+            <circle id="port-in-2" data-name="port-in" class="cls-6" cx="24.25" cy="182.75" r="3.5"/>
+            <circle id="port-out-2" data-name="port-out" class="cls-6" cx="114.25" cy="182.75" r="3.5"/>
+          </g>
+          <g id="node-ring">
+            <rect id="node-box-3" data-name="node-box" class="cls-6" x="174.25" y="42.75" width="90" height="60"/>
+            <rect id="label-slot-3" data-name="label-slot" class="cls-5" x="184.25" y="66.75" width="70" height="12"/>
+            <circle id="port-in-3" data-name="port-in" class="cls-6" cx="174.25" cy="72.75" r="3.5"/>
+            <circle id="port-out-3" data-name="port-out" class="cls-6" cx="264.25" cy="72.75" r="3.5"/>
+          </g>
+          <g id="node-minne">
+            <rect id="node-box-4" data-name="node-box" class="cls-6" x="174.25" y="152.75" width="90" height="60"/>
+            <rect id="label-slot-4" data-name="label-slot" class="cls-5" x="184.25" y="176.75" width="70" height="12"/>
+            <circle id="port-in-4" data-name="port-in" class="cls-6" cx="174.25" cy="182.75" r="3.5"/>
+            <circle id="port-out-4" data-name="port-out" class="cls-6" cx="264.25" cy="182.75" r="3.5"/>
+          </g>
+          <g id="node-miks">
+            <rect id="node-box-5" data-name="node-box" class="cls-6" x="324.25" y="97.75" width="90" height="60"/>
+            <rect id="label-slot-5" data-name="label-slot" class="cls-5" x="334.25" y="121.75" width="70" height="12"/>
+            <circle id="port-in-5" data-name="port-in" class="cls-6" cx="324.25" cy="127.75" r="3.5"/>
+            <circle id="port-out-5" data-name="port-out" class="cls-6" cx="414.25" cy="127.75" r="3.5"/>
+          </g>
+          <g id="node-rommet">
+            <rect id="node-box-6" data-name="node-box" class="cls-6" x="474.25" y="97.75" width="90" height="60"/>
+            <rect id="label-slot-6" data-name="label-slot" class="cls-5" x="484.25" y="121.75" width="70" height="12"/>
+            <circle id="port-in-6" data-name="port-in" class="cls-6" cx="474.25" cy="127.75" r="3.5"/>
+            <circle id="port-out-6" data-name="port-out" class="cls-6" cx="564.25" cy="127.75" r="3.5"/>
+          </g>
+        </g>
+        <g id="cables">
+          <g id="cable-takt-to-ring">
+            <path id="cable-line" class="cls-2" d="M114.25,72.75h54"/>
+            <polygon id="arrowhead" class="cls-1" points="174.25 72.75 168.25 69.25 168.25 76.25 174.25 72.75"/>
+          </g>
+          <g id="cable-klang-to-minne">
+            <path id="cable-line-2" data-name="cable-line" class="cls-3" d="M114.25,182.75h54"/>
+            <polygon id="arrowhead-2" data-name="arrowhead" class="cls-8" points="174.25 182.75 168.25 179.25 168.25 186.25 174.25 182.75"/>
+          </g>
+          <g id="cable-ring-to-miks">
+            <path id="cable-line-3" data-name="cable-line" class="cls-3" d="M264.25,72.75h30v45h24"/>
+            <polygon id="arrowhead-3" data-name="arrowhead" class="cls-8" points="324.25 117.75 318.25 114.25 318.25 121.25 324.25 117.75"/>
+          </g>
+          <g id="cable-minne-to-miks">
+            <path id="cable-line-4" data-name="cable-line" class="cls-3" d="M264.25,182.75h30v-45h24"/>
+            <polygon id="arrowhead-4" data-name="arrowhead" class="cls-8" points="324.25 137.75 318.25 134.25 318.25 141.25 324.25 137.75"/>
+          </g>
+          <g id="cable-takt-to-miks">
+            <path id="cable-line-5" data-name="cable-line" class="cls-3" d="M69.25,42.75v-22h300v71"/>
+            <polygon id="arrowhead-5" data-name="arrowhead" class="cls-8" points="369.25 97.75 365.75 91.75 372.75 91.75 369.25 97.75"/>
+          </g>
+          <g id="cable-klang-to-miks">
+            <path id="cable-line-6" data-name="cable-line" class="cls-3" d="M69.25,212.75v22h300v-71"/>
+            <polygon id="arrowhead-6" data-name="arrowhead" class="cls-8" points="369.25 157.75 365.75 163.75 372.75 163.75 369.25 157.75"/>
+          </g>
+          <g id="cable-miks-to-rommet-output">
+            <path id="cable-line-7" data-name="cable-line" class="cls-4" d="M414.25,127.75h54"/>
+            <polygon id="arrowhead-7" data-name="arrowhead" class="cls-7" points="474.25 127.75 468.25 124.25 468.25 131.25 474.25 127.75"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
